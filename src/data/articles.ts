@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Sports Psychology Job Outlook 2027",
+    excerpt: "The sports psychology job outlook for 2027: 6% BLS growth, about 11,300 openings a year, and where the jobs are growing, from colleges to esports.",
+    image: "/images/sports-psychology-job-outlook-2027-hero.webp",
+    alt: "Sports psychology consultant with a clipboard talking to an athlete on a running track",
+    href: "/blog/sports-psychology-job-outlook/",
+    date: "2026-11-27",
+    category: "Careers",
+    width: 1920,
+    height: 1280,
+  },
+  {
     title: "Sports Psychology Career Paths: Roles & How to Start",
     excerpt: "Sports psychology career paths by degree: the roles a bachelor's, master's, and doctorate open, entry-level jobs, CMPC vs licensure, timelines, pay, and where to find work.",
     image: "/images/sports-psychology-career-paths.webp",
