@@ -1,0 +1,154 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+const faqs = [
+  {
+    q: "Do sports psychologists only work with professional athletes?",
+    a: "No. Most work with college athletes, youth athletes, military personnel, or private clients. Professional teams hold the fewest full-time roles in the field."
+  },
+  {
+    q: "Where do most sports psychologists work?",
+    a: "College athletic departments hold the largest volume of full-time roles. Private practice, the military, sports medicine clinics, and Olympic programs hold the rest, with pro teams holding the fewest."
+  },
+  {
+    q: "Do I need a doctorate to work in sports psychology?",
+    a: "Not for performance consulting. A master's degree plus the CMPC credential is the standard route into applied consulting work. A doctorate and state licensure are required to use the title \"psychologist,\" to do clinical work, and for most university faculty roles."
+  },
+  {
+    q: "Can sports psychologists work in the military?",
+    a: "Yes. The Department of Defense runs human performance programs that employ performance psychologists and consultants, and VA hospitals employ licensed psychologists. Federal roles are posted on USAJOBS."
+  },
+  {
+    q: "What is the best setting for a new sports psychologist?",
+    a: "College athletics, for most new graduates. It holds the most full-time roles, it hires master's level consultants with the CMPC, and it is where a first full-time job is most likely to be found."
+  },
+  {
+    q: "Do sports psychologists work in esports?",
+    a: "Yes. Organizations including Team Liquid, Gen.G, and T1 retain full-time psychologists, and the Association for Applied Sport Psychology hosts an Esports Psychology Special Interest Group. Most esports work is still contract based and requires genuine gaming literacy."
+  }
+];
+---
+
+<ArticleLayout
+  title="Where Sports Psychologists Work: Employers & Settings"
+  description="Where sports psychologists work, setting by setting: pro teams, colleges, Olympic programs, the military, private practice, and clinics. Who hires and what each pays."
+  date="2026-12-03"
+  minutes={9}
+  heroImage="/images/where-sports-psychologists-work-hero.webp"
+  heroAlt="Sports psychology consultant with a clipboard talking to an athlete on a training field"
+  heroWidth={1920}
+  heroHeight={1280}
+  sources={[
+    {label: "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Psychologists (checked November 2026)", href: "https://www.bls.gov/ooh/life-physical-and-social-science/psychologists.htm"},
+    {label: "U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics: Psychologists, All Other, May 2023 (checked November 2026)", href: "https://www.bls.gov/oes/2023/May/oes193039.htm"},
+    {label: "PayScale, Sports Psychologist with Counseling Skills Salary, 2026 (checked November 2026)", href: "https://www.payscale.com/research/US/Job=Sports_Psychologist/Salary/32688761/Counseling"},
+    {label: "ZipRecruiter, Clinical Sports Psychologist Salary (checked November 2026)", href: "https://www.ziprecruiter.com/Salaries/Clinical-Sports-Psychologist-Salary"},
+    {label: "Association for Applied Sport Psychology, press release, 16 April 2026 (checked November 2026)", href: "https://appliedsportpsych.org/media/news-releases-and-association-updates/from-athletes-to-artists-to-the-boardroom-certified-mental-performance-consultants-are-meeting-a-surge-in-demand-for-mental/"},
+    {label: "SportsPsychology.org, Sports Psychology Jobs: Career Paths, Outlook & Settings (checked December 2026)", href: "https://www.sportspsychology.org/resources/jobs/"},
+  ]}
+  faqs={faqs}
+  deck="The setting you choose shapes your pay, your schedule, and your daily work more than your degree does. Here is where sports psychologists actually work, what each employer expects, and how to get in."
+  figcaption="AI-generated illustration of a sports psychology consultant with a clipboard talking with an athlete on a training field. Not a real consultant or athlete."
+  toc={[
+    { id: "clinical-vs-performance", label: "Clinical or performance first" },
+    { id: "settings", label: "Seven settings, side by side" },
+    { id: "finding-jobs", label: "How jobs are actually found" },
+    { id: "pay", label: "What each setting pays" },
+    { id: "fit", label: "Which setting fits you" },
+    { id: "honest-part", label: "The honest part" },
+    { id: "faq", label: "Common questions" },
+    { id: "sources", label: "Sources" },
+  ]}
+  ctaKicker="NEXT STEP"
+  ctaTitle="See what each setting pays before you choose."
+  ctaPrimary={{ label: "Salary guide", href: "/blog/sports-psychology-salary/" }}
+  ctaSecondary={{ label: "Career paths guide", href: "/blog/sports-psychology-career-paths/" }}
+>
+<p>Where sports psychologists work matters more than almost any other decision in this field. The setting you choose shapes your pay, your schedule, and the kind of work you do every day, more than your degree does. A licensed psychologist embedded with a professional team and a mental performance consultant running a private practice can hold similar training and live completely different working lives. I have watched graduates aim at the same ten famous jobs while the real openings sat in college athletic departments, military programs, and clinics they never considered. This guide walks through the seven settings where sports psychologists actually work, what each employer expects, how the jobs are found, and what each one pays, so you can choose a setting before you choose a degree.</p>
+
+<div class="takeaways"><h2>Key Takeaways</h2><ul>
+  <li>Where sports psychologists work shapes pay, schedule, and daily duties more than the degree itself.</li>
+  <li>The field splits into two tracks: licensed clinical work, which requires a doctorate and state licensure, and performance consulting, which runs on a master's degree plus the CMPC credential.</li>
+  <li>College athletics holds the largest volume of full-time roles. Professional teams hold the fewest, fewer than 200 full-time embedded roles across the major US leagues combined, according to our career paths guide.</li>
+  <li>The military, Olympic programs, sports medicine clinics, and private practice each hire on different terms, staff, contract, or self-employed, and each values a different credential.</li>
+  <li>Pay follows the setting, not the title. The BLS median for Psychologists, All Other was $110,840 in May 2025, and the range around it runs from entry consulting near $45,000 to the top of pro team and private work near $250,000.</li>
+</ul></div>
+
+<h2 id="clinical-vs-performance">Clinical or performance: the split that decides where you can work</h2>
+
+<p>Before the settings, the split. Sports psychology has two professional tracks, and the setting you can enter depends on which one you are on.</p>
+
+<p>A clinical sports psychologist is a licensed psychologist. The work includes diagnosing and treating mental health conditions in athletes, and it requires a doctorate and state licensure. Only a licensed psychologist may use the title "psychologist," and only licensed practitioners can do clinical work. Hospitals, VA facilities, university counseling centers, and clinical roles inside athletic departments hire on this track.</p>
+
+<p>A mental performance consultant works on the performance side: focus, confidence, routines, composure under pressure, and team dynamics. This is educational and coaching work, not treatment. The standard route is a master's degree plus the Certified Mental Performance Consultant credential from the Association for Applied Sport Psychology. The AASP counted just over 1,500 CMPC holders worldwide in April 2026. Pro teams, colleges, the military, esports organizations, and corporate clients hire consultants on this track, and most of the open roles in the field are consulting roles, which is why most job postings use the title "mental performance consultant" rather than "sports psychologist."</p>
+
+<p>Choose the track first. It decides which settings are open to you, which credential employers ask for, and how long the road is: roughly four to six years from a bachelor's degree to paid consulting work on the master's plus CMPC route, and eight to twelve years to licensure on the doctoral route.</p>
+
+<h2 id="settings">Where sports psychologists work: seven settings, side by side</h2>
+
+<div class="table-wrap"><table class="data-table"><thead><tr><th>Setting</th><th>Typical title</th><th>Staff or contract</th><th>Credential that matters</th></tr></thead><tbody>
+<tr><th scope="row">Professional teams</th><td>Director of Sport Psychology</td><td>Staff, some contract</td><td>License or CMPC, plus a record with teams</td></tr>
+<tr><th scope="row">College athletics</th><td>Sport Psychologist</td><td>Mostly staff</td><td>License for clinical roles, CMPC for performance roles</td></tr>
+<tr><th scope="row">Olympic and national programs</th><td>Performance Psychologist</td><td>Staff or contract</td><td>CMPC, elite-level experience</td></tr>
+<tr><th scope="row">Military and federal</th><td>Performance Specialist</td><td>Staff or contract</td><td>CMPC for performance roles, license for VA roles</td></tr>
+<tr><th scope="row">Private practice</th><td>Consultant, Licensed Psychologist</td><td>Self-employed</td><td>License for clinical work, CMPC for consulting</td></tr>
+<tr><th scope="row">Sports medicine clinics and hospitals</th><td>Clinical Sport Psychologist</td><td>Staff</td><td>License required</td></tr>
+<tr><th scope="row">Schools, youth, esports, corporate</th><td>Consultant</td><td>Mostly contract</td><td>CMPC, plus sector knowledge</td></tr>
+</tbody></table></div>
+
+<h3>1. Professional sports teams</h3>
+
+<p>This is the setting everyone pictures, and the smallest one. Full-time embedded roles with major US professional teams number fewer than 200 across all the major leagues combined, according to our <a href="/blog/sports-psychology-career-paths/">career paths guide</a>. A director of sport psychology travels with the team, sits in on coaching meetings, works one-on-one with players, and is on call around the competitive calendar. Many franchises do not keep a full-time psychologist at all and instead bring in a consultant on a seasonal or retainer basis. The work is high profile, high pressure, and intensely competitive to enter. It rewards practitioners who already have a record with teams, which is why most people enter it from college athletics or private practice, not straight from graduate school.</p>
+
+<h3>2. College athletics</h3>
+
+<p>College athletic departments hold the largest volume of full-time roles in the field, and they are the most realistic first job for a new graduate. Departments increasingly keep mental performance staff in house rather than referring athletes out, and the work mixes one-on-one consulting with workshops for teams and coaches. Clinical roles sit inside athletic departments or campus counseling centers and require licensure. Performance roles value the CMPC. Our <a href="/blog/sports-psychology-career-paths/">career paths guide</a> puts the typical range for NCAA Division I athletics at $70,000 to $160,000, with directors at large programs earning more. The schedule follows the academic calendar, the caseload spans many sports, and the referrals come from coaches, athletic trainers, and team physicians.</p>
+
+<h3>3. Olympic and national programs</h3>
+
+<p>Olympic training centers and national governing bodies employ performance psychologists to prepare athletes for competition cycles that peak once every four years. The work is long-horizon: routines, pressure training, and recovery planning built around a single event years away. Roles are staff or contract, and they go to practitioners with elite-level experience, usually earned in college or pro settings first. There are few of these jobs, and they are rarely advertised widely, which makes reputation and network the usual way in.</p>
+
+<h3>4. Military and federal programs</h3>
+
+<p>The military is a steady federal employer, and it values exactly what sport psychology teaches: focus, composure, and routines under pressure, applied to people whose work carries real physical risk. The Department of Defense runs human performance programs that employ psychologists and performance consultants as staff. Two established examples are the US Special Operations Command program Preservation of the Force and Family, which embeds performance psychologists with special operations units, and the US Army program Comprehensive Soldier and Family Fitness, which employs performance experts to train soldiers' mental skills. Federal roles are posted on USAJOBS. VA hospital roles require licensure, while many performance roles value the CMPC. The BLS reports a median wage of $130,960 in May 2025 for psychologists working in government, the highest paying industry in its table, though that figure covers all psychologists in government, not only sport roles.</p>
+
+<h3>5. Private practice and independent consulting</h3>
+
+<p>Private practice is the widest ranging option and the least structured. You build your own caseload, handle marketing and billing, and work with athletes from youth to professional level, in person or by telehealth. Income varies the most here, from modest in the first years to the top of the field for established consultants with elite clientele. Our <a href="/blog/sports-psychology-career-paths/">career paths guide</a> covers the two to four lean years it typically takes to fill a stable caseload. Consulting extends the same model beyond sport: surgeons, musicians, executives, and other performers who must deliver under pressure. This is the setting most open to a master's level consultant without a license, because the work is performance training, not clinical treatment.</p>
+
+<h3>6. Sports medicine clinics and hospitals</h3>
+
+<p>Sports medicine clinics, rehabilitation centers, and hospital departments hire licensed sport psychologists to work alongside physicians, physical therapists, and athletic trainers, often with injured athletes. The work centers on rehabilitation psychology: adherence to rehab, fear of re-injury, and the identity disruption that comes with a long layoff. These are salaried staff roles with benefits, and they require licensure. They suit practitioners who want clinical work inside a medical team rather than inside a locker room.</p>
+
+<h3>7. Schools, youth academies, esports, and corporate work</h3>
+
+<p>The growth edges of the field sit here. Youth academies add psychological support earlier in athlete development than they used to, and schools hire practitioners to work on confidence and focus with young athletes. Esports organizations including Team Liquid, Gen.G, and T1 retain full-time psychologists, and the Association for Applied Sport Psychology hosts an Esports Psychology Special Interest Group. Corporate clients contract sport psychology trained professionals for executive resilience and team cohesion work. Most of this work is contract or project based rather than salaried, and each niche demands its own literacy: gaming in esports, business language in corporate work, and developmental knowledge with young athletes.</p>
+
+<h2 id="finding-jobs">How jobs are actually found in each setting</h2>
+
+<p>Job boards list only part of the market, and the part depends on the setting. College roles appear on university athletic department career pages and higher education job boards. Federal and military roles are posted on USAJOBS. Professional team roles surface through team career pages and, more often, through networks inside the sport. Private practice grows by referral, not by posting. The Association for Applied Sport Psychology is where the professional community gathers, and student membership puts you where supervisors for the 400 mentored hours and early roles are found. Whatever the setting, search for "mental performance consultant" as well as "sports psychologist." Most open roles use the consultant title, because most open roles are consulting roles.</p>
+
+<h2 id="pay">What each setting pays</h2>
+
+<p>There is no single official salary for sport psychologists, because the BLS does not publish one. The honest way to read pay is to anchor on the named benchmarks and read the range. The BLS median for Psychologists, All Other was $110,840 in May 2025, and the median for all psychologists was $99,110. PayScale reported an average of $90,542 for sports psychologists with counseling skills in 2026, and ZipRecruiter reported an average of $109,894 for clinical sports psychologists on 4 November 2026. All figures were verified 27 November 2026.</p>
+
+<p>Setting matters more than title. College roles are the steadiest, with the NCAA Division I range of $70,000 to $160,000 from our <a href="/blog/sports-psychology-career-paths/">career paths guide</a>. Pro team and established private work reach the top of the field, near $250,000 for the most senior roles, but those roles are the scarcest. Military and government roles pay on federal scales, with the BLS government median of $130,960 in May 2025 as the anchor. Private practice varies the most, from a slow first year to the highest ceiling in the field. For the full breakdown of pay by role, experience, setting, and state, read our <a href="/blog/sports-psychology-salary/">complete salary guide</a>.</p>
+
+<h2 id="fit">Which setting fits you</h2>
+
+<p>Match the setting to your degree and your temperament, not to the prestige of the job title. If you hold or are earning a doctorate and want clinical work, aim at hospitals, VA facilities, university counseling centers, and clinical roles inside athletic departments. If you hold a master's degree and the CMPC, the widest doors are college athletics, military performance programs, and consulting. If you want a salary, benefits, and a schedule, choose college, military, or hospital work. If you want autonomy and a higher ceiling and can tolerate uneven income, choose private practice. If the pro team is the dream, build the record in college athletics or private practice first, and keep a parallel plan running, because fewer than 200 full-time embedded roles exist across the major leagues combined.</p>
+
+<h2 id="honest-part">The honest part</h2>
+
+<p>Three facts keep this guide honest. First, the most glamorous jobs are the scarcest, and a plan that only targets pro teams is a plan with almost no openings. Second, most practitioners start part-time or on contract, and a stable caseload typically takes two to four years to build. Third, the setting you pick early shapes the credential you need, the network you build, and the jobs you can reach later, so the choice deserves more thought than the degree does. Pick the setting first, then earn the credential it respects, then accumulate applied hours with real athletes before you need a job. That order is what the practitioners who are working in this field actually followed.</p>
+
+  <h2 id="faq">Frequently Asked Questions</h2>
+  <div class="faq-list">
+    <details><summary>Do sports psychologists only work with professional athletes?</summary><div class="faq-answer"><p>No. Most work with college athletes, youth athletes, military personnel, or private clients. Professional teams hold the fewest full-time roles in the field.</p></div></details>
+    <details><summary>Where do most sports psychologists work?</summary><div class="faq-answer"><p>College athletic departments hold the largest volume of full-time roles. Private practice, the military, sports medicine clinics, and Olympic programs hold the rest, with pro teams holding the fewest.</p></div></details>
+    <details><summary>Do I need a doctorate to work in sports psychology?</summary><div class="faq-answer"><p>Not for performance consulting. A master's degree plus the CMPC credential is the standard route into applied consulting work. A doctorate and state licensure are required to use the title "psychologist," to do clinical work, and for most university faculty roles. Our <a href="/degrees/">degree guides</a> compare the routes, and our <a href="/blog/sports-psychology-career-paths/">career paths guide</a> maps each degree to the roles it opens.</p></div></details>
+    <details><summary>Can sports psychologists work in the military?</summary><div class="faq-answer"><p>Yes. The Department of Defense runs human performance programs that employ performance psychologists and consultants, and VA hospitals employ licensed psychologists. Federal roles are posted on USAJOBS.</p></div></details>
+    <details><summary>What is the best setting for a new sports psychologist?</summary><div class="faq-answer"><p>College athletics, for most new graduates. It holds the most full-time roles, it hires master's level consultants with the CMPC, and it is where a first full-time job is most likely to be found.</p></div></details>
+    <details><summary>Do sports psychologists work in esports?</summary><div class="faq-answer"><p>Yes. Organizations including Team Liquid, Gen.G, and T1 retain full-time psychologists, and the Association for Applied Sport Psychology hosts an Esports Psychology Special Interest Group. Most esports work is still contract based and requires genuine gaming literacy.</p></div></details>
+  </div>
+</ArticleLayout>

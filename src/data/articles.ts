@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Where Sports Psychologists Work: Employers & Settings",
+    excerpt: "Where sports psychologists work, setting by setting: pro teams, colleges, Olympic programs, the military, private practice, and clinics. Who hires and what each pays.",
+    image: "/images/where-sports-psychologists-work-hero.webp",
+    alt: "Sports psychology consultant with a clipboard talking to an athlete on a training field",
+    href: "/blog/where-sports-psychologists-work/",
+    date: "2026-12-03",
+    category: "Careers",
+    width: 1920,
+    height: 1280,
+  },
+  {
     title: "Sports Psychology Job Outlook 2027",
     excerpt: "The sports psychology job outlook for 2027: 6% BLS growth, about 11,300 openings a year, and where the jobs are growing, from colleges to esports.",
     image: "/images/sports-psychology-job-outlook-2027-hero.webp",
