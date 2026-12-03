@@ -5,6 +5,7 @@ interface Props {
   title: string;
   description: string;
   date: string; // ISO date string, e.g. "2026-11-10"
+  updated?: string; // ISO date string for dateModified; defaults to date
   minutes: number; // estimated reading time (kept for API compat; not rendered)
   heroImage: string;
   heroAlt: string;
@@ -22,7 +23,7 @@ interface Props {
 }
 
 const {
-  title, description, date,
+  title, description, date, updated,
   heroImage, heroAlt, heroWidth = 1200, heroHeight = 675,
   sources = [], faqs = [],
   deck = "", figcaption = "", toc = [],
@@ -46,6 +47,7 @@ const schema = {
       "description": description,
       "image": new URL(heroImage, site).href,
       "datePublished": date,
+      "dateModified": updated ?? date,
       "author": { "@type": "Person", "name": "Hassam Shabbir", "url": site + "/author/hassam-shabbir/" },
       "publisher": { "@type": "Organization", "name": "Sports Performance Psychology" },
       "mainEntityOfPage": { "@id": pageUrl + "#webpage" }
