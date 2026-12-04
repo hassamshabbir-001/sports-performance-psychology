@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Pre-Game Routines for Athletes: A Step-by-Step Guide",
+    excerpt: "Pre-game routines for athletes, step by step: the night before, warm-up, and the final minutes. Build a routine that steadies focus and holds up under pressure.",
+    image: "/images/hero-pre-game-routines.webp",
+    alt: "An athlete tying shoes and focusing quietly on the bench before a game in a bright gym",
+    href: "/blog/pre-game-routines-for-athletes/",
+    date: "2026-12-04",
+    category: "Mental skills",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "Where Sports Psychologists Work: Employers & Settings",
     excerpt: "Where sports psychologists work, setting by setting: pro teams, colleges, Olympic programs, the military, private practice, and clinics. Who hires and what each pays.",
     image: "/images/where-sports-psychologists-work-hero.webp",

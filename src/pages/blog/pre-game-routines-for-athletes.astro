@@ -1,0 +1,174 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+const faqs = [
+  {
+    q: "What is a pre-game routine in sports psychology?",
+    a: "A consistent sequence of thoughts and actions an athlete runs before performing, such as a breath, a mental image, a cue word, and the execution itself. It steadies focus, regulates arousal, and lets practiced movement run without conscious interference."
+  },
+  {
+    q: "How long should a pre-game routine take?",
+    a: "The final-minutes sequence should take under thirty seconds. The longer preparation, the night before and the warm-up, can take longer, but the sequence right before each attempt must be short enough to run every time, even under time pressure."
+  },
+  {
+    q: "What should I include in my pre-game routine?",
+    a: "Five elements: readying (same starting position, one slow breath), imaging (a brief, specific picture of the performance), focusing (one external cue and one short cue word), executing (go without checking mechanics), and evaluating (one breath, judge the routine, reset for the next attempt)."
+  },
+  {
+    q: "Do pre-game routines actually improve performance?",
+    a: "Yes, according to the research. A meta-analysis of 112 effect sizes found pre-performance routines improved sporting performance, with a larger effect under high-pressure conditions. Routines that combined several elements, such as pacing, breath control, and imagery, worked better than single-element routines."
+  },
+  {
+    q: "What is the difference between a routine and a superstition?",
+    a: "A routine is a set of task-relevant actions that prepare attention and arousal. A superstition is a belief that an unrelated action controls the outcome. If missing a step makes the game feel already lost, it has become a superstition."
+  },
+  {
+    q: "How do I build a pre-game routine that sticks?",
+    a: "Start with five steps, practice them in training at low pressure until they run without thinking, then use them in a practice game and then in competition. Keep the routine unchanged for at least four competitions, change one element at a time if needed, and judge it on focus and consistency, not on one score. This is general information about performance, not advice for any individual athlete."
+  }
+];
+---
+
+<ArticleLayout
+  title="Pre-Game Routines for Athletes: A Step-by-Step Guide"
+  description="Pre-game routines for athletes, step by step: the night before, warm-up, and the final minutes. Build a routine that steadies focus and holds up under pressure."
+  date="2026-12-04"
+  minutes={12}
+  heroImage="/images/hero-pre-game-routines.webp"
+  heroAlt="An athlete tying shoes and focusing quietly on the bench before a game in a bright gym"
+  heroWidth={2048}
+  heroHeight={1152}
+  sources={[
+    {label: "Frontiers in Psychology, Preparatory routines for emotional regulation in performance enhancement (2022)", href: "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.948512/full"},
+    {label: "High Performance Culture, Pre-Performance Routine: Definition (Rupprecht et al. meta-analysis, 112 effect sizes)", href: "https://hiperformanceculture.com/arena/glossary-pre-performance-routine/"},
+    {label: "Tribune, Empire Sports Medicine Series: Preparing your mind for performance (mental preparation, breathing, imagery, self-talk)", href: "https://www.tribune242.com/news/2026/sep/03/empire-sports-medicine-series-preparing-your-mind-for-performance/"},
+  ]}
+  faqs={faqs}
+  deck="A pre-game routine steadies focus, regulates arousal, and turns nerves into readiness. Here is how to build one, step by step, from the night before to the final minute."
+  figcaption="AI-generated illustration of an athlete tying his shoes on the bench before a game in a bright gym. Not a real athlete."
+  toc={[
+    { id: "what-is", label: "What a pre-game routine actually is" },
+    { id: "why-it-works", label: "Why it works: three mechanisms" },
+    { id: "night-before", label: "The night before" },
+    { id: "game-day", label: "Game day: the hours before" },
+    { id: "final-minutes", label: "The final minutes" },
+    { id: "building", label: "Building your own routine" },
+    { id: "routine-vs-superstition", label: "Routine vs superstition" },
+    { id: "mistakes", label: "The mistakes people make" },
+    { id: "faq", label: "Common questions" },
+    { id: "sources", label: "Sources" },
+  ]}
+  ctaKicker="NEXT STEP"
+  ctaTitle="Build your routine in training, not on game day."
+  ctaPrimary={{ label: "Visualization guide", href: "/blog/visualization-for-athletes/" }}
+  ctaSecondary={{ label: "Mental skills guide", href: "/mental-skills/" }}
+>
+<p>Pre-game routines for athletes are the most reliable tool I know for turning nerves into readiness. A routine is a consistent sequence of thoughts and actions an athlete runs before performing. It steadies attention, regulates arousal, and lets the body execute what it has already practiced, without the mind getting in the way. The best athletes I have watched do not have the most complicated routines. They have the most consistent ones.</p>
+
+<div class="takeaways"><h2>Key Takeaways</h2><ul>
+  <li>A pre-game routine is a structured, consistent sequence of task-relevant thoughts and actions before performing, and the two words that matter are structured and consistently.</li>
+  <li>It works three ways: it protects attention from conscious monitoring under pressure, it regulates arousal into the useful zone, and it becomes a conditioned trigger for readiness.</li>
+  <li>The night before is for process goals, logistics, and one brief rehearsal, not for new plans or anxious over-rehearsal.</li>
+  <li>The final-minutes routine follows Singer's five steps: readying, imaging, focusing, executing, and evaluating, with one external cue and one short cue word.</li>
+  <li>Build the routine in training, keep the final sequence under thirty seconds, test it unchanged for at least four competitions, and judge it on focus, not on one result.</li>
+  <li>A routine prepares attention and arousal. A superstition claims an unrelated action controls the outcome. If missing a step makes the game feel lost, it has crossed the line.</li>
+</ul></div>
+
+<h2 id="what-is">What a Pre-Game Routine Actually Is</h2>
+
+<p>A pre-performance routine is a structured sequence of task-relevant thoughts and actions that an athlete executes consistently in the moments immediately before a self-paced skill. That is the definition used in the applied sport psychology literature, and the two words that matter in it are structured and consistently.</p>
+
+<p>Structured means every step has a job: settle the body, picture the performance, pick one focus, execute, then evaluate. Consistently means the same steps, in the same order, every time. A routine that changes every game is not a routine. It is improvisation.</p>
+
+<p>Researchers divide preparatory routines into three periods. The pre-competitive activity routine covers the day before and the hours before competition. The pre-performance routine covers the moments right before each attempt. The post-performance routine covers what happens after, how the athlete resets for the next attempt. This guide covers the first two in detail, and the reset at the end.</p>
+
+<h2 id="why-it-works">Why It Works: Three Mechanisms</h2>
+
+<p>First, a routine protects attention. Under pressure, skilled performers tend to start monitoring their own mechanics consciously, thinking step by step about a movement that normally runs on autopilot. That conscious monitoring disrupts fluency. A routine occupies the attentional space that pressure would otherwise fill, and it channels attention toward one external cue at a time.</p>
+
+<p>Second, a routine regulates arousal. Anxiety and excitement share the same physical signature: elevated heart rate, faster breathing, heightened activation. A routine that includes slow breathing and a cue word gives the athlete a procedural way to bring arousal into the zone where performance is best, instead of leaving it to chance.</p>
+
+<p>Third, a routine becomes a conditioned trigger. Through repeated pairing, the routine itself starts to signal readiness. This is classical conditioning applied to performance: the sequence that always precedes focused execution becomes a cue for the focused state. That is why the routine must stay the same. Change it every week and no association forms.</p>
+
+<p>The evidence is strong. A meta-analysis of 112 effect sizes, reported by Rupprecht and colleagues, found pre-performance routines improved sporting performance, with a larger effect under high-pressure conditions than under standard conditions. Routines that combined several elements, such as temporal pacing, breath control, and imagery, worked better than single-element routines.</p>
+
+<h2 id="night-before">The Night Before: The Pre-Competitive Routine</h2>
+
+<h3>Step 1, review process goals, not outcomes</h3>
+<p>Spend ten minutes reviewing the specific technical and tactical elements you intend to execute. Not the score, not the result, the actions. Write down two or three process goals, such as first-step quickness, or staying low through the turn.</p>
+
+<h3>Step 2, remove logistical uncertainty</h3>
+<p>Lay out every piece of equipment, prepare nutrition, confirm the travel plan and the schedule. Each unresolved logistic is a potential stress trigger the next morning. The goal is to remove every variable that can be removed in advance, so the morning is only about the game.</p>
+
+<h3>Step 3, rehearse the plan once, briefly</h3>
+<p>Close your eyes and run through the first minutes of the competition: arrival, warm-up, the first play. Picture it from inside your own body, not from the stands. Keep it short, five minutes, and stop while it feels clear. Long, anxious rehearsal the night before does more harm than good.</p>
+
+<h3>Step 4, protect sleep without fighting it</h3>
+<p>Many athletes sleep badly before a big competition, and that is normal. Do not lie in bed calculating how little sleep you are getting. Keep the room cool and dark, put the phone away, and trust that one imperfect night does not decide the performance. The routine did its work already.</p>
+
+<h2 id="game-day">Game Day: The Hours Before</h2>
+
+<h3>Step 5, keep the morning ordinary</h3>
+<p>Eat what you normally eat. Arrive when you normally arrive. A new breakfast, a new playlist, a new superstition on game day adds novelty, and novelty adds arousal. The morning is for familiarity, not for experiments.</p>
+
+<h3>Step 6, warm up the body in the same order every time</h3>
+<p>A fixed warm-up sequence, light movement, then dynamic stretches, then sport-specific drills at increasing intensity, does two jobs at once. It prepares the muscles, and it signals to the nervous system that the familiar sequence has started.</p>
+
+<h3>Step 7, do a short arousal check</h3>
+<p>Ask one question: am I too flat, or too wired? If you are flat, add energy: faster movement, louder self-talk, music with a stronger beat. If you are wired, slow down: longer exhales, a slower walk, a quieter voice. The routine is not one speed. It is a way to steer yourself toward the middle.</p>
+
+<h2 id="final-minutes">The Final Minutes: The Pre-Performance Routine</h2>
+
+<p>This is the core of the guide, and it follows Singer's five-step model: readying, imaging, focusing, executing, evaluating.</p>
+
+<h3>Step 8, readying</h3>
+<p>Settle into the same physical starting position every time. Feet in the same place, hands the same way, one slow breath. A basketball player bounces the ball a specific number of times before a free throw. A tennis player settles into the same stance before serving. A sprinter settles into the blocks with the same sequence. The physical sameness is the point.</p>
+
+<h3>Step 9, imaging</h3>
+<p>Picture the performance itself, not the podium. The sprinter pictures leaving the blocks, the acceleration, staying technically composed at full speed. The swimmer pictures the start, the breakout, the stroke rhythm, the turns, the finish. The basketball player pictures the free throw in a noisy gym. Imagery works best when it is specific, brief, and from inside the body, and when it is trained like a physical skill, not used once on game day.</p>
+
+<h3>Step 10, focusing</h3>
+<p>Pick one external cue and one cue word. The cue is something outside yourself: a spot on the floor, a target on the green, the seam of the ball. The cue word is short and instructional, such as smooth, commit, finish, or stay tall. Say it once, quietly, to yourself. One cue, one word. Two cues split attention, and a long sentence is not a cue.</p>
+
+<h3>Step 11, executing</h3>
+<p>Go, without checking the mechanics. Trust the practiced movement. The routine has done its job by this point: attention is on the cue, arousal is in range, the body knows the movement. Deliberate attention on the mechanics now is exactly what the routine was built to prevent.</p>
+
+<h3>Step 12, evaluating, briefly, then resetting</h3>
+<p>After the attempt, take one breath and ask one question: did I follow the routine, or did I skip a step? Judge the routine, not the result. A good routine can precede a missed shot, and a skipped routine can precede a lucky one. Then run the post-performance reset: a breath, a physical reset such as walking to the same spot, and the routine starts again for the next attempt.</p>
+
+<h2 id="building">Building Your Own Routine</h2>
+
+<p>Start small. Pick five steps, no more: one breath, one image, one cue, one execution, one reset. Practice the sequence in training first, at low pressure, until it runs without thinking. Then use it in a practice game, then in a real one. A routine that has never been tested under pressure is a plan, not a routine.</p>
+
+<p>Test it the way a scientist would. Keep the routine the same for at least four competitions and note two things after each one: did you follow every step, and how was your focus in the first minutes? Change one element at a time if something is not working. Change everything at once and you will never know what helped.</p>
+
+<p>Make it yours. A routine borrowed wholesale from another athlete rarely fits, because it was built for their sport, their position, and their temperament. Use the structure in this guide, then fill it with your own cues, your own words, and your own timing. The structure is universal. The details are personal.</p>
+
+<h2 id="routine-vs-superstition">Routine vs Superstition: The Line</h2>
+
+<p>A routine and a superstition can look alike, and the difference matters. A routine is a set of task-relevant actions that prepare attention and arousal. A superstition is a belief that an unrelated action controls the outcome, such as lucky socks deciding the game.</p>
+
+<p>The test is simple. If you cannot do a step, can you still perform? If the answer is yes, it is a routine, and a missed step is a small loss. If the answer is no, if missing the step makes you feel the game is already lost, it has become a superstition, and it is now adding pressure instead of removing it. Keep the steps that prepare you. Drop the ones that only reassure you.</p>
+
+<h2 id="mistakes">The Mistakes People Make With It</h2>
+
+<p>The most common mistake is building the routine on game day. A routine built under pressure has no association behind it, no practice behind it, and no trust behind it. Build it in training, where mistakes are cheap.</p>
+
+<p>The second mistake is making it too long. A routine that takes two minutes before every attempt will be skipped when time is short, and a skipped routine teaches the athlete that the routine is optional. Keep the final-minutes sequence under thirty seconds.</p>
+
+<p>The third mistake is filling it with outcome thoughts. "Do not miss" directs attention toward the very outcome the athlete is trying to avoid. Useful self-talk is brief and instructional: what to do, not what to avoid.</p>
+
+<p>The fourth mistake is judging the routine by one result. A routine improves the odds of good performance. It does not guarantee any single outcome. Judge it over four competitions, on focus and consistency, not on one score.</p>
+
+  <h2 id="faq">Frequently Asked Questions</h2>
+  <div class="faq-list">
+    <details><summary>What is a pre-game routine in sports psychology?</summary><div class="faq-answer"><p>A consistent sequence of thoughts and actions an athlete runs before performing, such as a breath, a mental image, a cue word, and the execution itself. It steadies focus, regulates arousal, and lets practiced movement run without conscious interference.</p></div></details>
+    <details><summary>How long should a pre-game routine take?</summary><div class="faq-answer"><p>The final-minutes sequence should take under thirty seconds. The longer preparation, the night before and the warm-up, can take longer, but the sequence right before each attempt must be short enough to run every time, even under time pressure.</p></div></details>
+    <details><summary>What should I include in my pre-game routine?</summary><div class="faq-answer"><p>Five elements: readying (same starting position, one slow breath), imaging (a brief, specific picture of the performance), focusing (one external cue and one short cue word), executing (go without checking mechanics), and evaluating (one breath, judge the routine, reset for the next attempt).</p></div></details>
+    <details><summary>Do pre-game routines actually improve performance?</summary><div class="faq-answer"><p>Yes, according to the research. A meta-analysis of 112 effect sizes found pre-performance routines improved sporting performance, with a larger effect under high-pressure conditions. Routines that combined several elements, such as pacing, breath control, and imagery, worked better than single-element routines.</p></div></details>
+    <details><summary>What is the difference between a routine and a superstition?</summary><div class="faq-answer"><p>A routine is a set of task-relevant actions that prepare attention and arousal. A superstition is a belief that an unrelated action controls the outcome. If missing a step makes the game feel already lost, it has become a superstition.</p></div></details>
+    <details><summary>How do I build a pre-game routine that sticks?</summary><div class="faq-answer"><p>Start with five steps, practice them in training at low pressure until they run without thinking, then use them in a practice game and then in competition. Keep the routine unchanged for at least four competitions, change one element at a time if needed, and judge it on focus and consistency, not on one score. This is general information about performance, not advice for any individual athlete.</p></div></details>
+  </div>
+
+<p>In-text citations: Singer, R. N. (1988). Strategies and metastrategies in learning and performing self-paced athletic skills. The Sport Psychologist, 2(1), 49-68; Cotterill, S. (2010). Pre-performance routines in sport: Current understanding and future directions. International Review of Sport and Exercise Psychology, 3(2), 132-153; Hanin, Y. L. (2000). Individual Zones of Optimal Functioning (IZOF) model.</p>
+</ArticleLayout>
