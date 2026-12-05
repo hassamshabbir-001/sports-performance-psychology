@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Confidence in Sports: How Athletes Build It",
+    excerpt: "Confidence in sports is built, not born. How athletes build it through mastery, preparation, modeling, and self-talk, based on Bandura and Vealey's research.",
+    image: "/images/hero-confidence-in-sports.webp",
+    alt: "An athlete seen from behind standing tall on a running track at sunrise, hands on hips, looking toward an empty stadium",
+    href: "/blog/confidence-in-sports/",
+    date: "2026-12-05",
+    category: "Mental skills",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "Pre-Game Routines for Athletes: A Step-by-Step Guide",
     excerpt: "Pre-game routines for athletes, step by step: the night before, warm-up, and the final minutes. Build a routine that steadies focus and holds up under pressure.",
     image: "/images/hero-pre-game-routines.webp",
