@@ -1,0 +1,126 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+const faqs = [
+  {
+    "q": "Does pressure affect beginners and experts differently?",
+    "a": "Yes, and this is widely missed. Explicit monitoring mainly harms well-learned skills, so experts choke by thinking about mechanics they no longer need. Beginners still need conscious control to perform at all, and research reviewed by Gray (2011) shows directing less skilled performers away from execution can hurt them. Match the advice to the skill level."
+  },
+  {
+    "q": "Is a racing heart a sign I am about to choke?",
+    "a": "Not by itself. Somatic anxiety, the body symptoms, has a weaker and less consistent link to performance than cognitive anxiety, the worrying thoughts, in Martens, Vealey, and Burton's (1990) framework. What predicts trouble is attention turning to threat or mechanics. A fast heart with eyes on target is a ready athlete, not a failing one."
+  },
+  {
+    "q": "How long should I look at the target before shooting?",
+    "a": "There is no universal number, and anyone selling one is guessing. Quiet eye durations differ by sport and task. What transfers is consistency: the same anchor point, held steadily through your routine, on every attempt. Train the steadiness, not a stopwatch figure."
+  },
+  {
+    "q": "Should I trust my gut or think it through?",
+    "a": "It depends on time and experience. In fast play with trained intuition, Johnson and Raab (2003) and Raab and Laborde (2011) favor the first option. In stoppages, set pieces, and strategy choices, deliberation earns its keep. The skill is knowing which situation you are in before pressure decides for you."
+  },
+  {
+    "q": "Can pressure training backfire?",
+    "a": "It can if the dose is wrong. Heavy consequences on every rep can teach dread instead of acclimatization, and pressure work during technique learning interferes with the conscious attention new skills need. Oudejans and Pijpers (2009) used graded, repeated exposure over weeks. Build up, and keep some practice calm and purely technical."
+  },
+  {
+    "q": "What should I do in the ten seconds after a mistake?",
+    "a": "Run a reset you have rehearsed: exhale slowly, put your eyes on your anchor, say your one external cue, and name the next job in plain words. Do not review the error until a break. The goal is to protect the next decision's attention, because rumination is how one mistake becomes three."
+  }
+];
+---
+
+<ArticleLayout
+  title="Decision Making Under Pressure: Focus First"
+  description="Decision making under pressure breaks down when focus turns inward. Choking research, quiet eye findings, and a practical focus-first framework for athletes."
+  date="2026-12-06"
+  minutes={11}
+  heroImage="/images/hero-decision-making-under-pressure.webp"
+  heroAlt="A basketball player seen from behind holding the ball at the free throw line, looking toward the hoop in a packed arena"
+  heroWidth={1920}
+  heroHeight={1280}
+  sources={[
+    {label: "Journal of Sport & Exercise Psychology, Attentional focus, dispositional reinvestment, and skilled motor performance under pressure (Jackson, Ashford & Norsworthy, 2006)", href: "https://bura.brunel.ac.uk/bitstream/2438/6830/2/Jackson%20etal%202006%20Footy%20Hockey%20reinv.pdf"},
+    {label: "Quarterly Journal of Experimental Psychology, Training with anxiety has a positive effect on expert perceptual-motor performance under pressure (Oudejans & Pijpers, 2009)", href: "https://psycnet.apa.org/record/2009-10108-013"},
+    {label: "Brain Sciences, High-pressure game conditions affect quiet eye depending on the player's expertise (Giancamilli et al., 2022)", href: "https://mdpi-res.com/d_attachment/brainsci/brainsci-12-00286/article_deploy/brainsci-12-00286-v2.pdf"},
+    {label: "Research Quarterly for Exercise and Sport, When to blink and when to think (Raab & Laborde, 2011)", href: "https://pubmed.ncbi.nlm.nih.gov/21462689/"},
+  ]}
+  faqs={faqs}
+  deck="Pressure rarely removes skill. It moves attention. Here is what choking research and eye-tracking studies show, and a focus-first framework built from that evidence."
+  figcaption="AI-generated illustration of a basketball player seen from behind at the free throw line, looking toward the hoop in a packed arena. Not a real athlete."
+  toc={[
+    { id: "two-ways", label: "Two ways attention fails" },
+    { id: "quiet-eye", label: "The quiet eye" },
+    { id: "fewer-options", label: "Fewer options, better decisions" },
+    { id: "framework", label: "A focus-first framework" },
+    { id: "train", label: "Practice under pressure" },
+    { id: "evidence", label: "What the evidence shows" },
+    { id: "mistakes", label: "Mistakes that make it worse" },
+    { id: "faq", label: "Common questions" },
+    { id: "sources", label: "Sources" },
+  ]}
+  ctaKicker="NEXT STEP"
+  ctaTitle="Protect your focus first. The decision follows."
+  ctaPrimary={{ label: "Confidence in sports guide", href: "/blog/confidence-in-sports/" }}
+  ctaSecondary={{ label: "Pre-game routines guide", href: "/blog/pre-game-routines-for-athletes/" }}
+>
+<p>Decision making under pressure rarely fails because an athlete suddenly loses skill. It fails because attention moves. In my reading of this research, that one idea explains most late-game errors better than talk about nerves or character. The skill is still there. The focus that was guiding it has gone somewhere else: inward to mechanics, outward to the crowd and the score, or backward to the last mistake. This guide is about putting focus back where the decision needs it, first, before technique and before tactics. I will show what pressure does to attention, what eye-tracking studies reveal, why fewer options often beat more options, and a practical framework built from that evidence.</p>
+<!-- editor-note: credentials block to be added here at the approval stage. Do not publish credentials or license claims before that decision. -->
+<div class="takeaways"><h2>Key Takeaways</h2><ul>
+  <li>Choking is a sharp drop in performance despite ability and preparation, in Baumeister and Showers' (1986) definition. The skill does not vanish; attention goes to the wrong place.</li>
+  <li>Pressure disrupts decisions through two routes: worry that occupies working memory, and self-focus that makes athletes consciously steer movements that normally run automatically.</li>
+  <li>Eye-tracking research finds that elite performers hold a longer final fixation on the target, called the quiet eye, and anxiety shortens it. Gaze steadiness is a visible sign of decision readiness.</li>
+  <li>In fast team play, generating more options made choices worse in Johnson and Raab's (2003) handball study. The first option that comes to mind is often the best one an experienced player has.</li>
+  <li>A focus-first sequence helps: anchor your eyes on one external target, use one external cue word, commit to the first good option, pre-decide your if-then plans, and reset fast after errors.</li>
+  <li>Practicing under mild, graded pressure works. A meta-analysis by Low and colleagues (2021) of 14 studies found a medium effect on performance under pressure.</li>
+</ul></div>
+<h2 id="two-ways">Decision Making Under Pressure: Two Ways Attention Fails</h2>
+<p>Psychologists have studied this failure for forty years. Baumeister and Showers (1986) defined choking under pressure as inferior performance despite striving and incentives for superior performance. The definition matters because it rules out the lazy explanations. The athlete cares. The athlete is trying. Performance still drops. Something in the processing changes, and the research points to attention.</p>
+<p>The first route is distraction. Worry about the outcome, the crowd, selection, or the last error occupies working memory, the mental space you use to hold options and read the play. Attentional control theory, set out by Eysenck and colleagues (2007), describes anxiety weakening the goal-directed part of attention and strengthening the part that reacts to whatever looks threatening. Martens, Vealey, and Burton (1990) found the same pattern from the anxiety side: cognitive anxiety, the worrying kind, is the component most reliably linked to worse performance. A player in this state is not deciding slowly because they lack knowledge. They are deciding with part of their mind already spent.</p>
+<p>The second route is self-focus. Under pressure, skilled athletes sometimes start consciously steering movements that normally run on their own: the wrist angle on the shot, the steps in the approach, the mechanics of a pass they have made ten thousand times. Beilock and Carr (2001) showed how this explicit monitoring breaks down well-learned skills, and Masters (1992) described the same process as reinvestment, falling back on explicit rules under stress. Jackson, Ashford, and Norsworthy (2006) tested it directly in field hockey and soccer dribbling: asking skilled players to focus on their movement under high pressure made performance worse, and players who scored high on a reinvestment measure were the most vulnerable.</p>
+<p>My way of putting these two routes together is an attention budget. You have a limited amount of attention to spend in the seconds before a decision. Worry spends it on threat. Self-focus spends it on mechanics. Whatever is left is what you decide with. Pressure does not always hurt, and athletes sometimes produce their best work when stakes are highest. The difference, as I read the evidence, is rarely how much pressure they feel. It is where their attention lands while they feel it.</p>
+<h2 id="quiet-eye">The Quiet Eye: Focus You Can See</h2>
+<p>If attention is the mechanism, gaze is where you can watch it happen. Joan Vickers (1996) found that elite basketball players held their final fixation on the hoop longer before successful free throws than before misses, and longer than less skilled players. She named that final steady look the quiet eye: a fixation of at least 100 milliseconds, within three degrees of visual angle, on the target just before the movement begins.</p>
+<p>This was not a one-off finding. A meta-analysis by Lebeau and colleagues (2016) found a large effect separating experts from non-experts on quiet eye duration, and longer quiet eye on successful attempts than unsuccessful ones, including within the same athlete. Pressure attacks exactly this behavior. Wilson, Vine, and Wood (2009) had ten basketball players shoot free throws under low and high anxiety. Under anxiety, the quiet eye got shorter, the eyes jumped between more spots, and fewer shots went in. More recently, Giancamilli and colleagues (2022) studied 21 basketball players taking three-point shots under combined time and score pressure. In the highest-pressure condition, elite players kept a longer quiet eye during the shot than semi-elite players.</p>
+<p>Read those studies together and a practical point emerges. A steady final look is not a superstition or a pose. It appears to be the visible part of the brain organizing the movement and the decision together. When anxiety shortens it, the decision is being made with scattered information. When an athlete protects it, they give the decision its best input. That is why the framework below starts with the eyes.</p>
+<h2 id="fewer-options">Fewer Options, Better Decisions</h2>
+<p>The second surprise in this literature concerns options. Common sense says a good decision weighs every possibility. In fast sport, the evidence says the opposite. Johnson and Raab (2003) showed handball players frozen video of attack situations and asked them to name the first option that came to mind, then generate as many options as they could, then choose the best. The more options players generated, the worse their final choice was, as judged by an expert panel. About 60 percent of the time, players chose the first option they had generated anyway.</p>
+<p>Raab and Laborde (2011) found the same pattern from the preference side. Among 54 handball players, those who preferred intuitive decisions made faster and better tactical choices than deliberative decision makers, and experts were more intuitive than near-experts and non-experts.</p>
+<p>The explanation is memory, not magic. Experienced players generate options in order of quality, because years of play have wired the good responses to surface first. Deliberation then mostly adds weaker options and doubt. But hold the caveat clearly, because it decides how you should use this: the first option is only as good as the experience behind it. A beginner's first option is often the obvious wrong one. Take-the-first is a strategy for trained intuition, and training is what makes the first option worth taking.</p>
+<h2 id="framework">A Focus-First Framework for Pressure Moments</h2>
+<p>Here is the sequence I recommend, built from the findings above. It is deliberately short, because a framework you cannot remember at match point is decoration.</p>
+<p>One distinction runs through every step. Execution decisions, how to perform a skill you own, should be as automatic as possible under pressure. Tactical decisions, which option to choose, need your eyes and your trained intuition, not a committee meeting in your head. Most pressure errors come from mixing the two up: deliberating over mechanics that should be automatic, and rushing tactical choices that deserved one steady look. The sequence below keeps each kind of decision in its place.</p>
+<h3>Step 1, anchor your eyes</h3>
+<p>Before a self-paced action, pick one external target and hold your gaze on it through your routine: the rim on a free throw, a spot on the ball for a serve, the far corner for a penalty. You are protecting the quiet eye on purpose instead of hoping it survives. In open play the anchor moves, but the principle holds: eyes on the information that decides, not on the threat. Penalty research summarized by Alder, Causer, and Poolton (2019) found anxious players fixating longer on the goalkeeper, the threat, and less on the target area. Look where you want the ball to go.</p>
+<h3>Step 2, use one external cue word</h3>
+<p>Attention research reviewed by Gray (2011) shows that focusing on the effect of the movement, rather than the body parts producing it, protects skilled performance. "Through the rim." "Smooth to target." "Tall and strike." One cue, aimed outward. The moment you start listing mechanics, you have switched into the self-focus route that breaks automatic skills.</p>
+<h3>Step 3, commit to the first good option</h3>
+<p>If the situation allows a stoppage, deliberate then. In live play, take the option your trained eye offered first and execute it fully. A decent option executed with commitment usually beats a perfect option executed late and half-hearted. As an illustration, not a real case: a guard driving into traffic who sees the kick-out pass first should throw it, not scan for two more options while the defense closes. The scan feels thorough. The evidence says it costs quality.</p>
+<h3>Step 4, pre-decide what you can</h3>
+<p>Every if-then plan you settle before competition is one less open question under pressure. If they press full court, we break it this way. If I miss two in a row, my next shot is a drive, not a jumper. If the wind picks up, I take one more club. You are moving decisions from the loudest moment to the quietest one, where your attention budget is full.</p>
+<h3>Step 5, reset in ten seconds after an error</h3>
+<p>Error, then rumination, is how one mistake becomes three. The reset is mechanical: exhale, eyes to your anchor, say your cue, name the next job in plain words. "Next play, guard the drive." You are not pretending the error did not happen. You are refusing to spend the next decision's budget on it.</p>
+<h2 id="train">Train It: Practice Under Pressure on Purpose</h2>
+<p>None of this holds if competition is the first place you meet pressure. The strongest practical finding in this field is that practicing with anxiety prevents choking. Oudejans and Pijpers (2009) ran two experiments. Seventeen expert basketball players practiced free throws for five weeks, with or without induced anxiety. Seventeen expert dart players practiced high or low on a climbing wall. In both studies, only the groups that trained with anxiety kept their performance in the anxious post-test. Low and colleagues (2021) pooled 14 pressure-training studies with 394 participants, from novices to elite athletes and police officers, and found a medium average effect on performance under pressure.</p>
+<p>Quiet eye can be trained the same way. Vine and Wilson (2011) trained 16 novices over 520 free throws in eight days. The group taught to hold a steady final look kept steadier gaze and shot better in a pressure test than a group given technique tips only.</p>
+<p>In practice, add one pressure ingredient at a time: a consequence for missing, a small audience, a scoreboard, a time limit, tired legs. Keep technique learning separate, in calm conditions, because new mechanics need conscious attention and pressure training is for protecting finished skills. Grade the dose. The goal is acclimatization, not punishment.</p>
+<h2 id="evidence">What the Evidence Does and Does Not Show</h2>
+<p>Honesty about limits matters more than another tip. Most gaze and choking studies are small: ten players here, seventeen there, twenty-one there. Laboratory pressure, even cleverly induced, is not a cup final. The quiet eye evidence is strongest for aiming and self-paced tasks like free throws, putting, and darts. Open-play decisions, where the right target changes every second, rest on thinner direct evidence, and the take-the-first work comes largely from video-based handball tasks judged by expert panels, not live match outcomes.</p>
+<p>Effects are also medium, not magic. Pressure training improves the odds; it does not make anyone immune. And people differ: athletes high in reinvestment, the tendency to consciously control movement, are more vulnerable to the self-focus route, which is useful self-knowledge, not a label to hide behind.</p>
+<p>What the evidence does support, across forty years and several methods, is the direction of the fix. Attention is the lever. Protect the final look, aim focus outward, trust trained first options, pre-decide what you can, and practice with pressure before it counts. That will not remove pressure. It will stop pressure from spending your attention for you.</p>
+<h2 id="mistakes">Mistakes That Make Pressure Worse</h2>
+<p>"Just calm down" is the most common and least useful advice in sport. A fast heartbeat is not the enemy; where attention goes is. Athletes who fight their own arousal spend budget on the fight. Read activation as readiness and aim it.</p>
+<p>Thinking through technique mid-action is the second mistake. Mechanics belong in training and in the pause before execution, not during it. If a cue is needed in the moment, make it one external word.</p>
+<p>The third mistake is treating a choke as a character verdict. The research describes an attentional event, not a moral one. Athletes who believe a bad moment defines them carry it into the next decision, which is exactly how one error becomes a pattern. Treat it as information about focus, fix the focus, and move on.</p>
+
+  <h2 id="faq">Frequently Asked Questions</h2>
+  <div class="faq-list">
+    <details><summary>Does pressure affect beginners and experts differently?</summary><div class="faq-answer"><p>Yes, and this is widely missed. Explicit monitoring mainly harms well-learned skills, so experts choke by thinking about mechanics they no longer need. Beginners still need conscious control to perform at all, and research reviewed by Gray (2011) shows directing less skilled performers away from execution can hurt them. Match the advice to the skill level.</p></div></details>
+    <details><summary>Is a racing heart a sign I am about to choke?</summary><div class="faq-answer"><p>Not by itself. Somatic anxiety, the body symptoms, has a weaker and less consistent link to performance than cognitive anxiety, the worrying thoughts, in Martens, Vealey, and Burton's (1990) framework. What predicts trouble is attention turning to threat or mechanics. A fast heart with eyes on target is a ready athlete, not a failing one.</p></div></details>
+    <details><summary>How long should I look at the target before shooting?</summary><div class="faq-answer"><p>There is no universal number, and anyone selling one is guessing. Quiet eye durations differ by sport and task. What transfers is consistency: the same anchor point, held steadily through your routine, on every attempt. Train the steadiness, not a stopwatch figure.</p></div></details>
+    <details><summary>Should I trust my gut or think it through?</summary><div class="faq-answer"><p>It depends on time and experience. In fast play with trained intuition, Johnson and Raab (2003) and Raab and Laborde (2011) favor the first option. In stoppages, set pieces, and strategy choices, deliberation earns its keep. The skill is knowing which situation you are in before pressure decides for you.</p></div></details>
+    <details><summary>Can pressure training backfire?</summary><div class="faq-answer"><p>It can if the dose is wrong. Heavy consequences on every rep can teach dread instead of acclimatization, and pressure work during technique learning interferes with the conscious attention new skills need. Oudejans and Pijpers (2009) used graded, repeated exposure over weeks. Build up, and keep some practice calm and purely technical.</p></div></details>
+    <details><summary>What should I do in the ten seconds after a mistake?</summary><div class="faq-answer"><p>Run a reset you have rehearsed: exhale slowly, put your eyes on your anchor, say your one external cue, and name the next job in plain words. Do not review the error until a break. The goal is to protect the next decision's attention, because rumination is how one mistake becomes three.</p></div></details>
+  </div>
+
+<p>In-text citations: Baumeister, R. F., &amp; Showers, C. J. (1986). A review of paradoxical performance effects: Choking under pressure in sports and mental tests. European Journal of Social Psychology, 16(4), 361-383; Beilock, S. L., &amp; Carr, T. H. (2001). On the fragility of skilled performance: What governs choking under pressure? Journal of Experimental Psychology: General, 130(4), 701-725; Eysenck, M. W., Derakshan, N., Santos, R., &amp; Calvo, M. G. (2007). Anxiety and cognitive performance: Attentional control theory. Emotion, 7(2), 336-353; Jackson, R. C., Ashford, K. J., &amp; Norsworthy, G. (2006). Attentional focus, dispositional reinvestment, and skilled motor performance under pressure. Journal of Sport &amp; Exercise Psychology, 28(1), 49-68; Johnson, J. G., &amp; Raab, M. (2003). Take the first: Option-generation and resulting choices. Organizational Behavior and Human Decision Processes, 91(2), 215-229; Lebeau, J. C., et al. (2016). Quiet eye and performance in sport: A meta-analysis. Journal of Sport &amp; Exercise Psychology, 38(5), 441-457; Low, W. R., et al. (2021). Pressure training meta-analysis of 14 studies; Martens, R., Vealey, R. S., &amp; Burton, D. (1990). Competitive anxiety in sport. Human Kinetics; Masters, R. S. W. (1992). Knowledge, knerves and know-how. British Journal of Psychology, 83(3), 343-358; Oudejans, R. R. D., &amp; Pijpers, J. R. (2009). Training with anxiety has a positive effect on expert perceptual-motor performance under pressure. Quarterly Journal of Experimental Psychology, 62(8), 1631-1647; Raab, M., &amp; Laborde, S. (2011). When to blink and when to think. Research Quarterly for Exercise and Sport, 82(1), 89-98; Vickers, J. N. (1996). Visual control when aiming at a far target. Journal of Experimental Psychology: Human Perception and Performance, 22(2), 342-354; Wilson, M. R., Vine, S. J., &amp; Wood, G. (2009). The influence of anxiety on visual attentional control in basketball free throw shooting. Journal of Sport &amp; Exercise Psychology, 31(2), 152-168; Giancamilli, F., et al. (2022). High-pressure game conditions affect quiet eye depending on the player's expertise. Brain Sciences, 12(2), 286; Gray, R. (2011). Links between attention, performance pressure, and movement in skilled motor action. Current Directions in Psychological Science, 20(5), 301-306; Vine, S. J., &amp; Wilson, M. R. (2011). Quiet eye training: The acquisition, refinement and resilient performance of targeting skills. European Journal of Sport Science, 11(4), 235-242; Alder, D., Causer, J., &amp; Poolton, J. M. (2019). Training under pressure. In Williams &amp; Jackson (Eds.), Anticipation and Decision Making in Sport. Routledge.</p>
+</ArticleLayout>

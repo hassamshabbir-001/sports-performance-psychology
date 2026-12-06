@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Decision Making Under Pressure: Focus First",
+    excerpt: "Decision making under pressure breaks down when focus turns inward. Choking research, quiet eye findings, and a practical focus-first framework for athletes.",
+    image: "/images/hero-decision-making-under-pressure.webp",
+    alt: "A basketball player seen from behind holding the ball at the free throw line, looking toward the hoop in a packed arena",
+    href: "/blog/decision-making-under-pressure-focus/",
+    date: "2026-12-06",
+    category: "Mental skills",
+    width: 1920,
+    height: 1280,
+  },
+  {
     title: "Confidence in Sports: How Athletes Build It",
     excerpt: "Confidence in sports is built, not born. How athletes build it through mastery, preparation, modeling, and self-talk, based on Bandura and Vealey's research.",
     image: "/images/hero-confidence-in-sports.webp",
