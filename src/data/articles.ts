@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Self-Talk in Sports Psychology: A Guide for Athletes",
+    excerpt: "Self-talk in sports psychology explained with evidence: instructional vs motivational cues, meta-analysis findings, and a practical cue-word framework for athletes.",
+    image: "/images/hero-self-talk-in-sports-psychology.webp",
+    alt: "A tennis player seen from behind standing at the baseline of an empty court at golden hour, head bowed in concentration before serving",
+    href: "/blog/self-talk-in-sports-psychology/",
+    date: "2026-12-07",
+    category: "Mental skills",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "Decision Making Under Pressure: Focus First",
     excerpt: "Decision making under pressure breaks down when focus turns inward. Choking research, quiet eye findings, and a practical focus-first framework for athletes.",
     image: "/images/hero-decision-making-under-pressure.webp",
