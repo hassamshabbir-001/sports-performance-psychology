@@ -35,6 +35,9 @@ const pageUrl = new URL(Astro.url.pathname, site).href;
 const prettyDate = new Date(date + 'T00:00:00').toLocaleDateString('en-US', {
   year: 'numeric', month: 'long', day: 'numeric',
 });
+const prettyUpdated = new Date((updated ?? date) + 'T00:00:00').toLocaleDateString('en-US', {
+  year: 'numeric', month: 'long', day: 'numeric',
+});
 const authorPortrait = '/images/hassam-shabbir-author.webp';
 
 const schema = {
@@ -238,7 +241,7 @@ const schema = {
         </a>
         <dl class="article-dates">
           <div><dt>Published</dt><dd>{prettyDate}</dd></div>
-          <div><dt>Evidence reviewed</dt><dd>{prettyDate}</dd></div>
+          <div><dt>Evidence reviewed</dt><dd>{prettyUpdated}</dd></div>
         </dl>
         <a class="article-process" href="/editorial-standards/">How we research <span aria-hidden="true">→</span></a>
       </div>

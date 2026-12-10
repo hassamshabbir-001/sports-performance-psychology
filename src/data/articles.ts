@@ -82,7 +82,7 @@ export const articles: Article[] = [
     height: 1280,
   },
   {
-    title: "Sports Psychology Job Outlook 2027",
+    title: "Sports Psychology Job Outlook 2027: Growth and Jobs",
     excerpt: "The sports psychology job outlook for 2027: 6% BLS growth, about 11,300 openings a year, and where the jobs are growing, from colleges to esports.",
     image: "/images/sports-psychology-job-outlook-2027-hero.webp",
     alt: "Sports psychology consultant with a clipboard talking to an athlete on a running track",
