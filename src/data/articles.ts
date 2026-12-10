@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Sports Psychology Internships: How to Find and Apply",
+    excerpt: "Sports psychology internships explained: where to find them, who qualifies, paid vs unpaid, CMPC mentored hours, and how to apply with a strong cover letter.",
+    image: "/images/hero-sports-psychology-internships.webp",
+    alt: "A sports psychology intern seen from behind holding a clipboard, watching athletes train on a university running track at golden hour",
+    href: "/blog/sports-psychology-internships/",
+    date: "2026-12-10",
+    category: "Careers",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "Self-Talk in Sports Psychology: A Guide for Athletes",
     excerpt: "Self-talk in sports psychology explained with evidence: instructional vs motivational cues, meta-analysis findings, and a practical cue-word framework for athletes.",
     image: "/images/hero-self-talk-in-sports-psychology.webp",

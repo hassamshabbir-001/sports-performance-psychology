@@ -1,0 +1,126 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+const faqs = [
+  {
+    "q": "Can undergraduates get sports psychology internships?",
+    "a": "Yes, but the role is usually observational or support based: shadowing a consultant, helping with workshops, organizing materials, or assisting with research. Undergraduate interns do not deliver mental performance consulting on their own, because that work requires graduate training and supervised practice. Treat an undergraduate internship as a way to test the field and build references, not as a shortcut into practice."
+  },
+  {
+    "q": "Are sports psychology internships paid?",
+    "a": "Mostly no. Undergraduate and graduate practicum placements are usually unpaid and tied to course credit. Some college athletic departments and performance companies offer small stipends, housing, or tuition support, and postdoctoral fellowships are salaried positions. Budget for the unpaid reality early, and weigh any unpaid offer by the quality of supervision and athlete contact, not by the logo on the building."
+  },
+  {
+    "q": "Do internship hours count toward CMPC certification?",
+    "a": "They can, if the work is applied mental performance consulting supervised by an approved mentor. The CMPC credential from the Association for Applied Sport Psychology requires 400 hours of mentored applied experience. Hours spent observing, doing admin, or sitting in lectures generally do not count the same way, so confirm with your mentor and AASP before you assume a placement qualifies."
+  },
+  {
+    "q": "When should I apply for sports psychology internships?",
+    "a": "Earlier than you think. College athletic department roles for the fall season are often filled in the spring, and graduate practicum placements are arranged through your program months ahead. A practical rhythm: research targets in the fall, apply in late fall and winter for the following academic year, and keep a short list of backup options in case a placement falls through."
+  },
+  {
+    "q": "What if my university has no sports psychology program?",
+    "a": "You still have routes. Volunteer with your campus athletics department, ask a psychology or kinesiology professor about research assistant work, and look at performance companies and private practices near you. Remote roles exist in content, research support, and program operations. What matters is supervised exposure to athletes and a supervisor who can write you a specific letter later."
+  },
+  {
+    "q": "How is an internship different from a practicum?",
+    "a": "In most graduate programs, a practicum is a supervised training placement built into the degree, with set hours and evaluations. An internship is a broader label that can mean anything from a formal, structured training year to a loose volunteer role. Always ask what supervision, athlete contact, and evaluation the placement actually includes, because the title alone tells you very little."
+  }
+];
+---
+
+<ArticleLayout
+  title="Sports Psychology Internships: How to Find and Apply"
+  description="Sports psychology internships explained: where to find them, who qualifies, paid vs unpaid, CMPC mentored hours, and how to apply with a strong cover letter."
+  date="2026-12-10"
+  minutes={10}
+  heroImage="/images/hero-sports-psychology-internships.webp"
+  heroAlt="A sports psychology intern seen from behind holding a clipboard, watching athletes train on a university running track at golden hour"
+  heroWidth={2048}
+  heroHeight={1152}
+  sources={[
+    {label: "Association for Applied Sport Psychology, CMPC certification requirements", href: "https://appliedsportpsych.org/certification/"},
+    {label: "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Psychologists", href: "https://www.bls.gov/ooh/community-and-social-service/psychologists.htm"},
+    {label: "TeamWork Online, sports industry jobs and internships", href: "https://www.teamworkonline.com/"},
+    {label: "NCAA, college athletics careers and member schools", href: "https://www.ncaa.org/"},
+  ]}
+  faqs={faqs}
+  deck="Sports psychology internships are where classroom theory meets real athletes. Here is where they exist, who qualifies at each level, what they pay, and how to apply without wasting a semester."
+  figcaption="AI-generated illustration of a sports psychology intern with a clipboard watching athletes train on a university track at golden hour. Not a real person."
+  toc={[
+    { id: "what-they-are", label: "What internships actually are" },
+    { id: "types", label: "Types by level" },
+    { id: "where", label: "Where internships exist" },
+    { id: "paid", label: "Paid vs unpaid" },
+    { id: "find", label: "How to find them" },
+    { id: "apply", label: "How to apply" },
+    { id: "the-work", label: "What you will actually do" },
+    { id: "convert", label: "Turning it into a job" },
+    { id: "mistakes", label: "Mistakes to avoid" },
+    { id: "faq", label: "Common questions" },
+    { id: "sources", label: "Sources" },
+  ]}
+  ctaKicker="NEXT STEP"
+  ctaTitle="Map the internship onto your career path."
+  ctaPrimary={{ label: "Sports psychology career paths guide", href: "/blog/sports-psychology-career-paths/" }}
+  ctaSecondary={{ label: "Explore sports psychology careers", href: "/careers/" }}
+>
+<p>Sports psychology internships are the bridge between studying mental performance and actually working with athletes. They are also one of the most misunderstood parts of entering this field. Students imagine a posting board full of team roles waiting for applicants. The reality is quieter: most placements are arranged through graduate programs, athletic departments, and direct outreach, and many never appear in a public listing at all. This guide explains what these internships are, where they exist, who qualifies at each level, what they pay, and how to apply in a way that gives you real supervised experience instead of a line on a resume.</p>
+<!-- editor-note: credentials block to be added here at the approval stage. Do not publish credentials or license claims before that decision. -->
+<div class="takeaways"><h2>Key Takeaways</h2><ul>
+  <li>Sports psychology internships come in distinct levels: undergraduate observational roles, graduate practicum placements, mentored hours toward CMPC certification, and postdoctoral fellowships. Each level has different eligibility and different work.</li>
+  <li>The CMPC credential from the Association for Applied Sport Psychology requires 400 hours of mentored applied experience, which is why supervised athlete contact matters more than the prestige of the setting.</li>
+  <li>Most internships and practicums are unpaid. Paid roles exist mainly as stipended assistantships and salaried postdoctoral fellowships.</li>
+  <li>The richest hunting ground is college athletics. Hundreds of NCAA programs employ mental performance staff or contract consultants, and many take graduate trainees.</li>
+  <li>Undergraduate interns observe and assist. They do not deliver consulting on their own, because mental performance work requires graduate training and supervision.</li>
+  <li>Applications reward specificity: a short letter naming the teams, the supervisor, and the skills you bring beats a generic statement about loving sports.</li>
+</ul></div>
+<h2 id="what-they-are">What Sports Psychology Internships Actually Are</h2>
+<p>An internship in this field is supervised, applied experience with athletes, teams, or performance programs. That definition matters because the label gets stretched. Shadowing a consultant for a week is exposure. Running a season of team workshops under a mentor's review is training. Both get called internships, and only one of them moves you toward employability or certification.</p>
+<p>My way of sorting placements is to ask three questions. Who supervises you, and are they qualified to? How much direct contact with athletes will you have, and doing what? How will your work be evaluated? A placement with clear answers to all three is worth more than a famous logo with none. This is also the logic behind certification: the Association for Applied Sport Psychology built its CMPC credential around mentored applied hours precisely because unsupervised enthusiasm is not competence.</p>
+<p>It also helps to know where internships sit in the wider path. A bachelor's degree opens support and assistant roles. A master's degree with supervised practice opens mental performance consulting, especially with CMPC certification. A doctorate plus licensure opens clinical work with athletes. Internships serve each stage differently, which is why the level you are at determines what you should apply for. My guide to <a href="/blog/sports-psychology-career-paths/">sports psychology career paths</a> maps those stages in full.</p>
+<h2 id="types">Types of Internships by Level</h2>
+<h3>Undergraduate internships</h3>
+<p>These are observational and support roles: shadowing sessions with permission, helping run team workshops, preparing materials, assisting with research, and handling program logistics. They suit psychology, kinesiology, and sport management majors who want to test the field before committing to graduate school. Expect to apply directly to campus athletic departments, local performance practices, and university research labs. Expect no pay and no independent work with athletes. What you are buying with your time is clarity and references.</p>
+<h3>Graduate practicum placements</h3>
+<p>For master's and doctoral students, the practicum is the core training placement, usually arranged through your program with partner athletic departments, clinics, or performance organizations. You deliver real services, individual sessions, team talks, and assessments, under a supervisor who reviews your work. This is where the profession is actually learned. Programs with strong applied training maintain these partnerships for you, which is one of the best questions to ask when comparing <a href="/blog/sports-psychology-masters-programs/">sports psychology master's programs</a>: where do your students do their practicum, and with how many athlete contact hours?</p>
+<h3>CMPC mentored experience</h3>
+<p>Graduates working toward CMPC certification need 400 hours of mentored applied experience under an approved mentor. Some of that can come from graduate practicum, and the rest often comes from early-career roles structured as internships or assistantships with a CMPC supervisor. If certification is your goal, read the requirements on the AASP site before accepting any placement, and confirm in writing that your hours will count. My overview of <a href="/degrees/certification/">sports psychology certification</a> explains how the credential fits the career ladder.</p>
+<h3>Postdoctoral fellowships</h3>
+<p>At the top end sit postdoctoral fellowships in sport psychology, typically one to two year salaried positions in university counseling centers, athletic departments, or medical settings. These are for licensed or license-eligible psychologists who want specialized training with athlete populations. They are competitive, they are real jobs, and they are the closest thing this field has to a formal residency. If clinical work with athletes is your aim, this is the placement to plan toward from your first year of doctoral study.</p>
+<h2 id="where">Where Sports Psychology Internships Exist</h2>
+<p>College athletics is the largest and most accessible setting. NCAA programs across divisions employ mental performance consultants, sport psychologists, or contracted providers, and graduate trainees are a normal part of those operations. If your university has an athletics department, that is your first door, whether or not your school offers a sport psychology degree.</p>
+<p>Professional teams and Olympic programs are the most visible settings and the hardest to enter. Roles there are few, rarely advertised as internships, and usually filled through professional networks and graduate program relationships. The U.S. Olympic and Paralympic Committee and national governing bodies do run structured internship programs in various departments, and performance roles occasionally appear. Apply if you qualify, but do not build your whole plan around the most competitive door in the building.</p>
+<p>Private practices and performance companies are the underrated middle. A local mental performance practice may welcome a graduate trainee or an undergraduate assistant, and growing companies that sell mental skills training to schools and teams hire interns for program delivery support, research, and content. Military performance programs, including resilience and human performance units, also take trainees, often through formal channels. For the full map of employers, see my guide on <a href="/blog/where-sports-psychologists-work/">where sports psychologists work</a>.</p>
+<h2 id="paid">Paid vs Unpaid: The Honest Picture</h2>
+<p>Most sports psychology internships are unpaid, and pretending otherwise sets students up for a financial surprise. Undergraduate roles are typically volunteer or for course credit. Graduate practicums are part of tuition you are already paying. Some athletic departments offer stipends, housing, meals, or tuition waivers for graduate assistants, and those packages are worth real money, so ask about them explicitly. Postdoctoral fellowships are salaried.</p>
+<p>The honest way to judge an unpaid placement is by what it returns: qualified supervision, real athlete contact, hours that count toward certification, and a supervisor who will know your work well enough to vouch for it. An unpaid semester with those four things beats a paid semester of filing. The reverse is also true. If a placement offers no supervision and no athlete contact, the fact that it is unpaid is not the main problem. The main problem is that it is not training.</p>
+<h2 id="find">How to Find Sports Psychology Internships</h2>
+<p>Start with the structures that already exist. If you are in a graduate program, your practicum coordinator is the first call, not the last. If you are an undergraduate, your campus athletics department, your psychology department's research labs, and your university career center are the starting triangle.</p>
+<p>Then go where the field posts. The Association for Applied Sport Psychology is the professional home of mental performance consulting, and its student resources, conferences, and mentor networks are where placements get arranged informally. TeamWork Online carries sports industry jobs and internships across teams and leagues. University athletics job boards and NCAA postings list graduate assistant and trainee roles. Set alerts, and check them weekly rather than once a semester.</p>
+<p>Finally, direct outreach works in this field more than students expect, because so many placements are created rather than advertised. A short, specific email to a consultant or athletic department staff member, naming their teams, your level, your availability, and what you can contribute, gets read. Mass emails with your resume attached and no personalization get deleted. Ten researched emails beat a hundred generic ones, every time.</p>
+<h2 id="apply">How to Apply and Stand Out</h2>
+<p>Your materials need to answer three questions fast: what level are you at, what supervised experience do you already have, and why this setting. A one-page resume with relevant coursework, any athlete-facing experience, coaching, teaching, research, or performance background, and your availability dates. A cover letter of three short paragraphs: who you are, why this placement specifically, and what you bring. Name the supervisor if you know who it would be. Mention CMPC mentorship if that is your goal and the placement could provide it.</p>
+<p>References matter more here than in most fields, because supervisors are trusting you around athletes. A professor who watched you work, a coach you assisted, or a previous placement supervisor who can describe your reliability will carry more weight than a long list of courses. Ask early, give your referees the posting and your letter, and thank them afterward. Small field, long memories.</p>
+<p>Timing is the quiet advantage. Fall placements are often arranged in the spring. Graduate practicum partnerships are set months ahead. Students who start researching in October for the following fall look organized. Students who start in August look like a problem someone has to solve. Be the first kind.</p>
+<h2 id="the-work">What You Will Actually Do, and the Limits</h2>
+<p>Undergraduate interns observe, assist with workshops, prepare handouts and slides, help with scheduling and data, and sit in on team sessions when invited. Graduate trainees do the real work under supervision: individual mental skills sessions, team presentations, intake and assessment support, and case notes reviewed by a supervisor. CMPC-track trainees do applied consulting with a mentor reviewing their cases. Fellows carry a clinical or performance caseload with consultation available.</p>
+<p>The limits are not bureaucracy, they are the profession's ethics. Interns do not diagnose or treat mental health conditions. Trainees work within their competence and their supervisor's license or certification. Confidentiality around athletes is strict, and what you hear in a session stays there. If a placement asks you to work beyond your training without supervision, that is a red flag about the placement, not an opportunity. Walk away and find a setting that trains you properly.</p>
+<h2 id="convert">Turning an Internship Into a Job</h2>
+<p>The conversion mechanism is simple: be the person the staff already trust when a role opens. That means reliability before brilliance. Show up early, prepare, follow through, and make your supervisor's week easier. Ask for feedback at the midpoint as well as the end, and visibly use it. Keep a log of your hours, settings, and athlete contact from day one, because certification applications and future employers will ask for numbers you cannot reconstruct later.</p>
+<p>Before you leave, have the conversation: what would you need to see to hire someone like me, and who else should I talk to? Supervisors in this field move between programs and remember good trainees for years. The internship ends. The network does not, unless you let it. For the wider employment picture, including growth and openings, see the <a href="/blog/sports-psychology-job-outlook/">sports psychology job outlook</a> and the <a href="/careers/">careers hub</a>.</p>
+<h2 id="mistakes">Mistakes That Waste a Semester</h2>
+<p>Chasing prestige over supervision is the classic one. A famous team where you fetch coffee teaches you less than a small college where a CMPC mentor reviews your sessions weekly. Choose the training, not the logo.</p>
+<p>Waiting for postings is the second. The best placements are arranged through programs, professors, and direct outreach. If your entire search is refreshing job boards, you are fishing in the smallest pond.</p>
+<p>The third is treating the internship as observation only. Even as an undergraduate, ask what you can own: a workshop segment, a resource library, a data summary. Supervisors promote responsibility to people who ask for it appropriately and then deliver. And keep your hours log from the first day. Future you, filling out a certification application, will be grateful.</p>
+  <h2 id="faq">Frequently Asked Questions</h2>
+  <div class="faq-list">
+    <details><summary>Can undergraduates get sports psychology internships?</summary><div class="faq-answer"><p>Yes, but the role is usually observational or support based: shadowing a consultant, helping with workshops, organizing materials, or assisting with research. Undergraduate interns do not deliver mental performance consulting on their own, because that work requires graduate training and supervised practice. Treat an undergraduate internship as a way to test the field and build references, not as a shortcut into practice.</p></div></details>
+    <details><summary>Are sports psychology internships paid?</summary><div class="faq-answer"><p>Mostly no. Undergraduate and graduate practicum placements are usually unpaid and tied to course credit. Some college athletic departments and performance companies offer small stipends, housing, or tuition support, and postdoctoral fellowships are salaried positions. Budget for the unpaid reality early, and weigh any unpaid offer by the quality of supervision and athlete contact, not by the logo on the building.</p></div></details>
+    <details><summary>Do internship hours count toward CMPC certification?</summary><div class="faq-answer"><p>They can, if the work is applied mental performance consulting supervised by an approved mentor. The CMPC credential from the Association for Applied Sport Psychology requires 400 hours of mentored applied experience. Hours spent observing, doing admin, or sitting in lectures generally do not count the same way, so confirm with your mentor and AASP before you assume a placement qualifies.</p></div></details>
+    <details><summary>When should I apply for sports psychology internships?</summary><div class="faq-answer"><p>Earlier than you think. College athletic department roles for the fall season are often filled in the spring, and graduate practicum placements are arranged through your program months ahead. A practical rhythm: research targets in the fall, apply in late fall and winter for the following academic year, and keep a short list of backup options in case a placement falls through.</p></div></details>
+    <details><summary>What if my university has no sports psychology program?</summary><div class="faq-answer"><p>You still have routes. Volunteer with your campus athletics department, ask a psychology or kinesiology professor about research assistant work, and look at performance companies and private practices near you. Remote roles exist in content, research support, and program operations. What matters is supervised exposure to athletes and a supervisor who can write you a specific letter later.</p></div></details>
+    <details><summary>How is an internship different from a practicum?</summary><div class="faq-answer"><p>In most graduate programs, a practicum is a supervised training placement built into the degree, with set hours and evaluations. An internship is a broader label that can mean anything from a formal, structured training year to a loose volunteer role. Always ask what supervision, athlete contact, and evaluation the placement actually includes, because the title alone tells you very little.</p></div></details>
+  </div>
+<p>In-text citations: Association for Applied Sport Psychology (AASP), CMPC certification requirements, including 400 hours of mentored applied experience; U.S. Bureau of Labor Statistics, Occupational Outlook Handbook, Psychologists; TeamWork Online sports industry job and internship listings; NCAA member athletics programs and staffing.</p>
+</ArticleLayout>
