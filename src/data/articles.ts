@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "How to Become a Sports Psychologist: Degrees, CMPC and Licensure",
+    excerpt: "Learn how to become a sports psychologist: bachelor's to doctorate, CMPC certification, licensure rules, internships, timeline, salary and career outlook.",
+    image: "/images/hero-how-to-become-a-sports-psychologist.webp",
+    alt: "A graduate student seen from behind carrying books across a university campus toward a stadium and running track at golden hour",
+    href: "/blog/how-to-become-a-sports-psychologist/",
+    date: "2026-12-11",
+    category: "Careers",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "Sports Psychology Internships: How to Find and Apply",
     excerpt: "Sports psychology internships explained: where to find them, who qualifies, paid vs unpaid, CMPC mentored hours, and how to apply with a strong cover letter.",
     image: "/images/hero-sports-psychology-internships.webp",
