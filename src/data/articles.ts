@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Sports Psychology Major: Courses, Jobs and Grad School",
+    excerpt: "A sports psychology major explained: standalone programs vs psychology or kinesiology, coursework by year, jobs with a bachelor's, and grad school planning.",
+    image: "/images/hero-sports-psychology-major.webp",
+    alt: "An undergraduate student seen from behind carrying textbooks between a campus lecture hall and a university running track at golden hour",
+    href: "/blog/sports-psychology-major/",
+    date: "2026-12-12",
+    category: "Degrees and education",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "How to Become a Sports Psychologist: Degrees, CMPC and Licensure",
     excerpt: "Learn how to become a sports psychologist: bachelor's to doctorate, CMPC certification, licensure rules, internships, timeline, salary and career outlook.",
     image: "/images/hero-how-to-become-a-sports-psychologist.webp",
