@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Mental Training for Athletes: Skills, Plan and Evidence",
+    excerpt: "Mental training for athletes explained: the core skills, a weekly practice plan, what the research supports, and how to build focus, confidence, and routines.",
+    image: "/images/hero-mental-training-for-athletes.webp",
+    alt: "An athlete seen from behind sitting alone on a bench in a stadium tunnel, head bowed in quiet focus before a game",
+    href: "/blog/mental-training-for-athletes/",
+    date: "2026-12-13",
+    category: "Mental skills",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "Sports Psychology Major: Courses, Jobs and Grad School",
     excerpt: "A sports psychology major explained: standalone programs vs psychology or kinesiology, coursework by year, jobs with a bachelor's, and grad school planning.",
     image: "/images/hero-sports-psychology-major.webp",
