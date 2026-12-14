@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Best Sports Psychology Books: Honest Picks for Athletes",
+    excerpt: "The best sports psychology books, picked honestly: who each book suits, what it teaches, and where it falls short, from Gallwey (1974) to Afremow (2014).",
+    image: "/images/hero-best-sports-psychology-books.webp",
+    alt: "An athlete seen from behind sitting on a bench in a quiet stadium tunnel, reading a book with a small stack of books beside them",
+    href: "/blog/best-sports-psychology-books/",
+    date: "2026-12-14",
+    category: "Mental skills",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "Mental Training for Athletes: Skills, Plan and Evidence",
     excerpt: "Mental training for athletes explained: the core skills, a weekly practice plan, what the research supports, and how to build focus, confidence, and routines.",
     image: "/images/hero-mental-training-for-athletes.webp",
