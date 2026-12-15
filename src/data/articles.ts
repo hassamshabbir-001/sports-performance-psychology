@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Sports Psychology Graduate Programs: Master's and PhD",
+    excerpt: "Sports psychology graduate programs by pathway: master's vs doctorate, accreditation, CMPC alignment, admissions, and what to check before you apply.",
+    image: "/images/hero-sports-psychology-graduate-programs.webp",
+    alt: "A graduate student seen from behind carrying books across a university campus toward a stadium and running track at golden hour",
+    href: "/blog/sports-psychology-graduate-programs/",
+    date: "2026-12-15",
+    category: "Degrees and education",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "Best Sports Psychology Books: Honest Picks for Athletes",
     excerpt: "The best sports psychology books, picked honestly: who each book suits, what it teaches, and where it falls short, from Gallwey (1974) to Afremow (2014).",
     image: "/images/hero-best-sports-psychology-books.webp",
