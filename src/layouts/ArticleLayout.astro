@@ -51,8 +51,9 @@ const schema = {
       "image": new URL(heroImage, site).href,
       "datePublished": date,
       "dateModified": updated ?? date,
-      "author": { "@type": "Person", "name": "Hassam Shabbir", "url": site + "/author/hassam-shabbir/" },
-      "publisher": { "@type": "Organization", "name": "Sports Performance Psychology" },
+      "author": { "@type": "Person", "@id": site + "/author/hassam-shabbir/#person", "name": "Hassam Shabbir", "url": site + "/author/hassam-shabbir/" },
+      "publisher": { "@id": site + "/#organization" },
+      "inLanguage": "en-US",
       "mainEntityOfPage": { "@id": pageUrl + "#webpage" }
     },
     {
