@@ -1,0 +1,140 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+const faqs = [
+  {
+    "q": "Is athlete burnout the same as being tired from training?",
+    "a": "No. Normal training fatigue usually lifts after rest days, sleep, and a lighter week. Burnout is a longer pattern that also changes how the athlete feels about the sport itself: exhaustion, a reduced sense of accomplishment, and caring less about a sport they once valued, as Raedeke and Smith described in 2001. If rest alone does not restore energy or interest, look wider."
+  },
+  {
+    "q": "How common is athlete burnout?",
+    "a": "Nobody can give one honest percentage. Gustafsson, DeFreese, and Madigan noted in their 2017 review that prevalence is unknown because the field has no agreed diagnostic cut-off scores. Estimates in older work vary widely by age, level, and measure. What the research does agree on is that symptoms sit on a range, and only a smaller group reaches severe, lasting withdrawal."
+  },
+  {
+    "q": "Can young athletes burn out?",
+    "a": "Yes. Research on adolescent athletes links early single-sport specialization with higher burnout scores than sampling several sports. A 2020 systematic review and meta-analysis by Giusti and colleagues found specializing adolescents reported more exhaustion, more sport devaluation, and a lower sense of accomplishment. Year-round pressure, little choice, and identity tied to one result raise the risk for younger athletes."
+  },
+  {
+    "q": "Does taking time off fix athlete burnout?",
+    "a": "Time off can help, and it is often a sensible first step, but rest alone may not change the conditions that produced the pattern. If the schedule, pressure, and lack of choice stay the same, symptoms often return when training resumes. Recovery usually needs load changes, honest conversation, and support, instead of days away alone."
+  },
+  {
+    "q": "What is the Athlete Burnout Questionnaire?",
+    "a": "The Athlete Burnout Questionnaire, developed by Raedeke and Smith in 2001, is a 15-item research measure. Five items cover emotional and physical exhaustion, five cover a reduced sense of accomplishment, and five cover sport devaluation. Athletes rate how often each statement fits them. It is a research and monitoring tool, not a diagnosis on its own."
+  },
+  {
+    "q": "When should an athlete see a professional about burnout?",
+    "a": "Seek qualified help when low mood, anxiety, sleep problems, appetite changes, or loss of interest persist, spread beyond sport, or affect school, work, and relationships. A physician can check physical causes, and a licensed mental health professional can assess mood and safety. This article is educational and cannot judge any one athlete's situation."
+  }
+];
+---
+
+<ArticleLayout
+  title="Athlete Burnout: Signs, Causes and What Actually Helps"
+  description="Athlete burnout explained: the three research signs, common causes, how it differs from overtraining, and steps athletes, coaches and parents can take."
+  date="2026-12-16"
+  updated="2026-12-16"
+  minutes={11}
+  heroImage="/images/hero-athlete-burnout.webp"
+  heroAlt="An athlete seen from the side with head in hands, sitting alone on a bench beside an empty running track at dusk, gym bag and untied shoes on the ground"
+  heroWidth={2048}
+  heroHeight={1152}
+  sources={[
+    {label: "Raedeke, T. D., and Smith, A. L. (2001). Development and preliminary validation of an athlete burnout measure. Journal of Sport and Exercise Psychology, 23(4), 281-306.", href: "https://psycnet.apa.org/doi/10.1037/t00804-000"},
+    {label: "Gustafsson, H., DeFreese, J. D., and Madigan, D. J. (2017). Athlete burnout: Review and recommendations. Current Opinion in Psychology, 16, 109-113.", href: "https://www.sciencedirect.com/science/article/abs/pii/S2352250X16302159"},
+    {label: "Goodger, K., Gorely, T., Lavallee, D., and Harwood, C. (2007). Burnout in sport: A systematic review. The Sport Psychologist, 21, 127-151.", href: "https://psycnet.apa.org/record/2007-11762-001"},
+    {label: "Giusti, N. E., et al. (2020). Comparing burnout in sport-specializing versus sport-sampling adolescent athletes: A systematic review and meta-analysis.", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7052469/"},
+    {label: "Smith, E. P., Hill, A. P., and Hall, H. (2018). Perfectionism, burnout and depressive symptoms in youth soccer players: A longitudinal study. Journal of Clinical Sport Psychology.", href: "http://ray.yorksj.ac.uk/id/eprint/2415/1/Smith Hill  Hall JCSP.pdf"},
+    {label: "Meeusen, R., et al. (2013). Prevention, diagnosis, and treatment of the overtraining syndrome: Joint consensus statement of the European College of Sport Science and the American College of Sports Medicine.", href: "https://doi.org/10.1080/17461391.2012.730061"},
+  ]}
+  faqs={faqs}
+  deck="Every athlete knows tired weeks. Burnout is different: the tiredness stays, results stop feeling like proof of anything, and a sport that once mattered starts to feel like a duty to escape. This guide explains what researchers actually measure, what tends to cause it, and what helps, in plain language."
+  figcaption="AI-generated illustration of an athlete sitting alone beside an empty track at dusk. Not a real person."
+  toc={[
+    { id: "what-it-is", label: "What athlete burnout is" },
+    { id: "signs", label: "Signs to watch for" },
+    { id: "causes", label: "Common causes" },
+    { id: "overtraining", label: "Burnout vs overtraining" },
+    { id: "risk", label: "Who is most at risk" },
+    { id: "what-helps", label: "What helps" },
+    { id: "professional-help", label: "When to get professional help" },
+    { id: "faq", label: "Common questions" },
+    { id: "sources", label: "Sources" },
+  ]}
+  ctaKicker="NEXT STEP"
+  ctaTitle="Build the mental skills that protect a season."
+  ctaPrimary={{ label: "Mental skills training hub", href: "/mental-skills/" }}
+  ctaSecondary={{ label: "Mental training for athletes", href: "/blog/mental-training-for-athletes/" }}
+>
+<p>Athlete burnout is a pattern, not a bad week. Researchers describe it through three signs that travel together: emotional and physical exhaustion, a reduced sense of accomplishment, and devaluing a sport the athlete once cared about. I wrote this guide because athletes, parents, and coaches often spot the exhaustion first and miss the other two, and the other two are usually the warning that something deeper needs attention.</p>
+<!-- editor-note: credentials block to be added here at the approval stage. Do not publish credentials or license claims before that decision. -->
+<div class="takeaways"><h2>Key Takeaways</h2><ul>
+  <li>Burnout has three research signs: exhaustion, a reduced sense of accomplishment, and sport devaluation (Raedeke and Smith, 2001).</li>
+  <li>There is no agreed diagnostic cut-off, so any single prevalence percentage should be read with care (Gustafsson, DeFreese, and Madigan, 2017).</li>
+  <li>Burnout and overtraining overlap, but they are not the same problem and they do not respond to the same fix.</li>
+  <li>Rest helps, yet recovery usually also needs changes to load, pressure, choice, and support around the athlete.</li>
+</ul></div>
+<h2 id="what-it-is">What is athlete burnout?</h2>
+<p>Athlete burnout is a longer-term response to chronic stress in sport, marked by emotional and physical exhaustion, a reduced sense of accomplishment, and sport devaluation. That three-part definition comes from Raedeke and Smith (2001), whose Athlete Burnout Questionnaire remains the measure most studies use. One tired week does not meet it. The pattern persists.</p>
+<p>Each part deserves a plain explanation. Exhaustion means the athlete feels drained by the mental and physical demands of training and competition, beyond normal soreness after a hard session. A reduced sense of accomplishment means effort stops feeling connected to progress. The athlete can train well, even win, and still feel that nothing is improving. Sport devaluation is the shift in attitude: caring less, feeling detached, sometimes resenting the sport itself.</p>
+<p>Raedeke adapted the idea from workplace burnout research, including the work of Maslach and Jackson, and reshaped it for sport in 1997 before Raedeke and Smith published their measure in 2001. That history matters because it explains why burnout is not simply a fitness problem. A workplace can exhaust people through load, low control, and low reward. Sport can do the same, with selection, rankings, and public results added on top.</p>
+<p>I also want to be direct about a limit in the science. Gustafsson, DeFreese, and Madigan (2017) reviewed the field and stated that prevalence is unknown because there are no predefined diagnostic cut-offs. So when a website gives you one neat percentage for how many athletes are burned out, ask which measure, which age group, and which threshold produced it. Symptoms run on a range, from early warning signs to severe withdrawal from sport.</p>
+<h2 id="signs">What are the signs of athlete burnout?</h2>
+<p>Watch for changes that last for weeks rather than days: dread before practice, flat mood around the team, sleep that stops restoring energy, falling motivation, and a growing sense that effort changes nothing. The clearest signal is attitude. An athlete who once cared deeply and now says the sport does not matter is showing devaluation, not laziness.</p>
+<p>Coaches and parents usually notice behavior before an athlete names a feeling. Sessions get skipped or arrived at late. Warm-ups look half-hearted. Small setbacks produce reactions that seem out of proportion, or the opposite happens and results that once mattered produce no reaction at all. Performance can dip, although it does not always dip early, which is one reason strong athletes get missed.</p>
+<p>Inside the athlete, the talk often changes first. That is worth listening to. My guide to <a href="/blog/self-talk-in-sports-psychology/">self-talk in sports psychology</a> explains how instructional and motivational cues work when an athlete is well. In burnout, the inner voice tends to turn global and harsh: not "that drill went badly," but "I am wasting my time here." Smith, Hill, and Hall (2018) followed youth soccer players over time and linked perfectionistic concerns with burnout and depressive symptoms, which fits what many coaches see in athletes who treat every mistake as a verdict.</p>
+<div class="table-wrap"><table class="data-table">
+  <thead><tr><th scope="col">Sign</th><th scope="col">What it can look like</th><th scope="col">Question worth asking</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Exhaustion</th><td>Drained before sessions start, poor recovery, sleep that does not restore</td><td>Does a lighter week bring energy back, or not?</td></tr>
+    <tr><th scope="row">Reduced accomplishment</th><td>Good results feel empty, progress feels invisible, confidence falls</td><td>When did effort last feel connected to improvement?</td></tr>
+    <tr><th scope="row">Sport devaluation</th><td>Caring less, detachment from teammates, resentment toward practice</td><td>What part of this sport still feels like yours?</td></tr>
+  </tbody>
+</table></div>
+<p class="table-note">Use this table as a conversation starter, not a diagnosis. Only qualified professionals can assess an individual athlete.</p>
+<p>Confidence belongs in this picture too. A reduced sense of accomplishment eats at the belief that preparation works, and my article on <a href="/blog/confidence-in-sports/">confidence in sports</a> covers how mastery experiences rebuild that belief in healthier periods. During burnout, though, asking an athlete to simply think positively usually fails, because the exhaustion and the environment are still pressing on them.</p>
+<h2 id="causes">What causes athlete burnout?</h2>
+<p>No single cause explains athlete burnout. Research points to a mix of high demands, low control, perfectionistic concerns, negative social experiences, and too little recovery, building over time. Gustafsson, DeFreese, and Madigan (2017) highlighted negative social experiences and perfectionistic concerns as important risk factors. Load matters, but load inside a pressured, low-choice environment matters more.</p>
+<p>Training load is the obvious part, so I will not pretend it is the whole story. Two athletes can follow the same program and end in different places. One chose the goal, trusts the coach, sleeps well, and has a life outside the team. The other feels trapped by a scholarship, a parent's investment, or a selection decision, and hears criticism after every session. The second athlete carries the same physical load with far less control and far less reward.</p>
+<p>That feeling of being trapped has a name in the older literature: entrapment. The athlete keeps participating because stopping feels more costly than continuing, through money spent, identity built, or people who would be disappointed. Goodger, Gorely, Lavallee, and Harwood (2007) reviewed burnout in sport systematically and found the research base was still developing, with much of it correlational. That caution still applies. We can name risk factors with reasonable confidence. We cannot point at one athlete and declare one cause.</p>
+<p>Early specialization is one structural risk with clearer evidence in youth sport. Giusti and colleagues (2020) pooled studies of adolescent athletes and found that those who specialized in one sport reported higher burnout across all three signs than those who sampled several sports. Year-round seasons, overlapping teams, and no real off-season remove the natural breaks that let motivation recover. For a young athlete, variety is not a distraction from development. It is often protection.</p>
+<p>Recovery sits underneath all of this. Sleep, food, rest days, and time away from the sport are not rewards for finishing work. They are part of the work. Routines help some athletes protect that recovery, which is why my guide to <a href="/blog/pre-game-routines-for-athletes/">pre-game routines for athletes</a> treats the night before and the warm-up as one connected system. A routine cannot fix an overloaded calendar, though. It can only organize what the calendar allows.</p>
+<h2 id="overtraining">How is athlete burnout different from overtraining?</h2>
+<p>Overtraining is mainly a physical overload problem, while athlete burnout is a psychological pattern involving exhaustion, reduced accomplishment, and devaluation. They overlap and can occur together, so separating them takes care. The joint consensus statement by Meeusen and colleagues (2013) describes overreaching and overtraining syndrome along a load and recovery continuum that medical staff assess.</p>
+<p>Think of it this way. Functional overreaching is a planned hard block followed by recovery and improvement. Non-functional overreaching lasts longer, with performance stalled for weeks or months. Overtraining syndrome is the severe end, with prolonged performance loss and wider physical disturbance, and it is a diagnosis medical professionals reach after ruling out other causes. That framework comes from the European College of Sport Science and American College of Sports Medicine consensus led by Meeusen and colleagues in 2013.</p>
+<p>Burnout can exist with a training load the body could handle, if pressure, low choice, and perfectionistic concerns keep grinding. Overtraining can exist in an athlete who still loves the sport and wants more work, not less. In practice the two often feed each other. An exhausted athlete recovers poorly, performs below standard, feels less accomplished, cares less, sleeps worse, and recovers even less. Naming which parts are present helps a support team choose the right first step.</p>
+<p>One practical test is honest, if imperfect. If a genuine reduction in load, with sleep and food protected, restores energy and interest within a couple of weeks, fatigue was likely the main story. If energy returns a little but dread, detachment, and emptiness stay, burnout deserves serious attention. If performance loss and physical symptoms persist despite rest, medical assessment should come before more training advice.</p>
+<h2 id="risk">Who is most at risk of athlete burnout?</h2>
+<p>Risk rises where high demands meet low control: early single-sport specialization, perfectionistic concerns, controlling coaching or parenting, identity tied only to results, and little recovery. Gustafsson, DeFreese, and Madigan (2017) also warned that prevention research is limited, so treat risk lists as guidance, not prediction. Ambitious, conscientious athletes are often the ones affected, not the careless ones.</p>
+<p>That last point surprises people. The athlete who never misses, adds extra sessions, and hides fatigue can look like the model professional right up to the point of withdrawal. Gustafsson and colleagues wrote in earlier work that a small share of athletes reach a severe, chronic state that ends in total withdrawal from sport, and that these are often among the most ambitious and talented. Coaches who only monitor the visibly struggling athlete will miss this group.</p>
+<p>Transitions deserve extra care. Moving up an age group, joining an academy, starting college sport, returning from injury, or losing a starting place all change demands and identity at once. So does a coaching change. None of these causes burnout by itself. Each one removes familiar supports while adding new pressure, which is exactly the combination the research flags.</p>
+<p>Parents and coaches shape risk more than they sometimes realize. Feedback that only follows results teaches an athlete that worth rises and falls with selection. Constant comparison with teammates does the same. Autonomy support works in the other direction: explaining the why behind training, offering real choices where choices exist, and asking the athlete what they are noticing. Those habits cost nothing and they protect the sense of control that burnout research keeps returning to.</p>
+<h2 id="what-helps">What helps an athlete recover from burnout?</h2>
+<p>Recovery usually starts with reducing load and pressure while increasing choice, sleep, and support, then rebuilding training and goals at a pace the athlete helps set. Prevention research is still limited, as Gustafsson, DeFreese, and Madigan (2017) noted, so be wary of guaranteed programs. The steps below are educational guidance, not treatment for any individual.</p>
+<ol>
+  <li><strong>Reduce the load honestly.</strong> Fewer sessions, lower intensity, or a real break, agreed with coaching and medical staff where they are involved. A break that keeps selection threats hanging over the athlete is not much of a break.</li>
+  <li><strong>Restore choice.</strong> Let the athlete help set the return plan, pick some session content, and name goals that are theirs. Control is not a luxury in this research. It is one of the variables that separates hard training from harmful pressure.</li>
+  <li><strong>Protect sleep and food.</strong> Regular sleep times, enough energy intake for the training being done, and rest days that stay rest days. Under-fueling and short sleep make every other sign worse and can mimic parts of the picture.</li>
+  <li><strong>Reconnect with mastery.</strong> Small, visible progress in low-pressure settings helps rebuild a sense of accomplishment. My overview of <a href="/blog/mental-training-for-athletes/">mental training for athletes</a> shows how skills such as imagery, routines, and goal setting fit into a weekly plan once energy starts returning.</li>
+  <li><strong>Broaden identity.</strong> Friendships, study, work, and interests outside the sport give an athlete somewhere to stand when results dip. For young athletes, sampling other sports or activities serves the same purpose.</li>
+  <li><strong>Review the environment.</strong> Schedule, coaching communication, parental pressure, and selection demands all belong on the table. Sending an athlete back into unchanged conditions and expecting a different outcome is not a plan.</li>
+</ol>
+<p>Notice what is not on that list: a motivational speech. Athletes in burnout have usually heard plenty about toughness. What they often lack is a credible signal that the people around them see the pattern, take it seriously, and will adjust something real. That signal, followed by actual adjustment, is where recovery starts.</p>
+<p>Coaches can also build earlier warnings into normal practice. Brief regular check-ins on sleep, mood, soreness, and motivation, tracked over weeks, catch drift before it becomes withdrawal. The Athlete Burnout Questionnaire itself is a research instrument, and teams that use questionnaires should do so with qualified guidance and clear privacy rules. A form athletes fear will affect selection will only collect polite lies.</p>
+<p>Our <a href="/mental-skills/">mental skills training hub</a> gathers the skill guides on this site in one place, from visualization to routines. Use them as education and practice material. They support performance and wellbeing habits, and they do not replace assessment or care from qualified professionals when symptoms are persistent or severe.</p>
+<h2 id="professional-help">When should an athlete get professional help?</h2>
+<p>Get professional help when symptoms persist despite load changes, spread beyond sport, or include ongoing low mood, anxiety, sleep or appetite change, or loss of interest in daily life. A physician can check physical causes such as illness or under-fueling. A licensed mental health professional can assess mood and safety. Do not wait for a season to end.</p>
+<p>Burnout and depression can overlap, and telling them apart is clinical work, not article work. Smith, Hill, and Hall (2018) studied burnout and depressive symptoms together in youth soccer players precisely because the two travel together often enough to matter. If an athlete talks about harming themselves, treat that as urgent and contact local emergency services or a crisis line in your country right away.</p>
+<p>Parents sometimes ask me, in effect, whether naming burnout will make a young athlete weaker or give them an excuse. I understand the fear, and the evidence points the other way. Athletes who get load, pressure, and support adjusted early are more likely to stay in sport than athletes pushed through months of dread until they quit entirely. Protecting the person is also how you protect the career.</p>
+<p>This article is educational. It explains research concepts and general steps, and it is not medical or psychological advice for any one athlete. If you recognize the pattern in yourself or in an athlete you coach or parent, start with an honest conversation, reduce what can be reduced, and bring in qualified professionals where symptoms persist. That sequence respects both the science and the athlete.</p>
+  <h2 id="faq">Frequently Asked Questions</h2>
+  <div class="faq-list">
+    <details><summary>Is athlete burnout the same as being tired from training?</summary><div class="faq-answer"><p>No. Normal training fatigue usually lifts after rest days, sleep, and a lighter week. Burnout is a longer pattern that also changes how the athlete feels about the sport itself: exhaustion, a reduced sense of accomplishment, and caring less about a sport they once valued, as Raedeke and Smith described in 2001. If rest alone does not restore energy or interest, look wider.</p></div></details>
+    <details><summary>How common is athlete burnout?</summary><div class="faq-answer"><p>Nobody can give one honest percentage. Gustafsson, DeFreese, and Madigan noted in their 2017 review that prevalence is unknown because the field has no agreed diagnostic cut-off scores. Estimates in older work vary widely by age, level, and measure. What the research does agree on is that symptoms sit on a range, and only a smaller group reaches severe, lasting withdrawal.</p></div></details>
+    <details><summary>Can young athletes burn out?</summary><div class="faq-answer"><p>Yes. Research on adolescent athletes links early single-sport specialization with higher burnout scores than sampling several sports. A 2020 systematic review and meta-analysis by Giusti and colleagues found specializing adolescents reported more exhaustion, more sport devaluation, and a lower sense of accomplishment. Year-round pressure, little choice, and identity tied to one result raise the risk for younger athletes.</p></div></details>
+    <details><summary>Does taking time off fix athlete burnout?</summary><div class="faq-answer"><p>Time off can help, and it is often a sensible first step, but rest alone may not change the conditions that produced the pattern. If the schedule, pressure, and lack of choice stay the same, symptoms often return when training resumes. Recovery usually needs load changes, honest conversation, and support, instead of days away alone.</p></div></details>
+    <details><summary>What is the Athlete Burnout Questionnaire?</summary><div class="faq-answer"><p>The Athlete Burnout Questionnaire, developed by Raedeke and Smith in 2001, is a 15-item research measure. Five items cover emotional and physical exhaustion, five cover a reduced sense of accomplishment, and five cover sport devaluation. Athletes rate how often each statement fits them. It is a research and monitoring tool, not a diagnosis on its own.</p></div></details>
+    <details><summary>When should an athlete see a professional about burnout?</summary><div class="faq-answer"><p>Seek qualified help when low mood, anxiety, sleep problems, appetite changes, or loss of interest persist, spread beyond sport, or affect school, work, and relationships. A physician can check physical causes, and a licensed mental health professional can assess mood and safety. This article is educational and cannot judge any one athlete's situation.</p></div></details>
+  </div>
+<p>In-text citations: Raedeke and Smith (2001), Athlete Burnout Questionnaire; Gustafsson, DeFreese, and Madigan (2017), athlete burnout review; Goodger, Gorely, Lavallee, and Harwood (2007), systematic review; Giusti and colleagues (2020), specialization meta-analysis; Smith, Hill, and Hall (2018), perfectionism and burnout in youth soccer; Meeusen and colleagues (2013), overtraining consensus statement.</p>
+</ArticleLayout>

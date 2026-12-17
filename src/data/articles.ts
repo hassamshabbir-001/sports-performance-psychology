@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Athlete Burnout: Signs, Causes and What Actually Helps",
+    excerpt: "Athlete burnout explained: the three research signs, common causes, how it differs from overtraining, and steps athletes, coaches and parents can take.",
+    image: "/images/hero-athlete-burnout.webp",
+    alt: "An athlete seen from the side with head in hands, sitting alone on a bench beside an empty running track at dusk, gym bag and untied shoes on the ground",
+    href: "/blog/athlete-burnout/",
+    date: "2026-12-16",
+    category: "Mental skills",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "Sports Psychology Graduate Programs: Master's and PhD",
     excerpt: "Sports psychology graduate programs by pathway: master's vs doctorate, accreditation, CMPC alignment, admissions, and what to check before you apply.",
     image: "/images/hero-sports-psychology-graduate-programs.webp",
