@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Best Sports Psychology Programs: How to Choose Well",
+    excerpt: "The best sports psychology programs compared by fit: degree level, CMPC alignment, practicum, format and total cost, with real US examples for students.",
+    image: "/images/hero-best-sports-psychology-programs.webp",
+    alt: "A student seen from behind carrying books and a laptop bag, standing at a blank campus signpost with a stadium and running track ahead at golden hour",
+    href: "/blog/best-sports-psychology-programs/",
+    date: "2026-12-19",
+    category: "Degrees and education",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "Athlete Burnout: Signs, Causes and What Actually Helps",
     excerpt: "Athlete burnout explained: the three research signs, common causes, how it differs from overtraining, and steps athletes, coaches and parents can take.",
     image: "/images/hero-athlete-burnout.webp",
