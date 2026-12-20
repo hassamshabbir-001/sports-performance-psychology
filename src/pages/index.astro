@@ -152,7 +152,7 @@ const schema = {
             <div class="card-body">
               <h3>{a.title}</h3>
               <p>{a.excerpt}</p>
-              <a class="card-link" href={a.href}>Read More <Fragment set:html={arrow} /></a>
+              <a class="card-link" href={a.href} aria-label={"Read: " + a.title}>{a.title} <Fragment set:html={arrow} /></a>
             </div>
           </article>
         ))}
@@ -215,6 +215,21 @@ const schema = {
             <p>See what the work pays in our <a href="/blog/sports-psychology-salary/">sports psychology salary guide</a>, with sourced ranges by role, experience, and setting.</p>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust block -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Who Writes This Site, and How</h2>
+        <p>One named author, a stated method, and clear limits on every page.</p>
+      </div>
+      <div class="prose">
+        <p><a href="/author/hassam-shabbir/">Hassam Shabbir</a> writes and evidence-reviews this site. He holds a B.S. in Psychology from the University of Sargodha, has written more than 1,000 articles, and founded Rise Above Minds, a nonprofit that teaches digital skills to more than 100 students. His full background, credentials and limits are on his <a href="/author/hassam-shabbir/">author profile</a>.</p>
+        <p>Every guide follows the same review method: start from primary sources such as the Association for Applied Sport Psychology, the American Psychological Association, university program pages and government labor data; name the source and date beside every figure; and say plainly where evidence is thin. The full method, including our corrections policy, is in our <a href="/editorial-standards/">editorial standards</a>.</p>
+        <p>The boundary is just as clear. This is educational content about mental performance skills for healthy athletes and performers. Hassam is not a licensed clinician, and nothing here is diagnosis or treatment advice. If you spot an error or want to suggest a topic, write to us through the <a href="/contact/">contact page</a>.</p>
       </div>
     </div>
   </section>

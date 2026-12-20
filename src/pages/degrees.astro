@@ -41,10 +41,11 @@ const schema = {
       "@type": "CollectionPage",
       "@id": "https://sportsperformancepsychology.com/degrees/#webpage",
       "url": "https://sportsperformancepsychology.com/degrees/",
-      "name": "Sports Psychology Degree: Programs, Careers & Salary",
+      "name": "Sports Psychology Degrees: Bachelor's to PhD Guide",
       "description": "Explore sports psychology degree programs: bachelor's, master's, and PhD options, admission requirements, costs, careers, and salary outlook in the US.",
       "datePublished": "2026-11-02",
-      "dateModified": "2026-12-10",
+      "dateModified": "2026-12-20",
+      "author": { "@id": "https://sportsperformancepsychology.com/author/hassam-shabbir/#person" },
       "isPartOf": { "@id": "https://sportsperformancepsychology.com/#website" }
     },
     {
@@ -53,6 +54,15 @@ const schema = {
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://sportsperformancepsychology.com/" },
         { "@type": "ListItem", "position": 2, "name": "Degrees", "item": "https://sportsperformancepsychology.com/degrees/" }
       ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sportsperformancepsychology.com/author/hassam-shabbir/#person",
+      "name": "Hassam Shabbir",
+      "url": "https://sportsperformancepsychology.com/author/hassam-shabbir/",
+      "jobTitle": "Psychologist, Writer and Author",
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Sargodha" },
+      "description": "Author and evidence reviewer. Educational content only; not a licensed clinician."
     },
     {
       "@type": "FAQPage",
@@ -66,8 +76,8 @@ const schema = {
 };
 ---
 <BaseLayout
-  title="Sports Psychology Degree: Programs, Careers & Salary"
-  description="Explore sports psychology degree programs: bachelor's, master's, and PhD options, admission requirements, costs, careers, and salary outlook in the US."
+  title="Sports Psychology Degrees: Bachelor's to PhD Guide"
+  description="Sports psychology degrees compared: bachelor's, master's, PhD and online options, admission requirements, costs, careers, and salary outlook."
   ogImage="/images/sports-psychology-degree-guide.webp"
 >
   <article>
@@ -77,7 +87,7 @@ const schema = {
     <div class="wrap inner-hero-grid">
       <div class="inner-hero-copy">
         <p class="crumbs"><a href="/">Home</a> &rsaquo; Degrees</p>
-        <h1>Sports Psychology <span class="accent">Degree Guides</span></h1>
+        <h1>Sports Psychology <span class="accent">Degrees</span></h1>
         <p class="lead">Explore bachelor's, master's, doctoral, and online degree options in sports psychology, including programs, requirements, and costs.</p>
         <div class="hero-ctas">
           <a class="btn btn-red" href="#degree-options">Compare Degrees <Fragment set:html={arrow} /></a>
@@ -218,6 +228,39 @@ const schema = {
           <p>Online bachelor's and master's programs have made sports psychology education accessible to working professionals and students far from campus. Reputable online programs cover the same core curriculum as their on-campus counterparts, with lectures, discussions, and assignments delivered remotely.</p>
           <p>The key question for any online program is how it handles supervised experience. Applied training with athletes cannot be completed entirely on a screen, so strong programs arrange local practicum placements and regular faculty supervision. Before enrolling, ask how practicum hours are structured, whether the program supports CMPC certification requirements, and what career services are available to distance learners. Our guide to earning a <a href="/blog/online-sports-psychology-degree/">sports psychology degree online</a> lists the accreditation and practicum checks to run before you enroll.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Hub depth: choosing among sports psychology degrees -->
+  <section class="section soft" id="choosing">
+    <div class="wrap">
+      <div class="prose">
+        <h2>How do you choose among sports psychology degrees?</h2>
+        <p>Sports psychology degrees come in three levels, and each level opens a different door. A bachelor's degree builds foundations for support roles and graduate study. A master's degree is the entry route into mental performance consulting and CMPC eligibility. A doctorate leads toward research, teaching, or licensure as a psychologist. Choose the level by the job you want at the end.</p>
+        <p>Most students ask the question backward. They compare school names first and job titles later, then discover the degree they bought does not lead where they wanted to go. Work in the other order. Name the end point in one sentence: consulting with athletes, licensed clinical work with athletes, teaching and research, or a stronger base for coaching. That sentence picks your level, and the level narrows your school list more honestly than any ranking.</p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th scope="col">If your end point is</th><th scope="col">Degree level</th><th scope="col">What to verify before applying</th><th scope="col">Guide</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Coaching or athlete support roles</th><td>Bachelor's</td><td>Statistics, research methods, and core psychology courses for later graduate applications</td><td><a href="/blog/bachelors-in-sports-psychology/">Bachelor's in sports psychology, BA vs BS</a></td></tr>
+              <tr><th scope="row">Choosing an undergraduate program</th><td>Bachelor's</td><td>Standalone major vs concentration, faculty in sport settings, internship placements</td><td><a href="/blog/sports-psychology-major/">Choosing a sports psychology major</a></td></tr>
+              <tr><th scope="row">Mental performance consulting</th><td>Master's</td><td>CMPC coursework mapping, supervised practicum hours, who supervises them</td><td><a href="/blog/sports-psychology-masters-programs/">Sports psychology master's programs compared</a></td></tr>
+              <tr><th scope="row">Master's vs doctorate decision</th><td>Graduate</td><td>Accreditation type, admissions requirements, total cost to the credential</td><td><a href="/blog/sports-psychology-graduate-programs/">Sports psychology graduate programs by pathway</a></td></tr>
+              <tr><th scope="row">Research, teaching, or licensure</th><td>Doctorate</td><td>Faculty research fit, funding, whether the track leads to licensure</td><td><a href="/blog/doctorate-in-sports-psychology/">Doctorate in sports psychology guide</a></td></tr>
+              <tr><th scope="row">Studying while working</th><td>Online, any level</td><td>How practicum placement and supervision work at a distance</td><td><a href="/blog/online-sports-psychology-degree/">Online sports psychology degree checks</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">Worked example: a high school coach who wants to consult with college teams in five years does not need a doctorate. She needs a master's degree with CMPC coursework and supervised hours, then the <a href="/degrees/certification/#cmpc-checklist">CMPC eligibility checklist</a>. A student who wants to treat athlete anxiety as a licensed psychologist needs the doctoral route instead. Same field, different degrees, and mixing them up costs years.</p>
+        <h3>Three checks that matter more than rankings</h3>
+        <ul>
+          <li><strong>Applied hours, named.</strong> Strong programs state how many supervised hours you complete, in which settings, and under whom. Vague answers here predict a hard road to certification later.</li>
+          <li><strong>Coursework mapping.</strong> If consulting is the goal, ask for the course-by-course map against the eight CMPC knowledge areas before you apply, not after you enroll.</li>
+          <li><strong>Total cost to the credential.</strong> Tuition for every required credit, fees, living costs, and any coursework or mentored hours you would still need after graduating. Compare that full figure, as our guide to <a href="/blog/best-sports-psychology-programs/">the best sports psychology programs by fit</a> shows.</li>
+        </ul>
+        <p>Undergraduates should also protect their future options. Graduate programs ask for statistics, research methods, and core psychology, and students who skip those courses to chase only sport topics often pay for it at application time. The major decision and the degree decision are related but not identical, which is why this hub links both guides above.</p>
       </div>
     </div>
   </section>

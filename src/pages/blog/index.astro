@@ -23,6 +23,17 @@ const schema = {
       "isPartOf": { "@id": "https://sportsperformancepsychology.com/#website" }
     },
     {
+      "@type": "ItemList",
+      "name": "Sports psychology articles, newest first",
+      "numberOfItems": sorted.length,
+      "itemListElement": sorted.map((a, i) => ({
+        "@type": "ListItem",
+        "position": i + 1,
+        "name": a.title,
+        "url": "https://sportsperformancepsychology.com" + a.href
+      }))
+    },
+    {
       "@type": "BreadcrumbList",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://sportsperformancepsychology.com/" },

@@ -114,7 +114,8 @@ const schema = {
       "name": "Mental Skills Training for Athletes: Techniques Guide",
       "description": "Explore sports psychology techniques: visualization, routines, self-talk, focus, and mental toughness, with practical steps athletes use.",
       "datePublished": "2026-11-02",
-      "dateModified": "2026-12-10",
+      "dateModified": "2026-12-20",
+      "author": { "@id": "https://sportsperformancepsychology.com/author/hassam-shabbir/#person" },
       "isPartOf": { "@id": "https://sportsperformancepsychology.com/#website" }
     },
     {
@@ -123,6 +124,15 @@ const schema = {
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://sportsperformancepsychology.com/" },
         { "@type": "ListItem", "position": 2, "name": "Mental Skills", "item": "https://sportsperformancepsychology.com/mental-skills/" }
       ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sportsperformancepsychology.com/author/hassam-shabbir/#person",
+      "name": "Hassam Shabbir",
+      "url": "https://sportsperformancepsychology.com/author/hassam-shabbir/",
+      "jobTitle": "Psychologist, Writer and Author",
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Sargodha" },
+      "description": "Author and evidence reviewer. Educational content only; not a licensed clinician."
     },
     {
       "@type": "FAQPage",
@@ -208,6 +218,34 @@ const schema = {
             {s.body.map((p) => (<p>{p}</p>))}
           </div>
         ))}
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Hub depth: skill index, comparison, worked example -->
+  <section class="section soft" id="skill-index">
+    <div class="wrap">
+      <div class="prose">
+        <h2>Which mental skill should you train first?</h2>
+        <p>This hub is the index for mental skills training: what each skill is, when athletes use it, and which full guide teaches it. Visualization, routines, confidence, focus, and self-talk are separate skills with separate practice methods. Use the table below to pick the skill that matches your problem, then follow its guide for the training plan.</p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th scope="col">Problem you notice</th><th scope="col">Skill to train</th><th scope="col">First practice step</th><th scope="col">Full guide</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">You cannot picture the skill clearly before performing</th><td>Visualization</td><td>Rehearse one skill at real speed, three clean repetitions</td><td><a href="/blog/visualization-for-athletes/">Visualization for athletes, mental imagery guide</a></td></tr>
+              <tr><th scope="row">Your preparation changes every competition day</th><td>Routines</td><td>Fix the same short sequence before every performance</td><td><a href="/blog/pre-game-routines-for-athletes/">Pre-game routines for athletes, step by step</a></td></tr>
+              <tr><th scope="row">One mistake decides the rest of the match</th><td>Confidence and reset skills</td><td>Log one executed action after every session as evidence</td><td><a href="/blog/confidence-in-sports/">Confidence in sports, how athletes build it</a></td></tr>
+              <tr><th scope="row">Decisions slow down when pressure rises</th><td>Focus</td><td>Pick one external cue and return attention to it</td><td><a href="/blog/decision-making-under-pressure-focus/">Decision making under pressure, focus first</a></td></tr>
+              <tr><th scope="row">Your inner voice argues during performance</th><td>Self-talk</td><td>Replace one critical phrase with one instructional cue word</td><td><a href="/blog/self-talk-in-sports-psychology/">Self-talk in sports psychology guide</a></td></tr>
+              <tr><th scope="row">You want all skills in one weekly plan</th><td>Mental training plan</td><td>Schedule short practice sessions across the week</td><td><a href="/blog/mental-training-for-athletes/">Mental training for athletes, plan and evidence</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">How this hub differs from the training article: this page indexes and compares the skills so you can choose one. The <a href="/blog/mental-training-for-athletes/">mental training for athletes</a> article builds the weekly plan and reviews the evidence behind it. Start here to choose, go there to schedule.</p>
+        <h3>A worked example: one skill, two weeks</h3>
+        <p>Take a basketball player whose free throws fall apart late in games. The problem is not shooting mechanics in practice; it is attention drifting to the score and the crowd. The matching skill is a routine: same dribbles, same breath, same cue word, every attempt. For two weeks she runs that exact sequence on every practice free throw, including tired ones at the end of sessions, and logs makes out of ten. Only after the sequence feels automatic in training does she judge it in games. That order, practice first and pressure second, is how every skill on this hub should be learned.</p>
+        <p>Two cautions apply to all five skills. First, train one skill at a time; stacking visualization, new self-talk, and a new routine in the same week makes it impossible to tell what helped. Second, these are performance skills for healthy athletes. Persistent anxiety, low mood, or disordered eating need a licensed mental health professional, and our guide to <a href="/blog/athlete-burnout/">athlete burnout signs and recovery</a> explains where that line sits.</p>
       </div>
     </div>
   </section>
