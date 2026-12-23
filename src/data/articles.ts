@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "What Does a Sports Psychologist Do? Roles and Daily Work",
+    excerpt: "What does a sports psychologist do each day? Mental skills, team work, injury support, assessment, and the line between CMPC consulting and licensed care.",
+    image: "/images/hero-what-does-a-sports-psychologist-do.webp",
+    alt: "A sports psychologist seen from behind holding a clipboard, talking with an athlete seen from behind on a bench beside a running track at golden hour",
+    href: "/blog/what-does-a-sports-psychologist-do/",
+    date: "2026-12-23",
+    category: "Careers",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "Best Sports Psychology Programs: How to Choose Well",
     excerpt: "The best sports psychology programs compared by fit: degree level, CMPC alignment, practicum, format and total cost, with real US examples for students.",
     image: "/images/hero-best-sports-psychology-programs.webp",
