@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Goal Setting for Athletes: A Practical System That Works",
+    excerpt: "Goal setting for athletes that works: outcome, performance and process goals, SMART limits, a weekly review system, and when goals start to hurt.",
+    image: "/images/hero-goal-setting-for-athletes.webp",
+    alt: "An athlete seen from behind writing in a blank notebook on a bench beside a running track at golden hour, training shoes and a gym bag nearby",
+    href: "/blog/goal-setting-for-athletes/",
+    date: "2026-12-24",
+    category: "Mental skills",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "What Does a Sports Psychologist Do? Roles and Daily Work",
     excerpt: "What does a sports psychologist do each day? Mental skills, team work, injury support, assessment, and the line between CMPC consulting and licensed care.",
     image: "/images/hero-what-does-a-sports-psychologist-do.webp",

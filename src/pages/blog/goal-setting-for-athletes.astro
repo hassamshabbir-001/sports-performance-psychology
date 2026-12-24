@@ -1,0 +1,164 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+const faqs = [
+  {
+    "q": "What is the best type of goal for athletes?",
+    "a": "Process goals usually do the most work day to day because they name actions you control, such as technique cues, training completion, and recovery habits. Performance goals give those actions a measurable standard. Outcome goals, such as winning or selection, work best as direction for a season rather than a daily scorecard."
+  },
+  {
+    "q": "How many goals should an athlete set at once?",
+    "a": "Keep the active list short. One season outcome, one or two performance targets for the current training block, and two or three process goals for the week is enough for most athletes. A longer list splits attention, makes review messy, and turns every session into a test you can fail."
+  },
+  {
+    "q": "Are SMART goals good for athletes?",
+    "a": "SMART goals can help when a target needs clarity, a number, and a date. They are less helpful when the number becomes the whole point, when the sport is hard to predict, or when a young athlete needs learning goals before result goals. Use SMART as a writing check, then add process goals and a weekly review."
+  },
+  {
+    "q": "How often should athletes review their goals?",
+    "a": "Review process goals weekly, performance goals at the end of each training block, and outcome goals a few times a season. A ten minute weekly check is enough if you record what you did, what changed, and what you will adjust next. Review sooner after injury, selection news, or a clear change in form."
+  },
+  {
+    "q": "What should an athlete do after missing a goal?",
+    "a": "First separate the result from your worth and from the quality of your effort. Then check whether the goal was too hard, too vague, poorly timed, or blocked by injury, illness, or selection decisions. Keep what you learned, resize the next target, and set one process goal you can complete this week."
+  },
+  {
+    "q": "Can goal setting hurt an athlete?",
+    "a": "Yes, when goals are rigid, public, tied only to winning, or used as punishment after a poor result. Warning signs include dread before training, hiding pain, loss of enjoyment, and self-worth rising and falling with every result. Loosen the outcome focus, restore controllable process goals, and seek qualified support if distress persists."
+  }
+];
+---
+
+<ArticleLayout
+  title="Goal Setting for Athletes: A Practical System That Works"
+  description="Goal setting for athletes that works: outcome, performance and process goals, SMART limits, a weekly review system, and when goals start to hurt."
+  date="2026-12-24"
+  minutes={11}
+  heroImage="/images/hero-goal-setting-for-athletes.webp"
+  heroAlt="An athlete seen from behind writing in a blank notebook on a bench beside a running track at golden hour, training shoes and a gym bag nearby"
+  heroWidth={2048}
+  heroHeight={1152}
+  sources={[
+    {label: "Locke, E. A., and Latham, G. P. (2002). Building a practically useful theory of goal setting and task motivation: A 35-year odyssey. American Psychologist, 57(9), 705-717.", href: "https://doi.org/10.1037/0003-066X.57.9.705"},
+    {label: "Kyllo, L. B., and Landers, D. M. (1995). Goal setting in sport and exercise: A research synthesis to resolve the controversy. Journal of Sport and Exercise Psychology, 17(2), 117-137.", href: "https://doi.org/10.1123/jsep.17.2.117"},
+    {label: "Williamson, O., Swann, C., Bennett, K. J. M., Bird, M. D., Goddard, S. G., Schweickle, M. J., and Jackman, P. C. (2024). The performance and psychological effects of goal setting in sport: A systematic review and meta-analysis. International Review of Sport and Exercise Psychology, 17(2), 1050-1078.", href: "https://doi.org/10.1080/1750984X.2022.2116723"},
+    {label: "Weinberg, R. S. (2013). Goal setting in sport and exercise: Research and practical applications. Revista da Educacao Fisica/UEM, 24(2), 171-179.", href: "http://www.scielo.br/pdf/refuem/v24n2/01.pdf"},
+    {label: "Doran, G. T. (1981). There's a S.M.A.R.T. way to write management's goals and objectives. Management Review, 70(11), 35-36.", href: "https://en.wikipedia.org/wiki/SMART_criteria"},
+    {label: "Burton, D., Weinberg, R., Yukelson, D., and Weigand, D. (1998). The goal effectiveness paradox in sport: Examining the goal practices of collegiate athletes. The Sport Psychologist, 12(4), 404-418.", href: "https://doi.org/10.1123/tsp.12.4.404"},
+  ]}
+  faqs={faqs}
+  deck="Most athletes already have goals. Far fewer have a system that survives a bad week, an injury, or a selection decision. This guide separates outcome, performance, and process goals, tests SMART against the evidence, and gives you a weekly review you can actually keep."
+  figcaption="AI-generated illustration of an athlete writing goals in a notebook beside a running track. Not a real person."
+  toc={[
+    { id: "what-it-means", label: "What it means" },
+    { id: "goal-types", label: "Three goal types" },
+    { id: "evidence", label: "What research shows" },
+    { id: "smart", label: "SMART and its limits" },
+    { id: "system", label: "Build your system" },
+    { id: "weekly-review", label: "Weekly review" },
+    { id: "mistakes", label: "Common mistakes" },
+    { id: "when-goals-hurt", label: "When goals hurt" },
+    { id: "faq", label: "Common questions" },
+    { id: "sources", label: "Sources" },
+  ]}
+  ctaKicker="NEXT STEP"
+  ctaTitle="Put goals inside a full mental training plan."
+  ctaPrimary={{ label: "Mental training for athletes", href: "/blog/mental-training-for-athletes/" }}
+  ctaSecondary={{ label: "Mental skills hub", href: "/mental-skills/" }}
+>
+<p>Goal setting for athletes works when it turns a distant result into actions you can repeat this week. I have seen the opposite pattern many times: a bold target on a wall, no daily behavior attached to it, and then shame when the season refuses to follow the poster. The fix is structure, not more pressure.</p>
+<!-- editor-note: credentials block to be added here at the approval stage. Do not publish credentials or license claims before that decision. -->
+<div class="takeaways"><h2>Key Takeaways</h2><ul>
+  <li>Use outcome goals for direction, performance goals for measurable standards, and process goals for daily action.</li>
+  <li>Process goals carry the strongest sport evidence in recent meta-analysis, while outcome goals alone show a very small effect.</li>
+  <li>SMART is a useful writing check. It is not a complete goal system and it can mislead in unpredictable sports.</li>
+  <li>Review process goals weekly in about ten minutes. Adjust the plan before frustration hardens into avoidance.</li>
+  <li>If goals bring dread, hidden pain, or loss of enjoyment, loosen the outcome focus and get qualified support.</li>
+</ul></div>
+
+<h2 id="what-it-means">What does goal setting for athletes actually mean?</h2>
+<p>Goal setting for athletes means choosing a target, naming the behaviors that move you toward it, and reviewing progress on a set schedule. A useful goal answers three questions: what result matters, what standard proves progress, and what will you do in training this week to earn that progress.</p>
+<p>That definition sounds plain because the work is plain. The hard part is honesty about control. You control preparation, technique cues, sleep habits, rehab exercises, and how you respond after a mistake. You influence selection, weather, officiating, opponents, and luck far less. A goal system that ignores that line will punish you for things you never controlled.</p>
+<p>This page is about the goal system itself. Our wider guide to <a href="/blog/mental-training-for-athletes/">mental training for athletes</a> covers how goals sit beside imagery, routines, self-talk, and focus work across a week. The <a href="/mental-skills/">mental skills hub</a> helps you decide which skill to build first. Keep the boundary clear: goals decide where effort goes, mental skills help you execute when pressure rises.</p>
+
+<h2 id="goal-types">What is the difference between outcome, performance, and process goals?</h2>
+<p>Outcome goals compare you with other people, such as winning, placing, or earning selection. Performance goals compare you with your own standard, such as a time, score, or percentage. Process goals name how you execute, such as a technique cue, a routine step, or a recovery habit you repeat.</p>
+<div class="table-wrap"><table class="data-table">
+  <thead><tr><th scope="col">Goal type</th><th scope="col">Example</th><th scope="col">Control you have</th><th scope="col">Best use</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Outcome</th><td>Make the regional final</td><td>Low. Opponents and selection matter.</td><td>Season direction and motivation</td></tr>
+    <tr><th scope="row">Performance</th><td>Run 400 meters in 55 seconds</td><td>Medium. Your standard, still affected by conditions.</td><td>Training block target and progress check</td></tr>
+    <tr><th scope="row">Process</th><td>Hold form cues in the final 100 meters, three sessions a week</td><td>High. Behavior you can repeat.</td><td>Daily training and competition focus</td></tr>
+  </tbody>
+</table></div>
+<p class="table-note">Stack the three types. Do not let the outcome goal do the daily work that only process goals can do.</p>
+<p>Robert Weinberg's review of goal setting in sport makes the same basic split and notes that athletes who lean on process and performance goals tend to report less anxiety and greater confidence than athletes who judge themselves only by winning and losing. That pattern makes sense. A process goal can be met on a day when the result still goes against you, so effort keeps a fair scoreboard.</p>
+<p>Take a basketball player who wants a starting place. That is an outcome goal. A performance goal might be raising free throw accuracy in practice tests from 68 percent to 75 percent over eight weeks. Process goals could be a fixed pre-shot routine on every practice attempt, two extra shooting sessions a week, and a reset cue after a miss. The first goal gives direction. The second measures progress. The third tells the player what to do on Tuesday.</p>
+<p>Confidence grows from that stack because evidence accumulates. Our guide to <a href="/blog/confidence-in-sports/">confidence in sports</a> explains why completed preparation matters more than positive talk alone. Process goals create the record. You can point to sessions done, cues used under pressure, and standards moving. That record steadies you when one result tempts you to rewrite the whole story.</p>
+
+<h2 id="evidence">Does research show that goal setting improves sport performance?</h2>
+<p>Yes, with an important split by goal type. Kyllo and Landers combined 36 sport and exercise studies in 1995 and found goals improved performance by 0.34 of a standard deviation. Williamson and colleagues later found process goals had the largest effect, performance goals a moderate effect, and outcome goals almost none.</p>
+<p>Start with the general theory. Edwin Locke and Gary Latham summarized 35 years of research in 2002 and reported that specific, difficult goals produced higher performance than vague instructions to do your best, provided people accepted the goal and received feedback. Their work came largely from organizational and laboratory settings, so sport needs its own check rather than blind transfer.</p>
+<p>Kyllo and Landers gave that check in 1995. Across 36 studies, setting goals improved sport and exercise performance by 0.34 of a standard deviation, a small to moderate effect. Moderate goals worked better than very easy or very hard ones. Goals that combined short-term targets with a long-term target also showed stronger effects. That last point still shapes good practice: a season goal needs weekly proof.</p>
+<p>Williamson, Swann, and colleagues published a systematic review and meta-analysis of 27 sport studies, first online in 2022. Process goals showed a large effect on performance (d = 1.36). Performance goals showed a smaller effect (d = 0.44). Outcome goals were close to zero (d = 0.09). Process goals also showed a large effect on self-efficacy (d = 1.11), which is belief in your ability to execute what the task requires.</p>
+<p>Read those numbers with care. Many studies used short tasks and skill sports, and the authors noted too few comparable studies to settle several psychological outcomes. I would not promise any athlete a fixed gain from a goal sheet. I would say the direction is consistent: controllable process goals deserve the most daily attention, and an outcome-only plan is a weak plan.</p>
+<p>Burton, Weinberg, Yukelson, and Weigand described a related problem in 1998 as the goal effectiveness paradox: athletes set goals often yet rated them only moderately effective. Setting a goal is common. Setting the right type, at the right difficulty, with feedback and review, is the skill. That gap is where coaching and sport psychology support earn their keep, as our guide to <a href="/blog/what-does-a-sports-psychologist-do/">what a sports psychologist does</a> explains.</p>
+
+<h2 id="smart">How should athletes use SMART goals, and where does SMART fall short?</h2>
+<p>Use SMART as a clarity check after you choose the goal type. Specific, measurable, achievable, relevant, and time-bound wording helps a performance goal become testable. SMART falls short when a neat number replaces learning, when conditions are unpredictable, or when hitting the metric matters more than healthy, honest performance.</p>
+<p>George Doran introduced SMART in Management Review in 1981 for management objectives. His original letters were specific, measurable, assignable, realistic, and time-related. Sport later adopted versions with achievable and relevant. Knowing the origin matters because SMART was built for workplace objectives, not for a teenager learning a new skill or a player returning from injury.</p>
+<p>SMART helps most with performance goals. "Improve my serve" is vague. "Raise first serve percentage in practice sets from 52 percent to 60 percent by the end of this six week block" can be checked. Add process goals underneath: toss placement drill twice a week, a routine before each serve, and video review of one set each Friday. Now the number has behavior attached.</p>
+<p>The limits show up fast in open, opponent-led sports. A soccer forward can set a goals target and then play a deeper role for the team. A golfer can hit every process cue and still face wind, firm greens, and a hot opponent. If the SMART number becomes a verdict on worth, athletes start forcing shots, hiding pain, or choosing safe options that protect the metric and hurt the team.</p>
+<p>My rule is simple. Let SMART sharpen the performance target. Let process goals govern the week. Let the outcome goal stay in the background until review points. If a goal cannot be stated without pretending you control selection or opponents, rewrite it at the performance or process level.</p>
+
+<h2 id="system">How do you build a goal setting system step by step?</h2>
+<p>Start with one season outcome, then set one or two performance targets for the next training block, then choose two or three weekly process goals. Write why each goal matters, name how you will measure it, schedule the review date, and decide in advance what you will adjust if progress stalls.</p>
+<ol>
+  <li><strong>Name the outcome, then park it.</strong> Write the season result you want in one sentence. Read it at block reviews, not before every session.</li>
+  <li><strong>Set the block standard.</strong> Pick a performance target for four to eight weeks that stretches you without breaking technique or health.</li>
+  <li><strong>Choose weekly process goals.</strong> Limit yourself to two or three behaviors. Each one should be observable: done, partly done, or not done.</li>
+  <li><strong>Attach goals to existing routines.</strong> Put cues inside warm-ups, practice plans, and competition routines. Our guide to <a href="/blog/pre-game-routines-for-athletes/">pre-game routines for athletes</a> shows how to build that anchor.</li>
+  <li><strong>Plan for obstacles.</strong> Write one if-then response for travel, poor sleep, a bad first half, or a missed session. Decide the response while calm.</li>
+  <li><strong>Review and resize.</strong> Keep, raise, lower, or replace each process goal weekly. A goal you never adjust becomes either too easy or quietly impossible.</li>
+</ol>
+<p>Self-talk and imagery make process goals easier to execute under pressure. A short cue word can carry a technique goal into competition, which is why our guides to <a href="/blog/self-talk-in-sports-psychology/">self-talk in sports psychology</a> and <a href="/blog/visualization-for-athletes/">visualization for athletes</a> pair well with this page. Rehearse the cue in training first. A phrase invented in the tunnel rarely survives the first mistake.</p>
+<p>Team goals need the same stack with extra care about fairness. A squad outcome might be a playoff place. Team performance targets could cover defensive actions, set piece execution, or training availability. Individual process goals should fit each role so a substitute can succeed at a clear job even with fewer minutes. Coaches should review team process goals in public and individual struggles in private.</p>
+<p>Youth athletes need a lighter outcome load. Adults should praise effort, learning, and brave attempts in specific terms, and keep selection or scholarship talk out of daily training. For a young player, "scan before receiving, twice each drill" teaches more than "be the best player on the field." Parents help most by asking what the athlete worked on and what felt better, rather than leading with the score.</p>
+
+<h2 id="weekly-review">How should athletes review goals each week?</h2>
+<p>Set aside ten minutes on the same day each week. Score each process goal as done, partly done, or not done, note one piece of evidence, name the main obstacle, and choose one adjustment for next week. Check performance targets less often, usually at the end of a training block.</p>
+<div class="table-wrap"><table class="data-table">
+  <thead><tr><th scope="col">Review prompt</th><th scope="col">Write this</th><th scope="col">Example</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Process goals</th><td>Done, partly done, or not done for each goal</td><td>Routine used in 4 of 5 sessions</td></tr>
+    <tr><th scope="row">Evidence</th><td>One number or observation that proves progress</td><td>Practice free throws 71 percent, up from 68</td></tr>
+    <tr><th scope="row">Obstacle</th><td>The main blocker, stated without blame</td><td>Two late nights hurt morning sessions</td></tr>
+    <tr><th scope="row">Adjustment</th><td>One change for next week</td><td>Move shooting session to after school</td></tr>
+    <tr><th scope="row">Health check</th><td>Sleep, pain, mood, and enjoyment in one line</td><td>Knee sore Tuesday, enjoyment still high</td></tr>
+  </tbody>
+</table></div>
+<p class="table-note">Keep the review short enough that you will still do it after a poor result. That is when it matters most.</p>
+<p>Feedback is the engine Locke and Latham kept returning to, and weekly review is where feedback becomes a decision. Without it, athletes drift for weeks and then make a panicked change before competition. With it, small corrections compound: a session moved, a cue simplified, a target resized before frustration turns into avoidance.</p>
+
+<h2 id="mistakes">What are the most common goal setting mistakes athletes make?</h2>
+<p>The common mistakes are setting only outcome goals, copying another athlete's targets, making every goal public, and never reviewing progress. Athletes also set too many goals at once, choose targets far beyond current ability, and keep a goal unchanged after injury, role change, or clear evidence that it no longer fits.</p>
+<p>Public goals add pressure that helps some experienced athletes and harms others. Before posting a target, ask who the audience serves. If a public promise makes you hide setbacks or train through pain, keep the goal inside your team or notebook. Private goals can still be serious goals. Accountability needs one trusted person, not an audience.</p>
+<p>Another mistake is treating a missed goal as a character verdict. A miss is data first. Was the target too hard for the block? Did illness or selection change the conditions? Did the process goals actually happen? Answer those questions in order. Shame feels like accountability, but it usually produces avoidance, rushed training, or quiet quitting.</p>
+
+<h2 id="when-goals-hurt">When can goals hurt an athlete instead of helping?</h2>
+<p>Goals hurt when winning becomes the only proof of worth, when targets stay rigid after injury or role change, or when fear of missing a goal drives hidden pain and joyless training. Warning signs include dread before sessions, sleep problems, loss of enjoyment, and mood swinging with every result.</p>
+<p>Burnout risk rises when high demands meet low control and low recovery over a long period. Goals can add to that load if they only ever increase and never allow a maintenance week. Our guide to <a href="/blog/athlete-burnout/">athlete burnout</a> covers exhaustion, cynicism, and reduced accomplishment, plus when to seek professional help. Read it if enjoyment has been gone for weeks rather than days.</p>
+<p>Adjust early. Shrink the outcome focus, restore two controllable process goals, protect sleep and rest days, and tell a coach, parent, or trusted professional what is happening. If low mood, anxiety, eating concerns, or safety worries are present, performance goals come second and licensed clinical care comes first. This page is educational and does not diagnose or treat any athlete.</p>
+<p>Good goal setting should leave you clearer on Monday morning. You know the season direction, the block standard, and the two or three actions that matter this week. Build that loop, keep it honest, and let results follow repeatable work.</p>
+
+<h2 id="faq">Frequently Asked Questions</h2>
+  <div class="faq-list">
+    <details><summary>What is the best type of goal for athletes?</summary><div class="faq-answer"><p>Process goals usually do the most work day to day because they name actions you control, such as technique cues, training completion, and recovery habits. Performance goals give those actions a measurable standard. Outcome goals, such as winning or selection, work best as direction for a season rather than a daily scorecard.</p></div></details>
+    <details><summary>How many goals should an athlete set at once?</summary><div class="faq-answer"><p>Keep the active list short. One season outcome, one or two performance targets for the current training block, and two or three process goals for the week is enough for most athletes. A longer list splits attention, makes review messy, and turns every session into a test you can fail.</p></div></details>
+    <details><summary>Are SMART goals good for athletes?</summary><div class="faq-answer"><p>SMART goals can help when a target needs clarity, a number, and a date. They are less helpful when the number becomes the whole point, when the sport is hard to predict, or when a young athlete needs learning goals before result goals. Use SMART as a writing check, then add process goals and a weekly review.</p></div></details>
+    <details><summary>How often should athletes review their goals?</summary><div class="faq-answer"><p>Review process goals weekly, performance goals at the end of each training block, and outcome goals a few times a season. A ten minute weekly check is enough if you record what you did, what changed, and what you will adjust next. Review sooner after injury, selection news, or a clear change in form.</p></div></details>
+    <details><summary>What should an athlete do after missing a goal?</summary><div class="faq-answer"><p>First separate the result from your worth and from the quality of your effort. Then check whether the goal was too hard, too vague, poorly timed, or blocked by injury, illness, or selection decisions. Keep what you learned, resize the next target, and set one process goal you can complete this week.</p></div></details>
+    <details><summary>Can goal setting hurt an athlete?</summary><div class="faq-answer"><p>Yes, when goals are rigid, public, tied only to winning, or used as punishment after a poor result. Warning signs include dread before training, hiding pain, loss of enjoyment, and self-worth rising and falling with every result. Loosen the outcome focus, restore controllable process goals, and seek qualified support if distress persists.</p></div></details>
+  </div>
+<p>In-text sources: Locke and Latham (2002), goal-setting theory review; Kyllo and Landers (1995), sport and exercise meta-analysis of 36 studies; Williamson, Swann, and colleagues (2024), systematic review and meta-analysis of 27 sport studies; Weinberg (2013), goal setting research and practical applications; Doran (1981), SMART objectives; Burton, Weinberg, Yukelson, and Weigand (1998), goal effectiveness paradox. Effect sizes describe group averages across studies, not a promised gain for any individual athlete.</p>
+</ArticleLayout>
