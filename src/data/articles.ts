@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Is Sports Psychology a Good Career? Honest Pros and Cons",
+    excerpt: "Is sports psychology a good career? Honest pros and cons on pay, demand, training time, competition, and who should choose a different path instead.",
+    image: "/images/hero-is-sports-psychology-a-good-career.webp",
+    alt: "A young professional seen from behind holding a clipboard at the edge of a running track, looking toward a stadium at golden hour",
+    href: "/blog/is-sports-psychology-a-good-career/",
+    date: "2026-12-25",
+    category: "Careers",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "Goal Setting for Athletes: A Practical System That Works",
     excerpt: "Goal setting for athletes that works: outcome, performance and process goals, SMART limits, a weekly review system, and when goals start to hurt.",
     image: "/images/hero-goal-setting-for-athletes.webp",
