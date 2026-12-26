@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Youth Sports Psychology: A Guide for Parents and Coaches",
+    excerpt: "Youth sports psychology explained for parents and coaches: why kids quit, what helps confidence and fun, specialization risks, and when to seek support.",
+    image: "/images/hero-youth-sports-psychology.webp",
+    alt: "Four young soccer players seen from behind sitting on a bench beside a field at golden hour, with soccer balls, water bottles, and a coach standing nearby",
+    href: "/blog/youth-sports-psychology/",
+    date: "2026-12-26",
+    category: "Mental skills",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "Is Sports Psychology a Good Career? Honest Pros and Cons",
     excerpt: "Is sports psychology a good career? Honest pros and cons on pay, demand, training time, competition, and who should choose a different path instead.",
     image: "/images/hero-is-sports-psychology-a-good-career.webp",

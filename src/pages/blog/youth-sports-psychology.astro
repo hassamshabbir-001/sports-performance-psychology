@@ -1,0 +1,146 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+const faqs = [
+  {
+    "q": "What age should a child start youth sports psychology support?",
+    "a": "There is no fixed starting age. For younger children, the useful work usually happens through parents and coaches: calmer sidelines, clear routines, and praise tied to effort and learning. Direct mental skills sessions suit older children and teens who can reflect on goals, attention, and nerves, and who want that support themselves."
+  },
+  {
+    "q": "Why do so many kids quit youth sports?",
+    "a": "The most common reason parents gave in the Aspen Institute and Utah State University survey in 2019 was that the child stopped enjoying the sport or lost interest, at 36 percent. Pressure, cost, poor coaching fit, bench time, injury, and early specialization can all push a child in the same direction."
+  },
+  {
+    "q": "How can parents help without adding pressure?",
+    "a": "Keep the ride home short and warm. Ask what felt fun, name one effort you noticed, and let your child raise mistakes first. On the sideline, cheer effort and good play from both teams, and leave coaching cues to the coach. Children read adult faces faster than adult speeches."
+  },
+  {
+    "q": "Should my child specialize in one sport early?",
+    "a": "For most sports, the American Academy of Pediatrics advised in 2016 that children play multiple sports at least until puberty and delay specialization until late adolescence, around age 15 or 16. A few sports where peak performance comes earlier are exceptions. Rest days and months away from one sport still matter."
+  },
+  {
+    "q": "What is the difference between a CMPC and a licensed psychologist?",
+    "a": "A Certified Mental Performance Consultant, or CMPC, is certified through the Association for Applied Sport Psychology to teach mental skills such as focus, routines, and confidence. A licensed psychologist holds a state license and can assess and treat mental health conditions. Mental health concerns belong with a licensed professional."
+  },
+  {
+    "q": "When should a family seek help beyond a coach or parent?",
+    "a": "Seek qualified help when distress lasts, spreads beyond sport, or affects sleep, school, eating, friendships, or safety. Start with your child's pediatrician or a licensed mental health professional who works with young people. A performance consultant can support mental skills, but that role does not replace clinical care."
+  }
+];
+---
+
+<ArticleLayout
+  title="Youth Sports Psychology: A Guide for Parents and Coaches"
+  description="Youth sports psychology explained for parents and coaches: why kids quit, what helps confidence and fun, specialization risks, and when to seek support."
+  date="2026-12-26"
+  minutes={11}
+  heroImage="/images/hero-youth-sports-psychology.webp"
+  heroAlt="Four young soccer players seen from behind sitting on a bench beside a field at golden hour, with soccer balls, water bottles, and a coach standing nearby"
+  heroWidth={2048}
+  heroHeight={1152}
+  sources={[
+    {label: "Aspen Institute Project Play and Utah State University Families in Sports Lab (2019). National Youth Sport Survey: children left a sport after 2.86 years on average; 36 percent of parents said the child stopped enjoying it or lost interest.", href: "https://projectplay.org/news/kids-quit-most-sports-by-age-11"},
+    {label: "Côté, J., and Fraser-Thomas, J. (2007). The health and development benefits of youth sport participation. Developmental Model of Sport Participation: sampling ages 6 to 12, specializing ages 13 to 15, investment age 16 and older.", href: "https://www.sciencedirect.com/science/article/abs/pii/S146902920700088X"},
+    {label: "Smith, R. E., and Smoll, F. L. Mastery Approach to Coaching research, summarized by the American Psychological Association (2016): lower performance anxiety, more fun and self-esteem, and dropout falling from about 30 percent to 5 percent in their studies.", href: "https://www.apa.org/monitor/2016/11/kids-sports.html"},
+    {label: "American Academy of Pediatrics (2016). Sports Specialization and Intensive Training in Young Athletes: multiple sports at least until puberty for most children, 1 to 2 days off a week, and about 3 months a year away from one sport.", href: "https://www.healio.com/news/primary-care/20160829/aap-releases-guidance-on-sports-specialization-training-in-young-athletes"},
+    {label: "Centers for Disease Control and Prevention (2024). Children and adolescents ages 6 to 17 need at least 60 minutes of physical activity every day, with aerobic, muscle-strengthening, and bone-strengthening activity each week.", href: "https://www.cdc.gov/physical-activity-basics/adding-children-adolescents/what-counts.html"},
+  ]}
+  faqs={faqs}
+  deck="Youth sports psychology is mostly about the adults around the child. The right climate keeps sport fun, builds confidence in small steps, and teaches skills a young athlete can use under pressure. The wrong climate turns a game into a weekly test of worth."
+  figcaption="AI-generated illustration of young soccer players seen from behind on a bench beside a field at golden hour. Not real people."
+  toc={[
+    { id: "what-it-is", label: "What it is" },
+    { id: "ages", label: "What changes by age" },
+    { id: "why-quit", label: "Why kids quit" },
+    { id: "parents", label: "The parent role" },
+    { id: "coaches", label: "Coaching climate" },
+    { id: "confidence", label: "Confidence and nerves" },
+    { id: "specialization", label: "Specialization and burnout" },
+    { id: "help", label: "When to seek help" },
+    { id: "faq", label: "Common questions" },
+    { id: "sources", label: "Sources" },
+  ]}
+  ctaKicker="NEXT STEP"
+  ctaTitle="Build the mental skills side, one routine at a time."
+  ctaPrimary={{ label: "Mental skills training hub", href: "/mental-skills/" }}
+  ctaSecondary={{ label: "What a sports psychologist does", href: "/blog/what-does-a-sports-psychologist-do/" }}
+>
+<p>Youth sports psychology helps children and teens enjoy sport, learn from mistakes, and perform with steadier confidence. It works through three people at once: the young athlete, the parent on the sideline, and the coach who sets the climate. Get those three roles right and most problems get smaller before they grow.</p>
+<!-- editor-note: credentials block to be added here at the approval stage. Do not publish credentials or license claims before that decision. -->
+<div class="takeaways"><h2>Key Takeaways</h2><ul>
+  <li>Fun is not a soft extra. In the Aspen Institute survey from 2019, losing enjoyment was the top reason parents gave for a child leaving a sport.</li>
+  <li>Ages 6 to 12 suit sampling several sports. Narrowing down fits better at 13 to 15, with full investment from about 16, in Côté's developmental model.</li>
+  <li>Mastery coaching, built on effort, learning, and calm correction, lowered anxiety and dropout in Smith and Smoll's youth studies.</li>
+  <li>Parents help most with a calm sideline and a kind car ride home. Coaching from the fence adds a second set of instructions.</li>
+  <li>Mental skills support is educational. Ongoing distress belongs with a pediatrician or a licensed mental health professional.</li>
+</ul></div>
+
+<h2 id="what-it-is">What is youth sports psychology?</h2>
+<p>Youth sports psychology applies sport psychology to children and teens, with development first and results second. It teaches attention, routines, confidence, and coping with nerves in ways that fit a child's age. It also guides parents and coaches, because adults shape whether sport feels safe, fun, and worth returning to each week.</p>
+<p>That adult focus surprises some families. They expect a session where a child gets fixed, then sent back to the same sideline, the same car ride, and the same fear of mistakes. I see the order differently. Change the climate and the child often changes with it. A coach who corrects calmly, a parent who asks about fun before the score, and a team that treats errors as information give mental skills somewhere to land.</p>
+<p>The field sits inside the wider discipline explained in our guide to <a href="/what-is-sports-psychology/">what sports psychology is</a>. With adults, the work often centers on performance under pressure. With youth athletes, performance still matters, but it shares the stage with motor learning, friendship, identity, school load, and a body that is still growing. A drill that steadies a college player can bore or shame a nine-year-old. Age fit is not decoration. It is the method.</p>
+<p>One boundary stays clear from the start. This page is educational and performance focused. It does not diagnose or treat any child. Normal nerves before a game, frustration after a loss, and shyness on a new team are common parts of youth sport. Distress that lasts, spreads into school or home life, or affects sleep, eating, or safety needs a licensed professional, not a blog post and not a performance routine.</p>
+
+<h2 id="ages">What should change as young athletes grow older?</h2>
+<p>Expectations should grow in stages, not all at once. Jean Côté's Developmental Model of Sport Participation describes sampling from ages 6 to 12, specializing from 13 to 15, and investment from age 16 onward. Younger children need play, variety, and basic movement skills. Teens can handle more structure, reflection, and honest feedback.</p>
+<p>In the sampling years, a child might play soccer in fall, swim in winter, and mess around with basketball at the park. That mix builds running, jumping, throwing, balance, and game sense without tying identity to one result. Deliberate play matters here: small-sided games, backyard rules, and time where no adult grades every touch. Our <a href="/mental-skills/">mental skills hub</a> shows the skills that grow inside that play, from focus to routines.</p>
+<div class="table-wrap"><table class="data-table">
+  <thead><tr><th scope="col">Stage</th><th scope="col">Ages in Côté's model</th><th scope="col">Main job</th><th scope="col">Adult role</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Sampling</th><td>6 to 12</td><td>Try sports, play, learn basic skills</td><td>Provide chances, keep it fun, praise effort</td></tr>
+    <tr><th scope="row">Specializing</th><td>13 to 15</td><td>Narrow to fewer sports, build skill</td><td>Support choice, watch load, teach routines</td></tr>
+    <tr><th scope="row">Investment</th><td>16 and older</td><td>Commit to one sport at a higher level</td><td>Back the athlete's goals, guard rest and school</td></tr>
+  </tbody>
+</table></div>
+<p class="table-note">Stage ages come from Côté and Fraser-Thomas (2007). Children develop at different rates, so treat the bands as a guide, not a deadline.</p>
+<p>The specializing years bring a new tension. A 14-year-old may love one sport and want more of it, while also facing tryouts, growth spurts, and sharper peer comparison. This is a good age for simple mental training: a pre-game routine, one cue word, a reset after mistakes. Our guide to <a href="/blog/mental-training-for-athletes/">mental training for athletes</a> sets out that practice in weekly steps a teen can actually keep.</p>
+<p>By the investment years, the athlete should own more of the plan. Goals sound different at 17 than at 10. They can be specific, reviewed, and tied to process targets the athlete controls. Parents move from manager to supporter. Coaches can demand more, and should still explain why. The CDC guidance from 2024, at least 60 minutes of daily physical activity for ages 6 to 17, also reminds families that sport is one part of a healthy week, not the whole week.</p>
+
+<h2 id="why-quit">Why do kids quit youth sports?</h2>
+<p>Kids usually quit because sport stops feeling worth it. In the Aspen Institute and Utah State University survey in 2019, parents said a child left a sport after 2.86 years on average. The top reason, at 36 percent, was that the child stopped enjoying it or lost interest.</p>
+<p>Read that number with care. It measures leaving one sport, not leaving all sport forever, and it comes from parents, not children. Still, the direction is hard to ignore. Fun ranked as the outcome parents wanted most for their children in that survey, yet the system often rewards the opposite: earlier selection, more travel, higher cost, and adults who treat a youth game like a job interview.</p>
+<p>Other reasons sit close behind. A coach who yells or plays favorites. Long bench time with no explanation. Friends leaving the team. Injury, or fear of getting hurt again. A schedule that eats homework, sleep, and family time. Money matters too. The same Aspen survey put average family spending at $693 a year for one child in one sport, with some sports far above that. When the bill rises, patience for a bad season falls.</p>
+<p>I ask parents one question when a child wants to quit: what part would you keep if you could change the rest? The answer splits the problem. Some children still love the game and hate the team climate. Some love their friends and are done with the sport. Some are tired in a deeper way that rest has not fixed. Each answer needs a different next step, from a coach conversation to a season off to a check-in with a pediatrician.</p>
+
+<h2 id="parents">How can parents help without adding pressure?</h2>
+<p>Parents help most by making sport feel safe to try, fail, and return to. Cheer effort from the sideline, leave instruction to the coach, and keep the car ride home warm and short. Ask what felt fun and what your child learned before you mention the score, a mistake, or playing time.</p>
+<p>The sideline is where good intentions go loud. A parent shouting "shoot" while the coach asks for patience gives a child two bosses in one play. Kids often look to the fence after a mistake, checking a face before they check the ball. A calm face teaches more than a loud correction. If you feel your own heart racing, that is useful data about you, not a cue to coach harder.</p>
+<p>The car ride home holds the same power in a smaller space. Children cannot leave, so a long review can feel like a sentence. Try a short script instead. "I loved watching you play." Then one noticed effort: "You kept tracking back after you lost the ball." Then stop. If your child wants to talk about the missed shot, they will. If they want music and a snack, that is also a healthy answer.</p>
+<p>Goal talk needs the same light touch. Young athletes do better with process goals they control, such as calling for the ball or using a reset breath, than with outcome goals set by adults. Our guide to <a href="/blog/goal-setting-for-athletes/">goal setting for athletes</a> shows how to build those targets without turning every game into a pass or fail test. And when praise comes, tie it to something real and repeatable: preparation, courage, teamwork, a skill that improved. Empty praise fades fast. Specific praise teaches a child what to do again.</p>
+
+<h2 id="coaches">What coaching climate helps young athletes most?</h2>
+<p>A mastery climate helps most: effort, learning, and personal improvement count more than beating teammates or avoiding mistakes. Ronald Smith and Frank Smoll trained youth coaches in this approach and found lower performance anxiety, more fun, higher self-esteem, and dropout falling from about 30 percent to 5 percent in their studies.</p>
+<p>Their Mastery Approach to Coaching, summarized by the American Psychological Association in 2016, is plain enough to copy. Praise effort and good play often. Correct mistakes with instruction, not anger. Set team rules with the athletes, not only for them. Smith and Smoll called one move the positive sandwich: name what went right, give one clear correction, end with encouragement. Simple. Hard to do at 2-2 in the last minute, which is why coaches need practice too.</p>
+<p>Climate also shows in who gets attention. If only scorers hear praise, the rest learn that effort without a highlight does not count. If the same three players take every key role, others stop preparing like it matters. A good youth coach spreads meaningful jobs, explains playing time in honest terms, and checks in with the quiet child before that child decides the team has no place for them.</p>
+<p>None of this means soft standards. Children respect clear demands when the demands make sense and apply to everyone. "We sprint back after we lose the ball" is a standard. "You always let us down" is a label. One teaches behavior. The other teaches shame. Our page on <a href="/blog/confidence-in-sports/">confidence in sports</a> explains why that difference matters: confidence grows from mastery experiences, and a mastery climate creates more of them for more children.</p>
+
+<h2 id="confidence">How do confidence, fun, and game-day nerves fit together?</h2>
+<p>Confidence, fun, and nerves rise and fall together in youth sport. A child who feels capable and enjoys the team can treat butterflies as energy. A child who fears mistakes reads the same feelings as a warning. Small routines, kind self-talk, and repeated small wins help nerves settle into focus.</p>
+<p>Start with the body, because children feel nerves there first: tight stomach, fast heart, shaky legs, a need for the bathroom right before warm-up. Teach one slow breath out, shoulders down, eyes on a fixed point. Then add a cue word the child picks, such as "next" or "brave." Our guide to <a href="/blog/self-talk-in-sports-psychology/">self-talk in sports psychology</a> shows how cue words work, and why the words must sound like the athlete, not like a poster.</p>
+<p>A short routine ties those pieces together. Same warm-up order. Same two breaths before a free throw, a serve, or a penalty kick. Same reset after an error: breath, cue word, eyes up, next job. Our step-by-step page on <a href="/blog/pre-game-routines-for-athletes/">pre-game routines for athletes</a> gives a template families can shrink to fit a child's age. Keep it under a minute for younger players. A routine that needs a checklist and a quiet room will not survive a loud gym.</p>
+<p>Fun belongs in this section, not as a reward after the serious work. Games with friends, chances to try new positions, and practice drills that feel like play build the base that confidence stands on. When a child laughs at practice and still works hard, that is not a lack of discipline. That is often the sign the climate is right. Guard it. It is easier to keep a child in sport than to win one back after a season that felt like a chore.</p>
+
+<h2 id="specialization">When does specializing in one sport become a problem?</h2>
+<p>Specialization becomes a problem when one sport, played year-round, crowds out rest, other movement, school, and choice. The American Academy of Pediatrics advised in 2016 that most children play multiple sports at least until puberty, take 1 to 2 days off each week, and spend about 3 months a year away from one sport.</p>
+<p>The AAP report linked early specialization with higher risks of overuse injury, stress, and burnout for many young athletes, while naming a few exceptions such as gymnastics, figure skating, rhythmic gymnastics, and diving, where peak performance can come before full physical maturity. For most team and endurance sports, waiting until late adolescence, around age 15 or 16, gave a better chance of reaching athletic goals and staying in sport longer.</p>
+<p>Watch for the pattern, not one bad week. A child who dreads practice most days, sleeps poorly, loses appetite for the sport and for friends, or keeps getting the same ache in the same spot is sending a message. So is the child whose mood rises and falls only with selection news. Our guide to <a href="/blog/athlete-burnout/">athlete burnout</a> lays out the research signs and what helps, including rest, load changes, and honest talks about why the athlete plays.</p>
+<p>Families can act before that point. Cap the week. Keep at least one full rest day, and protect sleep like it is training, because for a growing athlete it is. Let the off-season be off. If a club demands year-round commitment from a 10-year-old, ask what evidence supports that demand and what happens to children who say no. A program that cannot answer plainly is telling you something.</p>
+
+<h2 id="help">When should families seek extra help, and from whom?</h2>
+<p>Seek extra help when distress lasts, spreads beyond sport, or affects sleep, school, eating, friendships, or safety. Start with your child's pediatrician or a licensed mental health professional who works with young people. For mental skills alone, a Certified Mental Performance Consultant can teach focus, routines, and confidence.</p>
+<p>The credential line matters, so learn it before you book anyone. A CMPC, certified through the Association for Applied Sport Psychology, holds a graduate degree, mentored experience, and a passed certification exam. That training covers mental performance work. It does not make the consultant a licensed psychologist, and it does not cover diagnosis or treatment of mental health conditions. Our <a href="/degrees/certification/">CMPC certification guide</a> explains the requirements, and our page on <a href="/blog/what-does-a-sports-psychologist-do/">what a sports psychologist does</a> maps the two roles side by side.</p>
+<p>A licensed psychologist, counselor, or other licensed clinician who works with children and teens is the right door for ongoing anxiety, low mood, eating concerns, trauma, or any safety worry. Your pediatrician can help you find that person and can also check sleep, growth, pain, and training load. If a child talks about harming themselves, treat that as urgent and contact local emergency services or a crisis line in your country right away.</p>
+<p>For everyday performance support, choose with care. Ask what training the practitioner holds, whether they work with your child's age group, how parents are included, what a session looks like, and when they refer out. A good answer names limits without being asked twice. Be wary of anyone who promises scholarships, selection, or a fixed child in three sessions. Youth sport has no honest shortcut of that kind, and your child deserves better than a sales pitch dressed as science.</p>
+<p>Here is the plain version to carry into the next practice. Keep sport fun enough to return to. Praise effort you can name. Let coaches coach. Rest on purpose. Teach one routine, one cue word, one reset. And when worry outgrows the game, get qualified help early. That is youth sports psychology doing its real job.</p>
+
+<h2 id="faq">Frequently Asked Questions</h2>
+  <div class="faq-list">
+    <details><summary>What age should a child start youth sports psychology support?</summary><div class="faq-answer"><p>There is no fixed starting age. For younger children, the useful work usually happens through parents and coaches: calmer sidelines, clear routines, and praise tied to effort and learning. Direct mental skills sessions suit older children and teens who can reflect on goals, attention, and nerves, and who want that support themselves.</p></div></details>
+    <details><summary>Why do so many kids quit youth sports?</summary><div class="faq-answer"><p>The most common reason parents gave in the Aspen Institute and Utah State University survey in 2019 was that the child stopped enjoying the sport or lost interest, at 36 percent. Pressure, cost, poor coaching fit, bench time, injury, and early specialization can all push a child in the same direction.</p></div></details>
+    <details><summary>How can parents help without adding pressure?</summary><div class="faq-answer"><p>Keep the ride home short and warm. Ask what felt fun, name one effort you noticed, and let your child raise mistakes first. On the sideline, cheer effort and good play from both teams, and leave coaching cues to the coach. Children read adult faces faster than adult speeches.</p></div></details>
+    <details><summary>Should my child specialize in one sport early?</summary><div class="faq-answer"><p>For most sports, the American Academy of Pediatrics advised in 2016 that children play multiple sports at least until puberty and delay specialization until late adolescence, around age 15 or 16. A few sports where peak performance comes earlier are exceptions. Rest days and months away from one sport still matter.</p></div></details>
+    <details><summary>What is the difference between a CMPC and a licensed psychologist?</summary><div class="faq-answer"><p>A Certified Mental Performance Consultant, or CMPC, is certified through the Association for Applied Sport Psychology to teach mental skills such as focus, routines, and confidence. A licensed psychologist holds a state license and can assess and treat mental health conditions. Mental health concerns belong with a licensed professional.</p></div></details>
+    <details><summary>When should a family seek help beyond a coach or parent?</summary><div class="faq-answer"><p>Seek qualified help when distress lasts, spreads beyond sport, or affects sleep, school, eating, friendships, or safety. Start with your child's pediatrician or a licensed mental health professional who works with young people. A performance consultant can support mental skills, but that role does not replace clinical care.</p></div></details>
+  </div>
+<p>In-text sources: Aspen Institute Project Play and Utah State University Families in Sports Lab, National Youth Sport Survey (2019); Côté and Fraser-Thomas (2007) on the Developmental Model of Sport Participation; Smith and Smoll Mastery Approach to Coaching research, summarized by the American Psychological Association (2016); American Academy of Pediatrics clinical report on sports specialization (2016); Centers for Disease Control and Prevention youth physical activity guidance (2024). This page is educational and does not replace care from a pediatrician or licensed mental health professional.</p>
+</ArticleLayout>
