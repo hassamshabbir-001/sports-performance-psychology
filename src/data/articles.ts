@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Flow State in Sports: How Athletes Find the Zone",
+    excerpt: "Flow state in sports: Csikszentmihalyi nine dimensions, challenge and skill balance, why chasing the zone backfires, and routines that invite flow.",
+    image: "/images/hero-flow-state-in-sports.webp",
+    alt: "A runner seen from behind mid-stride on a running track at golden hour, with warm light streaking along the lanes and a stadium in the background",
+    href: "/blog/flow-state-in-sports/",
+    date: "2026-12-27",
+    category: "Mental skills",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "Youth Sports Psychology: A Guide for Parents and Coaches",
     excerpt: "Youth sports psychology explained for parents and coaches: why kids quit, what helps confidence and fun, specialization risks, and when to seek support.",
     image: "/images/hero-youth-sports-psychology.webp",
