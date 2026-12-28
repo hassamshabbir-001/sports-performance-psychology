@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Performance Anxiety in Athletes: What Helps on Game Day",
+    excerpt: "Performance anxiety in athletes explained: cognitive and somatic signs, why nerves rise, choking and attention, and routines that help on game day.",
+    image: "/images/hero-performance-anxiety-in-athletes.webp",
+    alt: "An athlete seen from the side with head bowed, sitting alone on a bench in a dim stadium tunnel with bright stadium light at the exit ahead",
+    href: "/blog/performance-anxiety-in-athletes/",
+    date: "2026-12-28",
+    category: "Mental skills",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "Flow State in Sports: How Athletes Find the Zone",
     excerpt: "Flow state in sports: Csikszentmihalyi nine dimensions, challenge and skill balance, why chasing the zone backfires, and routines that invite flow.",
     image: "/images/hero-flow-state-in-sports.webp",

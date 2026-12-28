@@ -1,0 +1,153 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+const faqs = [
+  {
+    "q": "What is performance anxiety in athletes?",
+    "a": "Performance anxiety in athletes is the worry, tension, and body arousal that rise when a result feels important and judged. It is a normal competitive response, not a character flaw. Researchers separate the worried thoughts from the physical symptoms, because each part affects performance in a different way."
+  },
+  {
+    "q": "Are pre-game nerves normal for athletes?",
+    "a": "Yes. Butterflies, a faster heartbeat, and restless energy before competition are common, and many athletes perform well with them. Nerves become a performance problem when worry takes over attention, muscles stay tense, sleep suffers for days, or the athlete starts avoiding competition. The level and the effect matter most."
+  },
+  {
+    "q": "What is the difference between cognitive and somatic anxiety?",
+    "a": "Cognitive anxiety is the mental side: worry about failing, being judged, or letting people down. Somatic anxiety is the body side: racing heart, tense muscles, butterflies, sweaty hands, and shallow breathing. Martens, Vealey, and Burton (1990) measured both parts, plus self-confidence, in the Competitive State Anxiety Inventory-2."
+  },
+  {
+    "q": "Can anxiety ever help athletic performance?",
+    "a": "Yes, up to a point. Moderate arousal can sharpen readiness and effort, while very low arousal can feel flat and very high arousal can scatter attention. Hanin's individual zones model adds that the best level differs by athlete, so one player's calm is another player's flat."
+  },
+  {
+    "q": "What helps an athlete calm nerves before a game?",
+    "a": "A short, familiar routine helps most: steady breathing with a longer exhale, one process goal, a cue word, brief visualization of the first actions, and the same warm-up order each time. These steps give attention a job. Chasing a perfectly calm feeling usually adds pressure instead."
+  },
+  {
+    "q": "When should an athlete seek qualified support for anxiety?",
+    "a": "Seek a qualified mental health professional or licensed sports psychologist when anxiety persists beyond competition, affects daily life, brings panic, drives avoidance, or disrupts sleep and appetite. A mental performance consultant can train performance skills, and should refer clinical concerns to licensed care. That referral is a strength, not a failure."
+  }
+];
+---
+
+<ArticleLayout
+  title="Performance Anxiety in Athletes: What Helps on Game Day"
+  description="Performance anxiety in athletes explained: cognitive and somatic signs, why nerves rise, choking and attention, and routines that help on game day."
+  date="2026-12-28"
+  minutes={12}
+  heroImage="/images/hero-performance-anxiety-in-athletes.webp"
+  heroAlt="An athlete seen from the side with head bowed, sitting alone on a bench in a dim stadium tunnel with bright stadium light at the exit ahead"
+  heroWidth={2048}
+  heroHeight={1152}
+  sources={[
+    {label: "Martens, R., Vealey, R. S., and Burton, D. (1990). Competitive Anxiety in Sport. Human Kinetics. The CSAI-2 separates cognitive anxiety, somatic anxiety, and self-confidence.", href: "https://psycnet.apa.org/doi/10.1037/t27557-000"},
+    {label: "Yerkes, R. M., and Dodson, J. D. (1908). The relation of strength of stimulus to rapidity of habit-formation. Journal of Comparative Neurology and Psychology, 18(5), 459-482. The origin of the inverted-U idea.", href: "https://en.wikipedia.org/wiki/Yerkes-Dodson_law"},
+    {label: "Jokela, M., and Hanin, Y. L. (1999). Does the individual zones of optimal functioning model discriminate between successful and less successful athletes? A meta-analysis. Journal of Sports Sciences, 17, 873-887.", href: "https://www.researchgate.net/publication/12716481_Does_the_individual_zones_of_optimal_functioning_model_discriminate_between_successful_and_unsuccessful_athletes_A_meta-analysis"},
+    {label: "Beilock, S. L., and Carr, T. H. (2001). On the fragility of skilled performance: What governs choking under pressure? Journal of Experimental Psychology: General, 130(4), 701-725.", href: "https://www.apa.org/pubs/journals/releases/xge-1304701.pdf"},
+    {label: "Stoeber, J., Otto, K., Pescheck, E., Becker, C., and Stoll, O. (2007). Perfectionism and competitive anxiety in athletes. Personality and Individual Differences, 42(6), 959-969.", href: "https://kar.kent.ac.uk/2592/"},
+    {label: "Association for Applied Sport Psychology and Canadian Sport Psychology Association. Certified Mental Performance Consultant scope of practice in high performance sport, revised October 31, 2025. Referral to mental health support is part of the role.", href: "https://www.insquebec.org/app/uploads/2025/11/COPSIN-Mental-Performance-Scope-Practice.pdf"},
+  ]}
+  faqs={faqs}
+  deck="Nerves before a big game do not mean an athlete is weak or unprepared. They mean the result matters. The skill is not erasing anxiety. It is keeping worry from stealing attention, so the body can do what training already taught it."
+  figcaption="AI-generated image of an athlete sitting alone in a stadium tunnel before a game. Not a real person."
+  toc={[
+    { id: "what-it-is", label: "What it is" },
+    { id: "signs", label: "Signs athletes notice" },
+    { id: "why-it-happens", label: "Why it happens" },
+    { id: "cognitive-somatic", label: "Cognitive vs somatic" },
+    { id: "how-much-helps", label: "How much anxiety helps" },
+    { id: "choking", label: "Anxiety and choking" },
+    { id: "what-helps", label: "What actually helps" },
+    { id: "young-athletes", label: "Young athletes" },
+    { id: "qualified-support", label: "Qualified support" },
+    { id: "faq", label: "Common questions" },
+    { id: "sources", label: "Sources" },
+  ]}
+  ctaKicker="NEXT STEP"
+  ctaTitle="Build a routine that steadies attention before competition."
+  ctaPrimary={{ label: "Mental skills training hub", href: "/mental-skills/" }}
+  ctaSecondary={{ label: "Pre-game routines for athletes", href: "/blog/pre-game-routines-for-athletes/" }}
+>
+<p>Performance anxiety in athletes is the worry, tension, and body arousal that rise when a result feels important and judged. Almost every competitor knows it: the quiet tunnel, the loud heartbeat, the mind rehearsing everything that could go wrong. This guide explains what it is, why it happens, and what helps at the performance level.</p>
+<!-- editor-note: credentials block to be added here at the approval stage. Do not publish credentials or license claims before that decision. -->
+<div class="takeaways"><h2>Key Takeaways</h2><ul>
+  <li>Performance anxiety has two parts: cognitive anxiety (worried thoughts) and somatic anxiety (body symptoms), measured separately by Martens, Vealey, and Burton (1990).</li>
+  <li>Some arousal helps performance. The best level differs by athlete, which is the core of Hanin's individual zones model.</li>
+  <li>Anxiety hurts most when it pulls attention onto worry or onto step-by-step control of a well-learned skill.</li>
+  <li>Routines, breathing, process goals, visualization, and cue words help because they give attention a clear job.</li>
+  <li>Persistent anxiety that affects daily life needs a qualified mental health professional, not a performance routine.</li>
+</ul></div>
+
+<h2 id="what-it-is">What is performance anxiety in athletes?</h2>
+<p>Performance anxiety in athletes is the worry, tension, and body arousal that rise when a result feels important and judged. It is a normal competitive response, not a character flaw. Researchers separate the worried thoughts from the physical symptoms, because each part affects performance in a different way.</p>
+<p>Athletes use everyday words for it: nerves, butterflies, competitive anxiety, sports anxiety. Those labels point at the same experience, so this page covers them together rather than splitting one topic into thin pages. The shared thread is evaluation. Training can feel easy on Tuesday and heavy on Saturday, even with the same body and the same skills, because Saturday carries a score, a crowd, a selection decision, or a personal standard.</p>
+<p>I want to be plain about scope. This page is educational and performance focused. It explains how anxiety shows up in competition and which mental skills help athletes compete with nerves. It does not diagnose any condition, and it is not treatment advice. If anxiety reaches beyond sport into daily life, the right step is qualified professional support, which the last section covers directly.</p>
+<p>Anxiety is also not the same as low confidence, though the two can travel together. An athlete can believe in their ability and still feel sick before a final, which is why just be confident rarely works. The body and mind need a plan, not a slogan. Our overview of <a href="/what-is-sports-psychology/">what sports psychology covers</a> explains where this work sits, and our <a href="/mental-skills/">mental skills hub</a> collects the trainable skills.</p>
+
+<h2 id="signs">What signs of performance anxiety do athletes notice?</h2>
+<p>Athletes notice performance anxiety in three places: thoughts that race toward failure, a body that feels wired or heavy, and behavior that changes, such as rushing, avoiding, or overchecking equipment. Any one sign is common. A pattern that grows across days, disturbs sleep, or changes how the athlete competes deserves attention.</p>
+<div class="table-wrap"><table class="data-table">
+  <thead><tr><th scope="col">Where it shows</th><th scope="col">What athletes report</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Thoughts</th><td>What if I fail, everyone is watching, I cannot let the team down, replaying past mistakes</td></tr>
+    <tr><th scope="row">Body</th><td>Racing heart, butterflies, tense shoulders and jaw, sweaty or cold hands, shallow breathing, shaky legs</td></tr>
+    <tr><th scope="row">Behavior</th><td>Rushing the warm-up, going quiet or getting irritable, repeated bathroom trips, avoiding the ball or the start line</td></tr>
+    <tr><th scope="row">Performance</th><td>Tight first minutes, safe choices, late reactions, skill that looks fine in practice and stiff in the game</td></tr>
+  </tbody>
+</table></div>
+<p class="table-note">Common athlete reports, organized by the cognitive and somatic split in Martens, Vealey, and Burton (1990).</p>
+<p>Timing tells a story too. Some athletes feel worst the night before, then settle once play starts. Others feel fine until the moment itself: the penalty spot, the free throw line, the starting blocks. A third group holds together until one mistake, then worry floods in and the next minutes suffer. Naming your pattern is useful, because the routine you build should match the moment where attention actually slips.</p>
+<p>Coaches often see the behavior first: short answers, a rushed warm-up, a player who stops calling for the ball. Reading those signs with curiosity, rather than judgment, keeps the athlete honest. Silence and shame make nerves heavier. A plain conversation makes them workable.</p>
+
+<h2 id="why-it-happens">Why do athletes get anxious before competition?</h2>
+<p>Athletes get anxious before competition because the brain treats evaluation as a threat: the result matters, other people will judge it, and the outcome is uncertain. High stakes, fear of failure, perfectionistic concern over mistakes, and thin preparation all raise the alarm. The alarm itself is normal. Its volume is the variable.</p>
+<p>Stakes come in many forms. A contract, a scholarship, a starting place, a rivalry, a parent in the stands, a personal best that has stood for two years. The mind adds them up fast. Uncertainty adds more, because sport never promises that good preparation earns a good result. An athlete can do everything right and still lose to a better opponent or a bad bounce, and the anxious mind rehearses that gap again and again.</p>
+<p>Perfectionism needs a careful word. Stoeber and colleagues (2007) studied four samples of athletes and found that striving for perfection, by itself, was unrelated to competitive anxiety. The part tied to higher anxiety was negative reactions to imperfection: harsh responses to mistakes and fear of falling short. High standards are not the enemy. A brutal inner response to every error is.</p>
+<p>Preparation sits underneath all of it. An athlete who trusts their training has evidence to stand on when doubt arrives. Skipped sessions or an unpracticed situation leave a real gap for worry to fill, which is why <a href="/blog/mental-training-for-athletes/">mental training for athletes</a> works best inside a full plan, not as a game-day rescue. Short sleep also leaves attention fragile, and fragile attention hears worry louder.</p>
+
+<h2 id="cognitive-somatic">What is the difference between cognitive and somatic anxiety?</h2>
+<p>Cognitive anxiety is the mental side: worry about failing, being judged, or letting people down. Somatic anxiety is the body side: racing heart, tense muscles, butterflies, sweaty hands, and shallow breathing. Martens, Vealey, and Burton (1990) measured both parts, plus self-confidence, in the Competitive State Anxiety Inventory-2.</p>
+<p>The split is practical, not academic decoration. An athlete whose main problem is a racing body needs settling tools first: breathing, muscle release, a familiar warm-up rhythm. An athlete whose body feels fine while thoughts sprint toward disaster needs attention tools first: a process goal, a cue word, a written plan for the first minutes. Treating both athletes with the same advice wastes the week.</p>
+<p>Self-confidence is the third piece in the 1990 model, and it often moves opposite to worry. That does not mean confidence cancels anxiety like a switch. Plenty of confident athletes still feel butterflies. It means belief built from real preparation steadies interpretation. The same heartbeat can read as ready or as doomed, and interpretation shapes what the athlete does next. Reframing nerves as readiness works only when preparation backs the story.</p>
+<p>Try a simple self-check. Before competing, rate worry, body tension, and confidence from 0 to 10, then log the numbers with the result. Over a month a personal pattern appears, and patterns beat guesses.</p>
+
+<h2 id="how-much-helps">Is some anxiety good for athletic performance?</h2>
+<p>Yes, up to a point. Moderate arousal can sharpen readiness and effort, while very low arousal can feel flat and very high arousal can scatter attention. Hanin's individual zones model adds that the best level differs by athlete, so one player's calm is another player's flat.</p>
+<p>The classic picture is the inverted-U: performance rises with arousal, peaks, then falls. Its roots trace to Yerkes and Dodson (1908), whose work on stimulus strength and learning was later adapted into arousal and performance language. Treat the curve as a teaching picture, not a law of nature. It captures a real pattern in broad strokes and hides how much athletes differ.</p>
+<p>Hanin's individual zones of optimal functioning model, known as IZOF, puts the athlete back in the picture. Each performer has a zone where their anxiety level supports their best work, and that zone can sit low, moderate, or high. Jokela and Hanin (1999) pooled 19 studies in a meta-analysis and found athletes performed better when pre-competition anxiety sat inside their own optimal zone than when it sat outside it.</p>
+<p>So stop copying a teammate's state. The sprinter who needs fire and the golfer who needs quiet are both right. Learn your zone from your own log, then use routines to land near it. Our page on the <a href="/blog/flow-state-in-sports/">flow state in sports</a> covers where challenge and skill balance and attention settles on the task.</p>
+
+<h2 id="choking">How does anxiety lead to choking under pressure?</h2>
+<p>Anxiety leads to choking mainly through attention. Worry steals mental room from the task, or pressure turns attention inward onto step-by-step control of a skill that normally runs on its own. Either shift can make a well-learned action stiff, late, or rushed at the exact moment it matters most.</p>
+<p>Beilock and Carr (2001) tested this in skilled golfers and found support for explicit monitoring: under pressure, performers attend to the mechanics of a procedural skill, and that step-by-step control disrupts it. The putt that rolled smoothly in practice gets steered, checked, and second-guessed in competition. The skill did not vanish. Attention grabbed the wheel from a system that drives better unattended.</p>
+<p>Worry works the other way. Thoughts about consequences crowd the space needed to read cues and choose quickly. A midfielder scanning for lanes while replaying an old mistake is doing two jobs with one attention budget, and the error that follows looks like a talent problem when it began as an attention problem.</p>
+<p>This is why the fix is rarely try harder. Effort aimed at the self makes monitoring worse. Effort aimed at one external cue, the target, the ball, the next lane, gives the trained system room to run. Short cue words help here, and our guide to <a href="/blog/self-talk-in-sports-psychology/">self-talk in sports psychology</a> explains how to choose one that points attention outward instead of starting an argument.</p>
+
+<h2 id="what-helps">What actually helps athletes manage performance anxiety?</h2>
+<p>What helps is a small set of practiced skills: a familiar pre-game routine, breathing with a longer exhale, one process goal, brief visualization, a cue word, and honest preparation with enough sleep. Each skill gives attention a job and lowers uncertainty. None of them requires feeling perfectly calm before competing.</p>
+<p>Start with the routine, because familiarity is a sedative the rules allow. Same warm-up order, same checks, same two minutes of quiet. Our step-by-step guide to <a href="/blog/pre-game-routines-for-athletes/">pre-game routines for athletes</a> gives a template you can shrink to fit your sport. Inside that routine, breathe out longer than you breathe in for a few cycles. The goal is not deep relaxation. It is a body that stops shouting long enough for attention to work.</p>
+<p>Then set one process goal for the opening minutes: first touch clean, eyes up before passing, smooth first three strides. Process goals stay inside your control when outcome goals do not, and our guide to <a href="/blog/goal-setting-for-athletes/">goal setting for athletes</a> shows how to write them well. Add brief visualization of those first actions, including one mistake handled calmly, using the method in our <a href="/blog/visualization-for-athletes/">visualization for athletes</a> guide. Perfect pictures teach little. Realistic pictures prepare responses.</p>
+<p>Reframing ties it together: butterflies mean the body is delivering fuel, and a prepared athlete can say so honestly. Add the unglamorous parts too: sleep, familiar food, time to spare, and practice under pressure so competition feels like a harder version of a known thing. When anxiety rides for months with exhaustion and dread of training, read our page on <a href="/blog/athlete-burnout/">athlete burnout</a>.</p>
+
+<h2 id="young-athletes">How should parents and coaches support young athletes with nerves?</h2>
+<p>Parents and coaches help young athletes most by lowering the cost of mistakes: praise effort and courage, keep the car ride home calm, avoid sideline coaching, and let the child own their goals. Nerves shrink when love and approval do not depend on the score. Pressure from adults is the fastest way to grow them.</p>
+<p>Children read adult faces faster than adult words. A parent who says have fun while pacing, filming every touch, and going silent after a loss has sent the real message. The ride home is where many young athletes decide whether sport feels safe. Ask what felt good, what they learned, and what they want for dinner. Save technical review for the coach, and for a calmer day.</p>
+<p>Coaches shape the same climate. Specific, calm correction teaches; loud, personal, public correction teaches athletes to hide mistakes, and hiding mistakes feeds anxiety. Our guide to <a href="/blog/youth-sports-psychology/">youth sports psychology</a> covers why kids quit and how mastery climates protect confidence and fun.</p>
+<p>Watch for the pattern, not the single bad day. A child who cries after one loss is a child. A child who dreads every practice, complains of stomach pain only on game days, sleeps poorly for weeks, or begs to quit a sport they loved needs a slower, kinder look, and possibly qualified support. Adults should ask, listen, and believe the answer.</p>
+
+<h2 id="qualified-support">When should an athlete seek qualified support?</h2>
+<p>Seek a qualified mental health professional or licensed sports psychologist when anxiety persists beyond competition, affects daily life, brings panic, drives avoidance, or disrupts sleep and appetite. A mental performance consultant can train performance skills, and should refer clinical concerns to licensed care. That referral is a strength, not a failure.</p>
+<p>The line is scope. Mental performance work trains focus, routines, confidence, and composure for healthy performers. Diagnosis and treatment of anxiety conditions belong to licensed clinicians. The AASP and CSPA scope statement for Certified Mental Performance Consultants, revised in 2025, makes referral to mental health support an explicit part of the role. A good consultant knows the boundary and acts on it early.</p>
+<p>Do not wait for a crisis. An athlete who cannot sleep before every event, panics in the tunnel, avoids trials, or carries worry into school and relationships deserves proper care now, while the problem is smaller.</p>
+<p>Here is the plain version to carry into your next competition. Nerves are normal, and some arousal helps. Learn whether your worry lives in thoughts, in the body, or in both. Run a short routine, breathe out slowly, pick one process goal, use one cue word, and let trained skill do its work. If anxiety outgrows sport, get qualified help. That is not weakness. That is an athlete taking their mind as seriously as their body.</p>
+
+<h2 id="faq">Frequently Asked Questions</h2>
+  <div class="faq-list">
+    <details><summary>What is performance anxiety in athletes?</summary><div class="faq-answer"><p>Performance anxiety in athletes is the worry, tension, and body arousal that rise when a result feels important and judged. It is a normal competitive response, not a character flaw. Researchers separate the worried thoughts from the physical symptoms, because each part affects performance in a different way.</p></div></details>
+    <details><summary>Are pre-game nerves normal for athletes?</summary><div class="faq-answer"><p>Yes. Butterflies, a faster heartbeat, and restless energy before competition are common, and many athletes perform well with them. Nerves become a performance problem when worry takes over attention, muscles stay tense, sleep suffers for days, or the athlete starts avoiding competition. The level and the effect matter most.</p></div></details>
+    <details><summary>What is the difference between cognitive and somatic anxiety?</summary><div class="faq-answer"><p>Cognitive anxiety is the mental side: worry about failing, being judged, or letting people down. Somatic anxiety is the body side: racing heart, tense muscles, butterflies, sweaty hands, and shallow breathing. Martens, Vealey, and Burton (1990) measured both parts, plus self-confidence, in the Competitive State Anxiety Inventory-2.</p></div></details>
+    <details><summary>Can anxiety ever help athletic performance?</summary><div class="faq-answer"><p>Yes, up to a point. Moderate arousal can sharpen readiness and effort, while very low arousal can feel flat and very high arousal can scatter attention. Hanin's individual zones model adds that the best level differs by athlete, so one player's calm is another player's flat.</p></div></details>
+    <details><summary>What helps an athlete calm nerves before a game?</summary><div class="faq-answer"><p>A short, familiar routine helps most: steady breathing with a longer exhale, one process goal, a cue word, brief visualization of the first actions, and the same warm-up order each time. These steps give attention a job. Chasing a perfectly calm feeling usually adds pressure instead.</p></div></details>
+    <details><summary>When should an athlete seek qualified support for anxiety?</summary><div class="faq-answer"><p>Seek a qualified mental health professional or licensed sports psychologist when anxiety persists beyond competition, affects daily life, brings panic, drives avoidance, or disrupts sleep and appetite. A mental performance consultant can train performance skills, and should refer clinical concerns to licensed care. That referral is a strength, not a failure.</p></div></details>
+  </div>
+<p>In-text sources: Martens, Vealey, and Burton, Competitive Anxiety in Sport (1990); Yerkes and Dodson (1908); Jokela and Hanin, Journal of Sports Sciences (1999); Beilock and Carr, Journal of Experimental Psychology: General (2001); Stoeber and colleagues, Personality and Individual Differences (2007); AASP and CSPA CMPC scope statement (2025). This page is educational and performance focused. It does not diagnose or treat any condition and does not replace care from a licensed mental health professional.</p>
+</ArticleLayout>
