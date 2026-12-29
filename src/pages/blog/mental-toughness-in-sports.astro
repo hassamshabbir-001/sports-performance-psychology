@@ -1,0 +1,168 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+const faqs = [
+  {
+    "q": "What is mental toughness in sports?",
+    "a": "Mental toughness in sports is the capacity to stay determined, focused, confident, and in control under pressure, and to keep pursuing your goals through setbacks. Jones, Hanton, and Connaughton (2002) called it a natural or developed psychological edge. It is a set of responses you can train, not a fixed label."
+  },
+  {
+    "q": "What are the 4Cs of mental toughness?",
+    "a": "The 4Cs are control, commitment, challenge, and confidence, from Clough, Earle, and Sewell (2002). Control covers emotions and life direction, commitment means staying with goals when they get hard, challenge means treating setbacks as chances to learn, and confidence means belief in your ability and with other people."
+  },
+  {
+    "q": "Can mental toughness be trained?",
+    "a": "Yes, within limits. Connaughton and colleagues (2008) found elite performers described mental toughness as a long-term process built through mastery experiences, support, and psychological skills. You train it the way you train any skill: small planned challenges, honest review, recovery, and repetition across a season, not one brutal workout."
+  },
+  {
+    "q": "Is mental toughness the same as resilience?",
+    "a": "No. Resilience is about recovering and adapting after adversity. Mental toughness is broader and more proactive: it also covers staying focused during pressure, seeking challenge, and holding standards in training before anything goes wrong. The two overlap after a setback, but they are not the same construct in the research."
+  },
+  {
+    "q": "Does mental toughness mean hiding emotions or pain?",
+    "a": "No. Hiding emotions, ignoring injury, and refusing help are not mental toughness, and they can end careers. Tough athletes notice nerves, pain, and fatigue, judge them honestly, and act well anyway. Reporting an injury early and asking for support protect performance. Silence about a real problem does the opposite."
+  },
+  {
+    "q": "How long does mental toughness training take to work?",
+    "a": "Expect weeks to months, not days. Skills such as a reset routine after mistakes can help within a few weeks of practice. Deeper change in how you meet pressure builds across a season of planned challenges and review. Connaughton and colleagues (2008) described development as long term, so judge progress monthly."
+  }
+];
+---
+
+<ArticleLayout
+  title="Mental Toughness in Sports: How Athletes Really Build It"
+  description="Mental toughness in sports explained: the 4Cs, what elite athletes say, how it differs from resilience, and practical mental toughness training that works."
+  date="2026-12-29"
+  minutes={12}
+  heroImage="/images/hero-mental-toughness-in-sports.webp"
+  heroAlt="An athlete seen from behind standing alone at the start line of an empty red running track at dawn, with starting blocks ahead and stadium lights on"
+  heroWidth={2048}
+  heroHeight={1152}
+  sources={[
+    {label: "Clough, P. J., Earle, K., and Sewell, D. (2002). Mental toughness: The concept and its measurement. In I. Cockerill (Ed.), Solutions in Sport Psychology (pp. 32-43). Thomson. The 4Cs model and the MTQ48 questionnaire.", href: "https://www.sciencedirect.com/science/article/pii/S0191886910004757"},
+    {label: "Jones, G., Hanton, S., and Connaughton, D. (2002). What is this thing called mental toughness? An investigation of elite sport performers. Journal of Applied Sport Psychology, 14(3), 205-218. Ten international performers, one definition, 12 attributes.", href: "http://tpc.uk.net/wp-content/uploads/2010/03/What-is-Mental-Toughness.pdf"},
+    {label: "Jones, G., Hanton, S., and Connaughton, D. (2007). A framework of mental toughness in the world's best performers. The Sport Psychologist, 21(2), 243-264. Thirty attributes across mindset, training, competition, and post-competition.", href: "https://en.wikipedia.org/wiki/Mental_toughness"},
+    {label: "Connaughton, D., Wadey, R., Hanton, S., and Jones, G. (2008). The development and maintenance of mental toughness: Perceptions of elite performers. Journal of Sports Sciences, 26(1), 83-95.", href: "https://pubmed.ncbi.nlm.nih.gov/17852671/"},
+    {label: "Gucciardi, D. F., Hanton, S., Gordon, S., Mallett, C. J., and Temby, P. (2015). The concept of mental toughness: Tests of dimensionality, nomological network, and traitness. Journal of Personality, 83(1), 26-44.", href: "https://pubmed.ncbi.nlm.nih.gov/24428736/"},
+    {label: "Cowden, R. G. (2017). Mental toughness and success in sport: A review and prospect. The Open Sports Sciences Journal, 10, 1-14. Review of 19 quantitative studies.", href: "https://opensportssciencesjournal.com/VOLUME/10/PAGE/1/"},
+    {label: "Lin, Y., Mutz, J., Clough, P. J., and Papageorgiou, K. A. (2017). Mental toughness and individual differences in learning, educational and work performance, psychological well-being, and personality: A systematic review. Frontiers in Psychology, 8, 1345.", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5554528/"},
+  ]}
+  faqs={faqs}
+  deck="Mental toughness is not a hard shell and it is not silence. It is what an athlete does in the minute after a mistake, in the last hard session of the week, and in the week after a loss. Those responses can be understood, and they can be trained."
+  figcaption="AI-generated image of an athlete standing alone at a track start line at dawn. Not a real person."
+  toc={[
+    { id: "what-it-is", label: "What it is" },
+    { id: "four-cs", label: "The 4Cs" },
+    { id: "elite-athletes", label: "What elite athletes say" },
+    { id: "born-or-built", label: "Born or built" },
+    { id: "resilience-confidence", label: "Resilience and confidence" },
+    { id: "performance", label: "Link to performance" },
+    { id: "training", label: "Mental toughness training" },
+    { id: "coaches", label: "Coaches and young athletes" },
+    { id: "what-it-is-not", label: "What it is not" },
+    { id: "faq", label: "Common questions" },
+    { id: "sources", label: "Sources" },
+  ]}
+  ctaKicker="NEXT STEP"
+  ctaTitle="Train the skills underneath toughness, one week at a time."
+  ctaPrimary={{ label: "Mental skills training hub", href: "/mental-skills/" }}
+  ctaSecondary={{ label: "Mental training for athletes", href: "/blog/mental-training-for-athletes/" }}
+>
+<p>Mental toughness in sports is the capacity to stay determined, focused, confident, and in control under pressure, and to keep pursuing your goals through setbacks. Coaches use the phrase daily, often as praise or blame. This guide explains what researchers actually mean by it, where the popular 4Cs model fits, and how mental toughness training works in practice.</p>
+<!-- editor-note: credentials block to be added here at the approval stage. Do not publish credentials or license claims before that decision. -->
+<div class="takeaways"><h2>Key Takeaways</h2><ul>
+  <li>Jones, Hanton, and Connaughton (2002) defined mental toughness as a natural or developed psychological edge: coping better with sport demands and staying determined, focused, confident, and in control under pressure.</li>
+  <li>The 4Cs model from Clough, Earle, and Sewell (2002) breaks it into control, commitment, challenge, and confidence. It is a useful checklist, and researchers still debate how to measure it.</li>
+  <li>Gucciardi and colleagues (2015) found mental toughness may work as one general capacity rather than separate parts, and that it can vary across situations while also lasting over time.</li>
+  <li>Cowden (2017) reviewed 19 studies and found mentally tougher athletes tended to compete at higher levels and achieve more, though most studies show links, not proof of cause.</li>
+  <li>Mental toughness training is planned challenge plus skills plus recovery. Punishment workouts and hiding pain are not it.</li>
+</ul></div>
+
+<h2 id="what-it-is">What is mental toughness in sports?</h2>
+<p>Mental toughness in sports is the capacity to stay determined, focused, confident, and in control under pressure, and to keep pursuing your goals through setbacks. Jones, Hanton, and Connaughton (2002) called it a natural or developed psychological edge. It is a set of responses you can train, not a fixed label.</p>
+<p>That definition came from the athletes themselves. Jones, Hanton, and Connaughton interviewed ten international performers in 2002 and asked what mental toughness is. The answer had two parts: coping better than opponents with the many demands of competition, training, and lifestyle, and being more consistent in remaining determined, focused, confident, and in control under pressure. Notice what is missing. Nobody defined it as feeling nothing.</p>
+<p>I want to be plain about scope, because this topic attracts harsh advice. This page is educational and performance focused. It explains how mental toughness shows up in sport and which skills help athletes respond well under pressure. It does not diagnose any condition, and it is not treatment advice. Persistent distress, panic, or dread that reaches into daily life needs a qualified mental health professional, and the final section says so directly.</p>
+<p>It also helps to place the topic. Mental toughness sits inside the wider mental side of sport, alongside focus, routines, and confidence. Our overview of <a href="/what-is-sports-psychology/">what sports psychology covers</a> explains that field, and our <a href="/mental-skills/">mental skills hub</a> collects the trainable skills this article draws on. Toughness is the pattern those skills create when pressure rises.</p>
+
+<h2 id="four-cs">What are the 4Cs of mental toughness?</h2>
+<p>The 4Cs are control, commitment, challenge, and confidence, from Clough, Earle, and Sewell (2002). Control covers emotions and life direction, commitment means staying with goals when they get hard, challenge means treating setbacks as chances to learn, and confidence means belief in your ability and with other people.</p>
+<div class="table-wrap"><table class="data-table">
+  <thead><tr><th scope="col">Component</th><th scope="col">What it means</th><th scope="col">What it looks like in sport</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Control</th><td>Emotional control and life control: managing feelings and believing you can influence events</td><td>Resetting after a bad call instead of arguing; planning the week instead of drifting</td></tr>
+    <tr><th scope="row">Commitment</th><td>Staying deeply involved in goals despite difficulty</td><td>Finishing the rehab plan; doing the boring drill well in week ten</td></tr>
+    <tr><th scope="row">Challenge</th><td>Seeing change and setbacks as chances to develop, not only as threats</td><td>Asking for the hard matchup; treating a loss as information</td></tr>
+    <tr><th scope="row">Confidence</th><td>Belief in your abilities and confidence with other people</td><td>Taking the shot you trained for; speaking up in the huddle</td></tr>
+  </tbody>
+</table></div>
+<p class="table-note">The 4Cs model of Clough, Earle, and Sewell (2002). Control and confidence each split into two parts in the MTQ48 questionnaire.</p>
+<p>Clough and colleagues built the model on earlier hardiness research, which already had control, commitment, and challenge, then added confidence because competitive sport asks for self-belief under judgment. They also built a 48-item questionnaire, the MTQ48, to measure the four parts. That made the model popular with coaches and practitioners, because it turns a vague compliment into four questions you can ask about a real week.</p>
+<p>Use it as a checklist, not as settled science. Lin, Mutz, Clough, and Papageorgiou (2017) reviewed the wider evidence and noted the open debate: some researchers treat mental toughness as several parts, others as one general capacity, and the statistics can support either view. A score on a questionnaire is a starting point for a conversation. It is not a verdict on an athlete, and it should never decide selection on its own.</p>
+
+<h2 id="elite-athletes">What do elite athletes say mental toughness looks like?</h2>
+<p>Elite athletes describe mental toughness as unshakable self-belief, bouncing back from setbacks with more determination, handling pressure and anxiety, staying focused, and pushing through hard training. Jones, Hanton, and Connaughton (2002) gathered 12 such attributes, then expanded the picture in 2007 to 30 attributes across four dimensions.</p>
+<p>The 2002 list is worth reading slowly, because it corrects the locker-room version. Top of the list sat belief in your ability to reach your goals, and recovering from setbacks with increased determination. Further down sat accepting that competition anxiety is inevitable and knowing you can cope with it, plus switching your sport focus on and off as needed. Elite performers expected nerves. Their edge was knowing what to do with them, which is the same point our guide to <a href="/blog/performance-anxiety-in-athletes/">performance anxiety in athletes</a> makes from the other side.</p>
+<p>The 2007 framework widened the lens. Jones, Hanton, and Connaughton organized 30 attributes into a general mindset dimension, covering focus and self-belief, and three time-specific dimensions: training, competition, and post-competition. That structure matters for practice. Toughness in training looks like pushing to your limit and holding standards when nobody watches. Toughness in competition looks like handling pressure and regaining control after an error. Toughness after competition looks like handling failure honestly, then returning with a plan instead of a grudge.</p>
+<p>So judge the pattern across a month, not one dramatic moment. The athlete who screams through one workout and sulks through the next three is not showing toughness. The quiet one who trains well, resets fast, reviews losses plainly, and switches off at home usually is.</p>
+
+<h2 id="born-or-built">Is mental toughness born or built?</h2>
+<p>Mental toughness is partly temperament and largely built. Connaughton, Wadey, Hanton, and Jones (2008) found elite performers described it as a long-term process shaped by mastery experiences, supportive people, and psychological skills. Gucciardi and colleagues (2015) added that it can vary by situation while keeping enduring qualities over time.</p>
+<p>That middle answer is the honest one. Some athletes arrive calmer, more stubborn, or more confident by nature. But the performers Connaughton and colleagues interviewed in 2008 pointed to things that happened to them and things they practiced: a motivational climate built on enjoyment and mastery, coaches and parents and teammates who set standards with support, hard experiences inside and outside sport, and basic and advanced psychological skills used on purpose. Maintenance, they said, needed three things: internalized desire to succeed, a support network, and continued use of those skills.</p>
+<p>Gucciardi, Hanton, Gordon, Mallett, and Temby (2015) tested the concept across sport, education, military, and workplace samples. Their results suggested mental toughness may be best treated as one general capacity rather than separate parts, that it plays a role in performance, goal progress, and thriving despite stress, and that it behaves partly like a trait and partly like a state. In plain terms: your baseline is real, and your Tuesday can still differ from your Saturday.</p>
+<p>For an athlete, the built part is the only part worth arguing about. You cannot retrain your childhood. You can train a reset routine, choose harder practice tasks, review setbacks without drama, and protect sleep. That is where the gains live.</p>
+
+<h2 id="resilience-confidence">How is mental toughness different from resilience and confidence?</h2>
+<p>Resilience is recovering and adapting after adversity. Confidence is belief in your ability to execute a task. Mental toughness is broader and more proactive: it includes recovery and belief, plus staying focused during pressure, seeking challenge in training, and holding standards before anything goes wrong. The three overlap without being identical.</p>
+<p>Think of timing. Resilience answers the question after the blow: the injury, the deselection, the public failure. Can you adapt and come back? Confidence answers the question before the attempt: do you believe you can do this specific thing? Mental toughness answers questions across the whole cycle. Will you choose the hard drill, stay composed when the plan breaks, reset after the error, and review the loss without hiding?</p>
+<p>Confidence also has its own evidence base and its own training methods, from mastery experiences to preparation and self-talk. Our guide to <a href="/blog/confidence-in-sports/">confidence in sports</a> covers how athletes build it, and it is worth reading as a partner piece, because confidence is one component inside the 4Cs, not a synonym for the whole. An athlete can feel confident in a familiar drill and still fold when the environment changes. Toughness is what carries belief into unfamiliar pressure.</p>
+<p>Flow is different again. The <a href="/blog/flow-state-in-sports/">flow state in sports</a> is the absorbed, effortless-feeling state when challenge and skill balance. Toughness is often what gets you through the minutes when flow is absent: the ugly first quarter, the headwind, the day the body feels heavy. Chasing flow is a poor plan. Building responses for non-flow days is a good one.</p>
+
+<h2 id="performance">Does mental toughness improve athletic performance?</h2>
+<p>Evidence links mental toughness with higher competitive levels and better achievement, without proving it alone causes wins. Cowden (2017) reviewed 19 quantitative studies: most level-comparison studies found tougher athletes competing higher, and most remaining studies found tougher athletes achieving more or performing better. Correlation is the careful word.</p>
+<p>Read that review with both eyes open. Cowden searched ten databases in August 2016 and kept 19 peer-reviewed studies. Of the ten studies comparing competitive standard, the majority found total or subcomponent differences, with mentally tougher athletes at higher levels. Of the other nine, most indicated tougher athletes achieved more or performed better. That is a consistent pattern across sports and measures, and it matches what coaches observe.</p>
+<p>The limits matter just as much. Most studies measured mental toughness once, by questionnaire, at the same time as performance. A winning season can make an athlete report more toughness, just as toughness can help produce the season. Selection also runs both ways: higher levels keep athletes who cope well and cut those who do not, so the survivors look tougher partly because the environment filtered them.</p>
+<p>The practical reading is modest and useful. Mental toughness belongs in a performance plan the way strength does: trainable, linked to outcomes, never a guarantee. Any coach or product promising that a toughness score predicts selection or titles is selling past the evidence.</p>
+
+<h2 id="training">How does mental toughness training actually work?</h2>
+<p>Mental toughness training works by pairing planned, graded challenge with specific skills and recovery: process goals, a reset routine after mistakes, cue words, visualization of hard moments, honest review, and enough sleep. Difficulty rises slowly, the way physical load does. Random punishment teaches dread, not toughness, and it raises injury risk.</p>
+<p>Start with goals, because commitment needs a target smaller than a trophy. Write one process goal for the week that sits inside your control, using the system in our guide to <a href="/blog/goal-setting-for-athletes/">goal setting for athletes</a>. Then add one planned challenge: a drill against a stronger partner, a timed set with a consequence you chose, a practice game starting from behind. Chosen challenge builds the challenge component. Imposed chaos mostly builds resentment.</p>
+<div class="table-wrap"><table class="data-table">
+  <thead><tr><th scope="col">Day</th><th scope="col">Training focus</th><th scope="col">Toughness skill</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Monday</th><td>Set one process goal and one planned challenge for the week</td><td>Commitment</td></tr>
+    <tr><th scope="row">Tuesday</th><td>Hard session with a reset routine after every error: breathe, cue word, next action</td><td>Control</td></tr>
+    <tr><th scope="row">Wednesday</th><td>Visualization of one hard moment handled well, including a mistake</td><td>Confidence</td></tr>
+    <tr><th scope="row">Thursday</th><td>Practice from behind: start the scrimmage or set at a deficit</td><td>Challenge</td></tr>
+    <tr><th scope="row">Friday</th><td>Pre-game routine rehearsal, same order as competition day</td><td>Control</td></tr>
+    <tr><th scope="row">Saturday</th><td>Compete. Judge the reset speed and focus, not only the result</td><td>All four</td></tr>
+    <tr><th scope="row">Sunday</th><td>Ten-minute review: what held, what slipped, one fix. Then switch off</td><td>Commitment</td></tr>
+  </tbody>
+</table></div>
+<p class="table-note">A simple weekly structure. Adjust load with your coach, and keep hard mental work inside a sane physical plan.</p>
+<p>The skills inside the week are familiar ones. A cue word points attention outward after an error, and our guide to <a href="/blog/self-talk-in-sports-psychology/">self-talk in sports psychology</a> shows how to pick one. Brief mental rehearsal of hard moments, not only perfect ones, follows the method in our <a href="/blog/visualization-for-athletes/">visualization for athletes</a> guide. A familiar order before competition, from our <a href="/blog/pre-game-routines-for-athletes/">pre-game routines for athletes</a> guide, lowers uncertainty when it counts. Put together inside a weekly plan, this is exactly the work our <a href="/blog/mental-training-for-athletes/">mental training for athletes</a> guide lays out.</p>
+<p>Grade the difficulty like a strength coach grades load. If every challenge crushes you, you learn helplessness. If none stretches you, nothing adapts. The sweet spot is hard but doable with full effort, repeated until it feels normal, then stepped up. Log two numbers after hard sessions: how fast you reset after errors, and how well you held focus late. Patterns in that log beat motivational speeches.</p>
+<p>Recovery is part of the method, not a reward after it. Sleep loss makes attention fragile and emotions louder, and an athlete running on empty will look mentally weak for physical reasons. Protect sleep, eat enough, and take the planned rest day without guilt. Toughness that requires exhaustion is a debt, and the bill arrives as injury or burnout.</p>
+
+<h2 id="coaches">How can coaches build mental toughness without harm?</h2>
+<p>Coaches build mental toughness with mastery climates: clear standards, chosen challenge, specific feedback, and consequences that teach rather than shame. Connaughton and colleagues (2008) found enjoyment and mastery climates among the forces that developed toughness in elite performers. Fear-based coaching produces compliance in public and avoidance in private.</p>
+<p>The distinction is simple to state and hard to hold under pressure. A mastery climate praises effort, strategy, and courage, corrects the action rather than the person, and treats mistakes as data. An ego climate ranks, mocks, and benches for errors, so athletes hide weaknesses instead of training them. Hidden weaknesses do not get tougher. They get discovered in finals.</p>
+<p>With young athletes, go slower. Children build toughness through play, varied challenge, supportive adults, and success they earned, not through adult suffering rituals. Our guide to <a href="/blog/youth-sports-psychology/">youth sports psychology</a> covers why kids quit and how mastery climates protect confidence and fun. A child who dreads practice is not getting tougher. That child is learning to leave.</p>
+<p>Watch the far edge too. When toughness talk becomes never rest, never complain, never miss, athletes stop reporting pain and start dreading training. That road leads to the exhaustion and detachment in our page on <a href="/blog/athlete-burnout/">athlete burnout</a>. A coach who wants durable athletes protects reporting honesty the way they protect technique.</p>
+
+<h2 id="what-it-is-not">What is mental toughness not?</h2>
+<p>Mental toughness is not hiding emotions, ignoring injury, refusing help, or enduring abuse in silence. It is not a fixed trait that excuses poor coaching, and it is not a score that decides an athlete's worth. Tough athletes notice nerves, pain, and fatigue, judge them honestly, and act well anyway.</p>
+<p>Three myths do real damage. The first says tough athletes feel no nerves. The elite performers in Jones, Hanton, and Connaughton (2002) said the opposite: anxiety is inevitable, coping is the skill. The second says tough athletes never show weakness. In practice, hiding an injury turns a two-week problem into a season problem, and hiding distress delays help that works. The third says toughness is character, so struggling athletes simply lack it. That claim ignores everything the development research shows about climate, support, and skills.</p>
+<p>Here is the plain referral line, because performance work has a boundary. If anxiety, low mood, disordered eating, panic, or dread persists beyond competition, affects daily life, or disrupts sleep and appetite, seek a qualified mental health professional or licensed sports psychologist. A mental performance consultant can train performance skills and should refer clinical concerns to licensed care. Asking for that help is consistent with toughness, not opposed to it.</p>
+<p>Carry this version into your next hard week. Toughness is determined, focused, confident, and in control under pressure, built over time. Pick one process goal, one planned challenge, and one reset routine. Review honestly, recover fully, and repeat. That is mental toughness training an athlete can actually do, and it compounds the way all good training compounds: quietly, then visibly.</p>
+
+<h2 id="faq">Frequently Asked Questions</h2>
+  <div class="faq-list">
+    <details><summary>What is mental toughness in sports?</summary><div class="faq-answer"><p>Mental toughness in sports is the capacity to stay determined, focused, confident, and in control under pressure, and to keep pursuing your goals through setbacks. Jones, Hanton, and Connaughton (2002) called it a natural or developed psychological edge. It is a set of responses you can train, not a fixed label.</p></div></details>
+    <details><summary>What are the 4Cs of mental toughness?</summary><div class="faq-answer"><p>The 4Cs are control, commitment, challenge, and confidence, from Clough, Earle, and Sewell (2002). Control covers emotions and life direction, commitment means staying with goals when they get hard, challenge means treating setbacks as chances to learn, and confidence means belief in your ability and with other people.</p></div></details>
+    <details><summary>Can mental toughness be trained?</summary><div class="faq-answer"><p>Yes, within limits. Connaughton and colleagues (2008) found elite performers described mental toughness as a long-term process built through mastery experiences, support, and psychological skills. You train it the way you train any skill: small planned challenges, honest review, recovery, and repetition across a season, not one brutal workout.</p></div></details>
+    <details><summary>Is mental toughness the same as resilience?</summary><div class="faq-answer"><p>No. Resilience is about recovering and adapting after adversity. Mental toughness is broader and more proactive: it also covers staying focused during pressure, seeking challenge, and holding standards in training before anything goes wrong. The two overlap after a setback, but they are not the same construct in the research.</p></div></details>
+    <details><summary>Does mental toughness mean hiding emotions or pain?</summary><div class="faq-answer"><p>No. Hiding emotions, ignoring injury, and refusing help are not mental toughness, and they can end careers. Tough athletes notice nerves, pain, and fatigue, judge them honestly, and act well anyway. Reporting an injury early and asking for support protect performance. Silence about a real problem does the opposite.</p></div></details>
+    <details><summary>How long does mental toughness training take to work?</summary><div class="faq-answer"><p>Expect weeks to months, not days. Skills such as a reset routine after mistakes can help within a few weeks of practice. Deeper change in how you meet pressure builds across a season of planned challenges and review. Connaughton and colleagues (2008) described development as long term, so judge progress monthly.</p></div></details>
+  </div>
+<p>In-text sources: Clough, Earle, and Sewell, Solutions in Sport Psychology (2002); Jones, Hanton, and Connaughton, Journal of Applied Sport Psychology (2002) and The Sport Psychologist (2007); Connaughton, Wadey, Hanton, and Jones, Journal of Sports Sciences (2008); Gucciardi, Hanton, Gordon, Mallett, and Temby, Journal of Personality (2015); Cowden, The Open Sports Sciences Journal (2017); Lin, Mutz, Clough, and Papageorgiou, Frontiers in Psychology (2017). This page is educational and performance focused. It does not diagnose or treat any condition and does not replace care from a licensed mental health professional.</p>
+</ArticleLayout>

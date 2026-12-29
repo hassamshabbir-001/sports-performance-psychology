@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Mental Toughness in Sports: How Athletes Really Build It",
+    excerpt: "Mental toughness in sports explained: the 4Cs, what elite athletes say, how it differs from resilience, and practical mental toughness training that works.",
+    image: "/images/hero-mental-toughness-in-sports.webp",
+    alt: "An athlete seen from behind standing alone at the start line of an empty red running track at dawn, with starting blocks ahead and stadium lights on",
+    href: "/blog/mental-toughness-in-sports/",
+    date: "2026-12-29",
+    category: "Mental skills",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "Performance Anxiety in Athletes: What Helps on Game Day",
     excerpt: "Performance anxiety in athletes explained: cognitive and somatic signs, why nerves rise, choking and attention, and routines that help on game day.",
     image: "/images/hero-performance-anxiety-in-athletes.webp",
