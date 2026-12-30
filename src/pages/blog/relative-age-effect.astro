@@ -1,0 +1,159 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+const faqs = [
+  {
+    "q": "What is the relative age effect in youth sport?",
+    "a": "The relative age effect is the pattern where children born just after an age-group cutoff date are selected for youth teams more often than children born just before it. Within one group they can be almost a year older, so early size, speed, and experience get read as talent."
+  },
+  {
+    "q": "Does birth month really affect selection chances?",
+    "a": "Yes, on average. Cobley and colleagues (2009) pooled 38 studies across 14 sports and found a consistent effect that grew with the age gap inside the group. It was strongest for boys aged 15 to 18 at regional and national level in popular sports."
+  },
+  {
+    "q": "Is the relative age effect the same for girls?",
+    "a": "It exists in girls' and women's sport, and on average it is smaller. Smith and colleagues (2018) pooled 57 studies across 25 sports and found the oldest quarter had odds of representation 1.25 times the youngest quarter, with larger effects before age 15 and at higher levels."
+  },
+  {
+    "q": "What is bio-banding?",
+    "a": "Bio-banding groups young players by growth and maturation, often the percentage of predicted adult height reached, instead of birth date alone. Cumming and colleagues (2018) found Premier League academy players aged 11 to 14 rated a bio-banded tournament positively, with late maturers getting more chance to show skill."
+  },
+  {
+    "q": "My child is the youngest in the group. What should I do?",
+    "a": "Protect playing time, fun, and a second chance to be seen. Choose programs that keep squads open, ask how selection accounts for birth date and maturation, track progress against your child's own past marks, and avoid early labels. Many late-born athletes catch up once growth evens out."
+  },
+  {
+    "q": "Can late-born athletes still reach the top level?",
+    "a": "Yes. The effect shrinks at senior level, and some studies find late-born players who survive youth selection convert to professional contracts at higher rates, a pattern called the underdog hypothesis. Staying in the system, building skill, and getting fair minutes matter more than birth month alone."
+  }
+];
+---
+
+<ArticleLayout
+  title="Relative Age Effect in Youth Sport: Why Birth Month Matters"
+  description="The relative age effect in youth sport explained: why birth month shapes selection, where it is strongest, and what parents and coaches can do about it."
+  date="2026-12-30"
+  minutes={12}
+  heroImage="/images/hero-relative-age-effect.webp"
+  heroAlt="Eight young athletes seen from behind standing in a line tallest to shortest on a red running track at dawn, with a green field and morning mist ahead"
+  heroWidth={2048}
+  heroHeight={1152}
+  sources={[
+    {label: "Barnsley, R. H., Thompson, A. H., and Barnsley, P. E. (1985). Hockey success and birthdate: The relative age effect. Canadian Association for Health, Physical Education and Recreation Journal, 51(8), 23-28. The study that named the effect in Canadian minor hockey.", href: "https://en.wikipedia.org/wiki/Relative_age_effect"},
+    {label: "Musch, J., and Grondin, S. (2001). Unequal competition as an impediment to personal development: A review of the relative age effect in sport. Developmental Review, 21(2), 147-167.", href: "https://doi.org/10.1006/drev.2000.0516"},
+    {label: "Helsen, W. F., van Winckel, J., and Williams, A. M. (2005). The relative age effect in youth soccer across Europe. Journal of Sports Sciences, 23(6), 629-636. Ten European countries, 2,175 age citations, national youth selections under-15 to under-18.", href: "https://pubmed.ncbi.nlm.nih.gov/16195011"},
+    {label: "Wattie, N., Cobley, S., and Baker, J. (2008). Towards a unified understanding of relative age effects. Journal of Sports Sciences, 26(13), 1403-1409.", href: "https://pubmed.ncbi.nlm.nih.gov/18825541/"},
+    {label: "Cobley, S., Baker, J., Wattie, N., and McKenna, J. (2009). Annual age-grouping and athlete development: A meta-analytical review of relative age effects in sport. Sports Medicine, 39(3), 235-256. Thirty-eight studies, 253 samples, 14 sports, 16 countries.", href: "https://pubmed.ncbi.nlm.nih.gov/19290678/"},
+    {label: "Hancock, D. J., Adler, A. L., and Cote, J. (2013). A proposed theoretical model to explain relative age effects in sport. European Journal of Sport Science, 13(6), 630-637. Matthew, Pygmalion, and Galatea effects through parents, coaches, and athletes.", href: "https://doi.org/10.1080/17461391.2013.775352"},
+    {label: "Mann, D. L., and van Ginneken, P. J. M. A. (2017). Age-ordered shirt numbering reduces the selection bias associated with the relative age effect. Journal of Sports Sciences, 35(8), 784-790.", href: "https://www.tandfonline.com/doi/full/10.1080/02640414.2016.1189588"},
+    {label: "Smith, K. L., Weir, P. L., Till, K., Romann, M., and Cobley, S. (2018). Relative age effects across and within female sport contexts: A systematic review and meta-analysis. Sports Medicine, 48(6), 1451-1478. Fifty-seven studies, 25 sports, odds ratio 1.25 for oldest versus youngest quarter.", href: "https://pubmed.ncbi.nlm.nih.gov/29536262/"},
+    {label: "Cumming, S. P., Brown, D. J., Mitchell, S., Bunce, J., Hunt, D., Hedges, C., and colleagues (2018). Premier League academy soccer players' experiences of competing in a tournament bio-banded for biological maturation. Journal of Sports Sciences, 36(7), 757-765.", href: "https://doi.org/10.1080/02640414.2017.1340656"},
+  ]}
+  faqs={faqs}
+  deck="Two children join the same under-12 team. One turned eleven in January, the other turns eleven in December. The older child is bigger, faster, and calmer on the ball, and gets picked first. That gap is mostly calendar, and it shapes who stays in sport."
+  figcaption="AI-generated image of young athletes lined up tallest to shortest on a track at dawn. Not real people."
+  toc={[
+    { id: "what-it-is", label: "What it is" },
+    { id: "why-it-happens", label: "Why it happens" },
+    { id: "evidence", label: "How strong the evidence is" },
+    { id: "where-strongest", label: "Where it is strongest" },
+    { id: "girls", label: "Girls and women" },
+    { id: "late-born", label: "Late-born athletes" },
+    { id: "reduce-bias", label: "Reducing selection bias" },
+    { id: "parents", label: "What parents can do" },
+    { id: "athletes", label: "What young athletes can do" },
+    { id: "faq", label: "Common questions" },
+    { id: "sources", label: "Sources" },
+  ]}
+  ctaKicker="NEXT STEP"
+  ctaTitle="Keep young athletes in the game long enough to grow."
+  ctaPrimary={{ label: "Youth sports psychology guide", href: "/blog/youth-sports-psychology/" }}
+  ctaSecondary={{ label: "Mental skills training hub", href: "/mental-skills/" }}
+>
+<p>The relative age effect is the pattern where children born just after an age-group cutoff date are selected for youth teams more often than children born just before it. Youth sport groups children by birth year, so teammates can be almost a year apart. This guide explains why that calendar gap matters, where the effect is strongest, and what parents and coaches can do about it.</p>
+<!-- editor-note: credentials block to be added here at the approval stage. Do not publish credentials or license claims before that decision. -->
+<div class="takeaways"><h2>Key Takeaways</h2><ul>
+  <li>Cobley, Baker, Wattie, and McKenna (2009) pooled 38 studies, 253 samples, 14 sports, and 16 countries: the relative age effect was consistent, small on average, and larger where the age gap inside a group was larger.</li>
+  <li>The effect was strongest for boys aged 15 to 18 at regional and national representative level in popular sports, per Cobley and colleagues (2009). Early selection is where birth month bites hardest.</li>
+  <li>Smith and colleagues (2018) found the effect in female sport too, with the oldest quarter at odds of representation 1.25 times the youngest across 57 studies and 25 sports.</li>
+  <li>The mechanism is a loop: older children look more talented, get picked, get better coaching and more minutes, and pull further ahead. Hancock, Adler, and Cote (2013) mapped that loop through parents, coaches, and athletes.</li>
+  <li>Fixes with evidence behind them include age-ordered shirt numbering at trials (Mann and van Ginneken, 2017), bio-banding by maturation (Cumming and colleagues, 2018), and delaying hard selection.</li>
+</ul></div>
+
+<h2 id="what-it-is">What is the relative age effect?</h2>
+<p>The relative age effect is the over-representation of athletes born early in a selection year, and the under-representation of those born late in it, in youth and selected teams. Annual age grouping creates an age gap of up to almost twelve months inside one squad, and selection rewards the older end of that gap.</p>
+<p>Start with the cutoff. Most sports set a date, often January 1, and group every child born in that calendar year together. A child born in January and a child born in December share an age group, a coach, and a trial day. They do not share a developmental stage. At age eight, eleven months is more than a tenth of a life. At age eleven, it can be the difference between a child who has started a growth spurt and one who has not.</p>
+<p>The pattern was named in Canadian minor hockey. Barnsley, Thompson, and Barnsley (1985) showed that players born in the first months after the cutoff were heavily over-represented in elite youth hockey, while late-born players were scarce. Musch and Grondin (2001) then reviewed the evidence across sports and countries and called it a worldwide phenomenon, present in many competitive sports and absent in some. That last point matters. Where there is no annual grouping and no early selection, there is little effect to find.</p>
+<p>I see parents misread this in both directions. One side treats a January birthday as proof of talent. The other treats a December birthday as a life sentence. Neither is right. Birth month tilts the odds at selection points. It does not set a ceiling, and it says nothing about how good an adult athlete will become. Our wider guide to <a href="/blog/youth-sports-psychology/">youth sports psychology</a> covers the parent and coach side of keeping children in sport, and this article sits inside that picture.</p>
+
+<h2 id="why-it-happens">Why does the relative age effect happen?</h2>
+<p>It happens because four forces stack up: older children are physically more mature, selectors read that maturity as talent, selected children receive better coaching and more playing time, and early success raises expectations and confidence. Hancock, Adler, and Cote (2013) described these as Matthew, Pygmalion, and Galatea effects working through social agents.</p>
+<p>First, maturation. An older child in the group is, on average, taller, heavier, stronger, and faster, with more months of coordination and school behind them. None of that is skill in the lasting sense. It is time. But on a trial day, time looks exactly like ability, especially in sports where size and speed decide duels.</p>
+<p>Second, selection. Coaches picking a squad under time pressure choose who helps the team win now. Helsen, van Winckel, and Williams (2005) put it plainly in youth soccer: players with greater relative age are more likely to be identified as talented because of the physical advantages they hold over younger peers. The coach is rarely biased on purpose. The information in front of them is biased.</p>
+<p>Third, experience. The selected child trains with better teammates, plays stronger opponents, and gets more minutes in bigger games. The child who misses the cut trains less, or quits. A small head start becomes a real skill gap within two or three seasons. Researchers call this cumulative advantage the Matthew effect: early advantage earns more opportunity, and opportunity compounds.</p>
+<p>Fourth, expectations. Hancock, Adler, and Cote (2013) proposed that parents, coaches, and athletes each carry part of the loop. Parents may enroll relatively older children earlier and invest more. Coaches expect more from players who look advanced, the Pygmalion effect, and give them more feedback and patience. Athletes then internalize those expectations, the Galatea effect, and train and compete with more belief. The youngest child in the group runs the same loop in reverse, which is why confidence work such as our guide to <a href="/blog/confidence-in-sports/">confidence in sports</a> matters for late-born players.</p>
+
+<h2 id="evidence">How strong is the evidence for the relative age effect?</h2>
+<p>The evidence is strong and consistent. Cobley, Baker, Wattie, and McKenna (2009) pooled 38 studies from 1984 to 2007, covering 253 samples, 14 sports, and 16 countries. The effect appeared reliably, grew as the relative age gap grew, and was small on average across all contexts combined.</p>
+<p>Read the moderators, because they are the useful part. Cobley and colleagues (2009) found the effect was largest in adolescent boys aged 15 to 18, at representative level such as regional and national squads, in highly popular sports with deep competition for places. Recreational teams, where everyone plays, showed far smaller skews. In plain terms: the more selective the doorway, the more birth month decides who walks through it.</p>
+<p>Soccer gives a clean example. Helsen, van Winckel, and Williams (2005) examined 2,175 age citations across ten European countries and found players born in the first quarter of the selection year, January to March, over-represented in every national youth selection from under-15 to under-18, plus UEFA under-16 tournaments. These were the best young players in Europe, chosen by expert systems, and the calendar still showed through.</p>
+<p>Two cautions keep the claim honest. Wattie, Cobley, and Baker (2008) warned that birth quarter is a crude stand-in for maturation; children born in the same month can mature years apart. Most studies also count who got selected, not who would have become best with equal opportunity.</p>
+
+<h2 id="where-strongest">In which sports and ages is the effect strongest?</h2>
+<p>It is strongest where three conditions meet: annual age groups, early and competitive selection, and physical advantages that decide performance. Cobley and colleagues (2009) found peak risk in popular team sports at representative level for boys aged 15 to 18. It weakens in recreational play and at senior level.</p>
+<div class="table-wrap"><table class="data-table">
+  <thead><tr><th scope="col">Context</th><th scope="col">Typical strength</th><th scope="col">Why</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Selected youth squads, popular team sports</th><td>Strongest</td><td>Deep competition for places, size and speed rewarded, hard cuts at young ages</td></tr>
+    <tr><th scope="row">Regional and national youth teams, ages 15 to 18</th><td>Strong</td><td>Years of earlier selection have already filtered out many late-born players</td></tr>
+    <tr><th scope="row">Girls' and women's selected sport</th><td>Present, smaller on average</td><td>Smith and colleagues (2018): odds ratio 1.25 overall, larger before age 15 and at higher levels</td></tr>
+    <tr><th scope="row">Recreational youth leagues</th><td>Weak</td><td>Everyone plays, so selection bias has little room to act</td></tr>
+    <tr><th scope="row">Senior elite level</th><td>Smaller, sometimes reversed</td><td>Growth gaps close, and surviving late-born players are often highly skilled</td></tr>
+    <tr><th scope="row">Sports without annual age grouping</th><td>Little to none</td><td>No cutoff means no systematic age gap to reward</td></tr>
+  </tbody>
+</table></div>
+<p class="table-note">Summary of moderators from Cobley and colleagues (2009) and Smith and colleagues (2018). Strength varies by sport, country, and selection system.</p>
+<p>Age cuts both ways. The physical gap is proportionally largest in young children, yet the effect peaks in mid-adolescence. By age 15, a squad has passed several selection rounds, each skimming off relatively older players. An under-17 birthdate skew is the residue of every cut since age nine.</p>
+<p>Sport structure decides the rest. Where weight classes or open entry soften physical gaps, the effect shrinks. Where one trial at age eleven routes children into academies or out of sport, it grows. The system is part of the measurement, as our overview of <a href="/what-is-sports-psychology/">what sports psychology covers</a> explains.</p>
+
+<h2 id="girls">Does the relative age effect affect girls the same way?</h2>
+<p>Yes, and usually by less. Smith, Weir, Till, Romann, and Cobley (2018) pooled 57 studies across 25 female sports and found the oldest quarter held odds of representation 1.25 times the youngest quarter. Effects were larger at age 14 and under, and at higher competition levels.</p>
+<p>For years the research base was mostly male, so claims about girls rested on thin data. Smith and colleagues (2018) fixed that gap with data spanning 1984 to 2016. Their pooled odds ratio of 1.25 is significant and small: across large numbers, roughly five oldest-quarter athletes for every four youngest-quarter athletes. Compare that with the stronger skews in selected boys' squads, and the sex difference in average size is real.</p>
+<p>Smaller average does not mean safe. The same study found larger effects in pre-adolescent and adolescent groups and at higher levels, the exact settings where a girl's sporting future gets decided. Girls also mature earlier than boys on average, so the window where a few months of age plus early maturation dominate selection opens sooner and can close sooner. A late-born girl who is also a late maturer faces both gaps at once.</p>
+
+<h2 id="late-born">What happens to late-born athletes who stay in sport?</h2>
+<p>Many catch up, and some end up ahead. The effect shrinks at senior level as growth gaps close, and late-born players who survive youth selection often show strong technical skill and resilience. Researchers call this the underdog hypothesis: harder early conditions can build better players, for those who remain.</p>
+<p>Hold both halves of that sentence. The underdog story is real, and it is also a survivor story. For every late-born player who converts hardship into skill, others quit at twelve believing they lack talent, when what they lacked was eleven months. Musch and Grondin (2001) flagged the personal cost early: unequal competition in childhood can damage perceived competence and motivation, and children who feel incompetent leave.</p>
+<p>For those who stay, the training environment is genuinely harder. A youngest-in-group player must solve problems against bigger, faster opponents every week: quicker decisions, cleaner technique, better positioning. Those habits travel well into adult sport, where everyone is grown. Decision speed under pressure is trainable, and our guide to <a href="/blog/decision-making-under-pressure-focus/">decision-making under pressure</a> shows how athletes build it on purpose rather than by accident of birth date.</p>
+<p>Coaches should also watch the early-born side. A child who dominates at eleven through size alone may never build the technique and coping skills the adult game demands, then stall when peers catch up physically. Early advantage can hide missing skills for years. That is one road into the exhaustion and detachment covered in our page on <a href="/blog/athlete-burnout/">athlete burnout</a>, and into the fragile self-belief our <a href="/blog/mental-toughness-in-sports/">mental toughness in sports</a> guide addresses.</p>
+
+<h2 id="reduce-bias">How can coaches and selectors reduce relative age bias?</h2>
+<p>Use fixes that change what selectors see and when they decide: age-ordered shirt numbering at trials, bio-banding by maturation, rotating or narrowing age bands, and delaying hard selection. Mann and van Ginneken (2017) showed shirt numbering alone removed scout bias in their experiment with elite club scouts.</p>
+<p>Age-ordered shirt numbering is the cheapest fix in this field. Mann and van Ginneken (2017) had talent scouts from an elite soccer club rank young players under three conditions: no age information, birth dates provided, or shirt numbers ordered by relative age, oldest wearing number one. Bias persisted with no information and with birth dates on paper. It disappeared when shirt numbers carried the age order, because the cue sat in front of the scout during every judgment. A trial day with numbered bibs and one instruction can copy that design this weekend.</p>
+<p>Bio-banding attacks the maturation side. Instead of grouping only by birth date, players are grouped by growth status, often the percentage of predicted adult height they have reached. Cumming and colleagues (2018) studied 66 Premier League academy players aged 11 to 14 in a bio-banded tournament. Early maturers found games more physically demanding and had to lean on technique and tactics. Late maturers reported more opportunity to use and show their skills. All groups rated the experience positively. Bio-banding works best as an addition to age-group play, not a full replacement, since children also need social and experience matching.</p>
+<p>Structural options sit behind those two. Rotating cutoff dates across seasons spreads the oldest-in-group advantage across birth months over time. Narrower age bands, six months instead of twelve, halve the maximum gap. Delayed selection keeps more children in quality coaching until growth evens out, and open squads with regular re-entry let late developers back in. Each option has costs in scheduling and administration, which is why the shirt-numbering and bio-banding results matter: they are cheap enough to actually happen.</p>
+<p>Whatever the system, audit it. Count birth quarters in selected squads each season against the pool that tried out. If your under-14 squad is half first-quarter births, your process measures calendar as well as talent. Our <a href="/blog/mental-training-for-athletes/">mental training for athletes</a> guide helps selectors build fairer routines.</p>
+
+<h2 id="parents">What should parents do if their child is youngest in the group?</h2>
+<p>Protect three things: playing time, enjoyment, and future chances to be seen. Pick programs with open squads and fair minutes, ask how selection handles birth date and maturation, judge progress against your child's own past marks, and refuse early labels about talent or its absence.</p>
+<p>Start with program choice, because it beats any pep talk. A late-born child on a B team with real minutes, good coaching, and friends in the game develops faster than a late-born child cut from an academy at eleven. Ask direct questions before you pay: How are squads selected? Can players move up mid-season? How much do all rostered children play? Do you track birth dates in selection? Vague answers are an answer.</p>
+<p>Then manage the comparison trap at home. Your child will compare themselves with the biggest player on the team, and so will you, unless you set a better yardstick. Track personal marks across the season: first touch under pressure, weak-foot passes completed, sprint times, decisions made early. That is goal setting applied to a calendar problem, and our guide to <a href="/blog/goal-setting-for-athletes/">goal setting for athletes</a> gives a simple weekly system for it.</p>
+<p>Talk about birth month plainly and once, not weekly. A twelve-year-old who understands that the January-born teammate has had almost a year more growth stops reading every lost duel as a verdict on ability. That single reframe protects motivation through the hardest years. If dread, tears, or avoidance around sport persist and spread into daily life, seek a qualified mental health professional or licensed sports psychologist. This page is educational and does not diagnose or treat any condition.</p>
+
+<h2 id="athletes">What can a young late-born athlete do right now?</h2>
+<p>Build the skills size cannot fake: first touch, scanning before receiving, quick decisions, weak-side ability, and calm routines under pressure. Stay in a program where you play real minutes, set process goals you control, and treat each season as a fresh trial, because growth will close the gap.</p>
+<p>Your edge, if you stay, is problem-solving speed. You already play against older bodies. Add structure to that advantage: scan over your shoulder before the ball arrives, decide your next action early, and practice receiving across your body so one touch beats pressure. Self-talk cues help hold that focus when a duel goes wrong, and our guide to <a href="/blog/self-talk-in-sports-psychology/">self-talk in sports psychology</a> shows how to pick a cue word that works.</p>
+<p>Control what the calendar does not. Sleep, practice quality, and showing up ready are yours. So is asking the coach one clear question: what should I work on to earn more minutes? Coaches remember players who ask that and then do the work. Pre-game nerves are normal at every birth month, and the routines in our guide to <a href="/blog/performance-anxiety-in-athletes/">performance anxiety in athletes</a> help you use them rather than fight them.</p>
+<p>Keep the long view in writing. Note your marks each season and watch the gap shrink as you grow. The calendar gave the oldest players a head start, not the finish line. The skills in our <a href="/mental-skills/">mental skills hub</a> help you close the distance.</p>
+
+<h2 id="faq">Frequently Asked Questions</h2>
+  <div class="faq-list">
+    <details><summary>What is the relative age effect in youth sport?</summary><div class="faq-answer"><p>The relative age effect is the pattern where children born just after an age-group cutoff date are selected for youth teams more often than children born just before it. Within one group they can be almost a year older, so early size, speed, and experience get read as talent.</p></div></details>
+    <details><summary>Does birth month really affect selection chances?</summary><div class="faq-answer"><p>Yes, on average. Cobley and colleagues (2009) pooled 38 studies across 14 sports and found a consistent effect that grew with the age gap inside the group. It was strongest for boys aged 15 to 18 at regional and national level in popular sports.</p></div></details>
+    <details><summary>Is the relative age effect the same for girls?</summary><div class="faq-answer"><p>It exists in girls' and women's sport, and on average it is smaller. Smith and colleagues (2018) pooled 57 studies across 25 sports and found the oldest quarter had odds of representation 1.25 times the youngest quarter, with larger effects before age 15 and at higher levels.</p></div></details>
+    <details><summary>What is bio-banding?</summary><div class="faq-answer"><p>Bio-banding groups young players by growth and maturation, often the percentage of predicted adult height reached, instead of birth date alone. Cumming and colleagues (2018) found Premier League academy players aged 11 to 14 rated a bio-banded tournament positively, with late maturers getting more chance to show skill.</p></div></details>
+    <details><summary>My child is the youngest in the group. What should I do?</summary><div class="faq-answer"><p>Protect playing time, fun, and a second chance to be seen. Choose programs that keep squads open, ask how selection accounts for birth date and maturation, track progress against your child's own past marks, and avoid early labels. Many late-born athletes catch up once growth evens out.</p></div></details>
+    <details><summary>Can late-born athletes still reach the top level?</summary><div class="faq-answer"><p>Yes. The effect shrinks at senior level, and some studies find late-born players who survive youth selection convert to professional contracts at higher rates, a pattern called the underdog hypothesis. Staying in the system, building skill, and getting fair minutes matter more than birth month alone.</p></div></details>
+  </div>
+<p>In-text sources: Barnsley, Thompson, and Barnsley, Canadian Association for Health, Physical Education and Recreation Journal (1985); Musch and Grondin, Developmental Review (2001); Helsen, van Winckel, and Williams, Journal of Sports Sciences (2005); Wattie, Cobley, and Baker, Journal of Sports Sciences (2008); Cobley, Baker, Wattie, and McKenna, Sports Medicine (2009); Hancock, Adler, and Cote, European Journal of Sport Science (2013); Mann and van Ginneken, Journal of Sports Sciences (2017); Smith, Weir, Till, Romann, and Cobley, Sports Medicine (2018); Cumming and colleagues, Journal of Sports Sciences (2018). This page is educational and performance focused. It does not diagnose or treat any condition and does not replace care from a licensed mental health professional.</p>
+</ArticleLayout>

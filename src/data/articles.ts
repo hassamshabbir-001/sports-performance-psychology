@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Relative Age Effect in Youth Sport: Why Birth Month Matters",
+    excerpt: "The relative age effect in youth sport explained: why birth month shapes selection, where it is strongest, and what parents and coaches can do about it.",
+    image: "/images/hero-relative-age-effect.webp",
+    alt: "Eight young athletes seen from behind standing in a line tallest to shortest on a red running track at dawn, with a green field and morning mist ahead",
+    href: "/blog/relative-age-effect/",
+    date: "2026-12-30",
+    category: "Mental skills",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "Mental Toughness in Sports: How Athletes Really Build It",
     excerpt: "Mental toughness in sports explained: the 4Cs, what elite athletes say, how it differs from resilience, and practical mental toughness training that works.",
     image: "/images/hero-mental-toughness-in-sports.webp",
