@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Inverted U Theory in Sports: Arousal and Performance",
+    excerpt: "The inverted U theory explains how arousal shapes sports performance, where your optimal zone sits, and how to raise or lower arousal levels on game day.",
+    image: "/images/hero-inverted-u-theory.webp",
+    alt: "Three athlete silhouettes sprinting on a red running track at dusk beneath a glowing red inverted U theory curve peaking over the center runner",
+    href: "/blog/inverted-u-theory/",
+    date: "2026-12-31",
+    category: "Mental skills",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "Relative Age Effect in Youth Sport: Why Birth Month Matters",
     excerpt: "The relative age effect in youth sport explained: why birth month shapes selection, where it is strongest, and what parents and coaches can do about it.",
     image: "/images/hero-relative-age-effect.webp",
