@@ -16,6 +16,17 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    title: "Achievement Goal Theory in Sports: Task vs Ego Goals",
+    excerpt: "Achievement goal theory explains how task and ego goals shape athlete motivation, confidence, and persistence, and how coaches can build a mastery climate.",
+    image: "/images/hero-achievement-goal-theory.webp",
+    alt: "A runner seen from behind on a red running track at dusk chasing a glowing red target ring on the lane, with other runners ahead and a red curve rising into the evening sky",
+    href: "/blog/achievement-goal-theory/",
+    date: "2027-01-01",
+    category: "Mental skills",
+    width: 2048,
+    height: 1152,
+  },
+  {
     title: "Inverted U Theory in Sports: Arousal and Performance",
     excerpt: "The inverted U theory explains how arousal shapes sports performance, where your optimal zone sits, and how to raise or lower arousal levels on game day.",
     image: "/images/hero-inverted-u-theory.webp",
